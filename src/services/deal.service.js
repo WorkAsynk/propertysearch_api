@@ -472,6 +472,9 @@ async function logNegotiation(dealId, { offerAmount, notes }, user) {
 
 async function recordBooking(dealId, { bookingAmount, notes }, user) {
   const combinedNotes = bookingAmount ? `Booking amount: ${bookingAmount}. ${notes || ''}`.trim() : notes;
+  if (bookingAmount) {
+    await pool.query('UPDATE deals SET deal_value = $2 WHERE id = $1', [dealId, bookingAmount]);
+  }
   // "Booking" (token / agreed terms) now opens Legal Coordination.
   return changeStage(dealId, 'legal_coordination', user, combinedNotes);
 }
