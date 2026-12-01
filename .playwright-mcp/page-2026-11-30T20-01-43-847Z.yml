@@ -1,0 +1,207 @@
+- generic [ref=f18e2]:
+  - generic [ref=f18e157]:
+    - generic [ref=f18e158]:
+      - paragraph [ref=f18e159]: Install PropertySerch
+      - paragraph [ref=f18e160]: Open faster and get alerts on new matches.
+    - button "Install" [ref=f18e161] [cursor=pointer]
+    - button "Not now" [ref=f18e162] [cursor=pointer]: ✕
+  - main [ref=f18e3]:
+    - generic [ref=f18e5]:
+      - generic [ref=f18e6]:
+        - link "PropertySerch A brand of A R Buildwel" [ref=f18e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f18e8]: PropertySerch
+          - generic [ref=f18e9]: A brand of A R Buildwel
+        - button "City" [ref=f18e12] [cursor=pointer]
+      - navigation [ref=f18e16]:
+        - generic [ref=f18e17]:
+          - button "Buy" [ref=f18e18] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Institutional Properties":
+                - /url: /buy/institutional-properties
+              - link "Bank Auction Properties":
+                - /url: /buy/bank-auction-properties
+              - link "Special Situation Properties":
+                - /url: /buy/special-situation-properties
+        - generic [ref=f18e22]:
+          - button "Rent" [ref=f18e23] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Family Homes":
+                - /url: /rent/family-homes
+              - link "Studio Homes":
+                - /url: /rent/studio-homes
+              - link "PG & Co-living":
+                - /url: /rent/pg-co-living
+              - link "Furnished Flats":
+                - /url: /rent/furnished-flats
+        - generic [ref=f18e27]:
+          - button "Sell" [ref=f18e28] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "List Property":
+                - /url: /sell/list-property
+              - link "Property Valuation":
+                - /url: /sell/property-valuation
+              - link "Owner Services":
+                - /url: /sell/owner-services
+              - link "Broker Tools":
+                - /url: /sell/broker-tools
+        - generic [ref=f18e32]:
+          - button "Services" [ref=f18e33] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Due Diligence":
+                - /url: /due-diligence
+              - link "Legal Coordination":
+                - /url: /legal-coordination
+              - link "Loan Assistance":
+                - /url: /loan-assistance
+              - link "Insurance":
+                - /url: /insurance
+              - link "Fees & Pricing":
+                - /url: /pricing
+              - link "Property Calculators":
+                - /url: /tools
+              - link "Partner With Us":
+                - /url: /partner-with-us
+              - link "Get Involved":
+                - /url: /services/get-involved
+        - generic [ref=f18e37]:
+          - button "News & Guide" [ref=f18e38] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Blogs & Insights":
+                - /url: /news-guide/insights-guides
+      - generic [ref=f18e42]:
+        - combobox "Language" [ref=f18e163] [cursor=pointer]:
+          - option "English" [selected]
+          - option "हिन्दी"
+        - generic [ref=f18e43]:
+          - button "Profile" [ref=f18e44] [cursor=pointer]
+          - generic:
+            - link "Login":
+              - /url: /login
+            - link "Sign Up":
+              - /url: /register
+        - link "Post Property FREE" [ref=f18e52] [cursor=pointer]:
+          - /url: /sell/list-property
+          - generic [ref=f18e53]: Post Property
+          - generic [ref=f18e54]: FREE
+    - generic [ref=f18e56]:
+      - paragraph [ref=f18e57]: Advertise
+      - heading "Reach people in the middle of a property decision" [level=1] [ref=f18e58]
+      - paragraph [ref=f18e59]: PropertySerch visitors are buying, selling, renting or investing right now. Advertising is open to businesses that serve them.
+    - generic [ref=f18e61]:
+      - generic [ref=f18e62]:
+        - heading "An audience with intent" [level=3] [ref=f18e63]
+        - paragraph [ref=f18e64]: Buyers, tenants, owners, NRIs and investors who are actively transacting.
+      - generic [ref=f18e65]:
+        - heading "Relevant placements" [level=3] [ref=f18e66]
+        - paragraph [ref=f18e67]: City pages, search results, guides and calculators - matched to your category and area.
+      - generic [ref=f18e68]:
+        - heading "Real estate ecosystem only" [level=3] [ref=f18e69]
+        - paragraph [ref=f18e70]: Advertising is limited to businesses that serve property transactions, which keeps the audience's trust.
+      - generic [ref=f18e71]:
+        - heading "Reviewed by our team" [level=3] [ref=f18e72]
+        - paragraph [ref=f18e73]: Every advertiser is reviewed before going live.
+    - generic [ref=f18e75]:
+      - heading "How it works" [level=2] [ref=f18e76]
+      - list [ref=f18e77]:
+        - listitem [ref=f18e78]:
+          - generic [ref=f18e79]: "1"
+          - paragraph [ref=f18e80]: Send your business details
+        - listitem [ref=f18e81]:
+          - generic [ref=f18e82]: "2"
+          - paragraph [ref=f18e83]: Our team reviews your category
+        - listitem [ref=f18e84]:
+          - generic [ref=f18e85]: "3"
+          - paragraph [ref=f18e86]: Agree placement and duration
+        - listitem [ref=f18e87]:
+          - generic [ref=f18e88]: "4"
+          - paragraph [ref=f18e89]: Go live
+    - generic [ref=f18e91]:
+      - heading "Advertising enquiry" [level=2] [ref=f18e92]
+      - paragraph [ref=f18e164]: Thank you - our team will review this and get back to you.
+    - generic [ref=f18e104]:
+      - generic [ref=f18e105]:
+        - generic [ref=f18e106]:
+          - generic [ref=f18e107]: PropertySerch
+          - generic [ref=f18e108]: Wholly owned by A R Buildwel
+          - paragraph [ref=f18e109]: Beyond Listings. Built for Deals. A Real Estate Transaction Operating System, wholly owned by A R Buildwel, G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+          - generic [ref=f18e110]:
+            - img "Facebook" [ref=f18e111]
+            - img "X" [ref=f18e112]
+            - img "Instagram" [ref=f18e113]
+            - img "LinkedIn" [ref=f18e114]
+        - generic [ref=f18e115]:
+          - generic [ref=f18e116]: Platform
+          - generic [ref=f18e117]:
+            - link "For Buyers & Tenants" [ref=f18e118] [cursor=pointer]:
+              - /url: /for-buyers
+            - link "For Sellers & Owners" [ref=f18e119] [cursor=pointer]:
+              - /url: /for-sellers
+            - link "For Brokers" [ref=f18e120] [cursor=pointer]:
+              - /url: /for-brokers
+            - link "Post Property" [ref=f18e121] [cursor=pointer]:
+              - /url: /sell/list-property
+            - link "Post Requirements" [ref=f18e122] [cursor=pointer]:
+              - /url: /post-requirement
+            - link "Buyer Requirements" [ref=f18e123] [cursor=pointer]:
+              - /url: /requirements
+            - link "Broker CRM" [ref=f18e124] [cursor=pointer]:
+              - /url: https://property-dashboard-one-navy.vercel.app/
+            - link "Fees & Pricing" [ref=f18e125] [cursor=pointer]:
+              - /url: /pricing
+        - generic [ref=f18e126]:
+          - generic [ref=f18e127]: Services
+          - generic [ref=f18e128]:
+            - link "Bank Auction Properties" [ref=f18e129] [cursor=pointer]:
+              - /url: /buy/bank-auction-properties
+            - link "Special Situation Properties" [ref=f18e130] [cursor=pointer]:
+              - /url: /buy/special-situation-properties
+            - link "Institutional" [ref=f18e131] [cursor=pointer]:
+              - /url: /institutional
+            - link "For NRIs" [ref=f18e132] [cursor=pointer]:
+              - /url: /for-nri
+            - link "For HNI Investors" [ref=f18e133] [cursor=pointer]:
+              - /url: /for-hni
+            - link "Due Diligence" [ref=f18e134] [cursor=pointer]:
+              - /url: /due-diligence
+            - link "Legal Coordination" [ref=f18e135] [cursor=pointer]:
+              - /url: /legal-coordination
+            - link "Loan Assistance" [ref=f18e136] [cursor=pointer]:
+              - /url: /loan-assistance
+            - link "Insurance" [ref=f18e137] [cursor=pointer]:
+              - /url: /insurance
+            - link "Investment Calculators" [ref=f18e138] [cursor=pointer]:
+              - /url: /tools
+        - generic [ref=f18e139]:
+          - generic [ref=f18e140]: Company
+          - generic [ref=f18e141]:
+            - link "About Us" [ref=f18e142] [cursor=pointer]:
+              - /url: /about
+            - link "Contact" [ref=f18e143] [cursor=pointer]:
+              - /url: /contact
+            - link "Partner With Us" [ref=f18e144] [cursor=pointer]:
+              - /url: /partner-with-us
+            - link "Advertise" [ref=f18e145] [cursor=pointer]:
+              - /url: /advertise
+            - link "Careers & City Requests" [ref=f18e146] [cursor=pointer]:
+              - /url: /services/get-involved
+            - link "Blogs & Insights" [ref=f18e147] [cursor=pointer]:
+              - /url: /news-guide/insights-guides
+            - link "Legal & Compliance" [ref=f18e148] [cursor=pointer]:
+              - /url: /legal
+      - generic [ref=f18e150]:
+        - generic [ref=f18e151]: (c) 2026 A R Buildwel · PropertySerch.com · G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+        - generic [ref=f18e152]:
+          - link "TERMS OF SERVICE" [ref=f18e153] [cursor=pointer]:
+            - /url: /legal#terms
+          - link "PRIVACY POLICY" [ref=f18e154] [cursor=pointer]:
+            - /url: /legal#privacy
+          - link "STATUS" [ref=f18e155] [cursor=pointer]:
+            - /url: /status
+          - link "RERA COMPLIANCE" [ref=f18e156] [cursor=pointer]:
+            - /url: /legal#rera

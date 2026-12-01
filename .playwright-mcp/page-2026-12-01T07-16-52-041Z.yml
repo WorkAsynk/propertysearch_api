@@ -1,0 +1,162 @@
+- generic [ref=f23e1]:
+  - generic [ref=f23e3]:
+    - complementary [ref=f23e4]:
+      - navigation [ref=f23e10]:
+        - generic [ref=f23e12]:
+          - 'link "Overview: Dashboard" [ref=f23e13] [cursor=pointer]':
+            - /url: /app/dashboard
+          - 'link "Overview: Get started" [ref=f23e19] [cursor=pointer]':
+            - /url: /app/get-started
+          - 'link "Overview: Messages" [ref=f23e25] [cursor=pointer]':
+            - /url: /app/messages
+          - 'link "Overview: Tasks & Follow-ups" [ref=f23e28] [cursor=pointer]':
+            - /url: /app/tasks
+        - generic [ref=f23e33]:
+          - 'link "Sales & CRM: Leads" [ref=f23e34] [cursor=pointer]':
+            - /url: /app/leads
+          - 'link "Sales & CRM: Enquiries" [ref=f23e40] [cursor=pointer]':
+            - /url: /app/enquiries
+          - 'link "Sales & CRM: Customers" [ref=f23e44] [cursor=pointer]':
+            - /url: /app/customers
+          - 'link "Sales & CRM: Deal Pipeline" [ref=f23e48] [cursor=pointer]':
+            - /url: /app/deals
+          - 'link "Sales & CRM: Requirement Marketplace" [ref=f23e51] [cursor=pointer]':
+            - /url: /app/matching
+          - 'link "Sales & CRM: AI credits" [ref=f23e54] [cursor=pointer]':
+            - /url: /app/ai-credits
+        - generic [ref=f23e61]:
+          - 'link "Listings & projects: Properties" [ref=f23e62] [cursor=pointer]':
+            - /url: /app/properties
+          - 'link "Listings & projects: Institutional" [ref=f23e67] [cursor=pointer]':
+            - /url: /app/institutional
+        - 'link "Partners & network: Co-broking" [ref=f23e75] [cursor=pointer]':
+          - /url: /app/broker-network
+        - generic [ref=f23e82]:
+          - 'link "Trust & compliance: Trust & Reviews" [ref=f23e83] [cursor=pointer]':
+            - /url: /app/trust
+          - 'link "Trust & compliance: Disputes & DD" [ref=f23e87] [cursor=pointer]':
+            - /url: /app/disputes
+          - 'link "Trust & compliance: Reputation Graph" [ref=f23e92] [cursor=pointer]':
+            - /url: /app/reputation
+        - generic [ref=f23e101]:
+          - 'link "Finance: Tax and payouts" [ref=f23e102] [cursor=pointer]':
+            - /url: /app/tax
+          - 'link "Finance: Invoice Centre" [ref=f23e107] [cursor=pointer]':
+            - /url: /app/invoices
+          - 'link "Finance: Rewards & Leaderboard" [ref=f23e111] [cursor=pointer]':
+            - /url: /app/rewards
+        - generic [ref=f23e119]:
+          - 'link "Documents: Document Templates" [ref=f23e120] [cursor=pointer]':
+            - /url: /app/templates
+          - 'link "Documents: Documents" [ref=f23e124] [cursor=pointer]':
+            - /url: /app/documents
+        - generic [ref=f23e131]:
+          - 'link "Insights & marketing: Daily market update" [ref=f23e132] [cursor=pointer]':
+            - /url: /app/market-digest
+          - 'link "Insights & marketing: Deal Intelligence" [ref=f23e136] [cursor=pointer]':
+            - /url: /app/intelligence
+          - 'link "Insights & marketing: Market intelligence" [ref=f23e149] [cursor=pointer]':
+            - /url: /app/market-intelligence
+        - 'link "Setup & administration: API & Webhooks" [ref=f23e154] [cursor=pointer]':
+          - /url: /app/developer
+      - button "Log out" [ref=f23e159] [cursor=pointer]
+    - generic [ref=f23e163]:
+      - banner [ref=f23e164]:
+        - generic [ref=f23e165]:
+          - heading "API & Webhooks" [level=1] [ref=f23e211]
+          - generic [ref=f23e168]:
+            - textbox "Search leads, properties, customers…" [ref=f23e174]
+            - button "BR Broker Role Test Broker / Agent" [ref=f23e176] [cursor=pointer]:
+              - generic [ref=f23e177]: BR
+              - generic [ref=f23e178]:
+                - paragraph [ref=f23e179]: Broker Role Test
+                - paragraph [ref=f23e180]: Broker / Agent
+            - link "0 credits" [ref=f23e212] [cursor=pointer]:
+              - /url: /app/ai-credits
+              - generic [ref=f23e218]: "0"
+              - generic [ref=f23e219]: credits
+            - combobox "Language" [ref=f23e220] [cursor=pointer]:
+              - option "English" [selected]
+              - option "हिन्दी"
+            - button "Settings" [ref=f23e183] [cursor=pointer]
+            - button "Notifications" [ref=f23e188] [cursor=pointer]
+      - main [ref=f23e192]:
+        - generic [ref=f23e196]:
+          - generic [ref=f23e197]:
+            - button "API keys" [ref=f23e198] [cursor=pointer]
+            - button "Webhooks" [ref=f23e202] [cursor=pointer]
+          - generic [ref=f23e207]:
+            - generic [ref=f23e221]:
+              - paragraph [ref=f23e222]:
+                - text: Send the key in the
+                - code [ref=f23e223]: X-API-Key
+                - text: header to
+                - code [ref=f23e224]: https://api.propertyserch.com/api/v1
+                - text: .
+                - link "API reference" [ref=f23e225] [cursor=pointer]:
+                  - /url: https://api.propertyserch.com/api-docs
+              - button "New key" [ref=f23e226] [cursor=pointer]
+            - table [ref=f23e229]:
+              - rowgroup [ref=f23e230]:
+                - row [ref=f23e231]:
+                  - columnheader "Key" [ref=f23e232]
+                  - columnheader "Permissions" [ref=f23e233]
+                  - columnheader "Limit" [ref=f23e234]
+                  - columnheader "Last used" [ref=f23e235]
+                  - columnheader "Status" [ref=f23e236]
+                  - columnheader [ref=f23e237]
+              - rowgroup [ref=f23e238]:
+                - row [ref=f23e239]:
+                  - cell "No API keys yet." [ref=f23e240]
+  - generic:
+    - generic:
+      - generic:
+        - dialog "New API key" [active]:
+          - generic [ref=f23e243]:
+            - generic [ref=f23e244]:
+              - generic [ref=f23e245]:
+                - heading "New API key" [level=2] [ref=f23e246]
+                - paragraph [ref=f23e247]: "The key acts as your account: it can reach only what you can reach in the CRM."
+              - button [ref=f23e248] [cursor=pointer]
+            - generic [ref=f23e252]:
+              - generic [ref=f23e253]:
+                - generic [ref=f23e254]: Name (what will use this key)
+                - textbox "Website sync" [ref=f23e255]
+              - generic [ref=f23e256]:
+                - generic [ref=f23e257]: Permissions
+                - generic [ref=f23e258]:
+                  - checkbox "Read your listings properties:read" [checked] [ref=f23e259]
+                  - generic [ref=f23e260]:
+                    - text: Read your listings
+                    - code [ref=f23e261]: properties:read
+                - generic [ref=f23e262]:
+                  - checkbox "Read your leads (contact details masked) leads:read" [checked] [ref=f23e263]
+                  - generic [ref=f23e264]:
+                    - text: Read your leads (contact details masked)
+                    - code [ref=f23e265]: leads:read
+                - generic [ref=f23e266]:
+                  - checkbox "Create leads in your CRM leads:write" [ref=f23e267]
+                  - generic [ref=f23e268]:
+                    - text: Create leads in your CRM
+                    - code [ref=f23e269]: leads:write
+                - generic [ref=f23e270]:
+                  - checkbox "Read open buyer requirements requirements:read" [ref=f23e271]
+                  - generic [ref=f23e272]:
+                    - text: Read open buyer requirements
+                    - code [ref=f23e273]: requirements:read
+                - generic [ref=f23e274]:
+                  - checkbox "Read your deals deals:read" [ref=f23e275]
+                  - generic [ref=f23e276]:
+                    - text: Read your deals
+                    - code [ref=f23e277]: deals:read
+                - generic [ref=f23e278]:
+                  - checkbox "Read matches for your listings matches:read" [ref=f23e279]
+                  - generic [ref=f23e280]:
+                    - text: Read matches for your listings
+                    - code [ref=f23e281]: matches:read
+              - generic [ref=f23e282]:
+                - generic [ref=f23e283]: Expires after (days, blank = no expiry)
+                - spinbutton [ref=f23e284]
+              - generic [ref=f23e285]:
+                - button "Cancel" [ref=f23e286] [cursor=pointer]
+                - button "Create key" [disabled]

@@ -1,0 +1,297 @@
+- generic [ref=e2]:
+  - generic [ref=e230]:
+    - generic [ref=e231]:
+      - paragraph [ref=e232]: Install PropertySerch
+      - paragraph [ref=e233]: Open faster and get alerts on new matches.
+    - button "Install" [ref=e234] [cursor=pointer]
+    - button "Not now" [ref=e235] [cursor=pointer]: ✕
+  - main [ref=e3]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "PropertySerch A brand of A R Buildwel" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e8]: PropertySerch
+          - generic [ref=e9]: A brand of A R Buildwel
+        - generic [ref=e11]:
+          - button "City" [ref=e12] [cursor=pointer]
+          - generic:
+            - generic:
+              - button "Gurgaon"
+      - navigation [ref=e16]:
+        - generic [ref=e17]:
+          - button "Buy" [ref=e18] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Institutional Properties":
+                - /url: /buy/institutional-properties
+              - link "Bank Auction Properties":
+                - /url: /buy/bank-auction-properties
+              - link "Special Situation Properties":
+                - /url: /buy/special-situation-properties
+        - generic [ref=e22]:
+          - button "Rent" [ref=e23] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Family Homes":
+                - /url: /rent/family-homes
+              - link "Studio Homes":
+                - /url: /rent/studio-homes
+              - link "PG & Co-living":
+                - /url: /rent/pg-co-living
+              - link "Furnished Flats":
+                - /url: /rent/furnished-flats
+        - generic [ref=e27]:
+          - button "Sell" [ref=e28] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "List Property":
+                - /url: /sell/list-property
+              - link "Property Valuation":
+                - /url: /sell/property-valuation
+              - link "Owner Services":
+                - /url: /sell/owner-services
+              - link "Broker Tools":
+                - /url: /sell/broker-tools
+        - generic [ref=e32]:
+          - button "Services" [ref=e33] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Due Diligence":
+                - /url: /due-diligence
+              - link "Legal Coordination":
+                - /url: /legal-coordination
+              - link "Loan Assistance":
+                - /url: /loan-assistance
+              - link "Insurance":
+                - /url: /insurance
+              - link "Fees & Pricing":
+                - /url: /pricing
+              - link "Property Calculators":
+                - /url: /tools
+              - link "Partner With Us":
+                - /url: /partner-with-us
+              - link "Get Involved":
+                - /url: /services/get-involved
+        - generic [ref=e37]:
+          - button "News & Guide" [ref=e38] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Blogs & Insights":
+                - /url: /news-guide/insights-guides
+      - generic [ref=e42]:
+        - combobox "Language" [ref=e236] [cursor=pointer]:
+          - option "English" [selected]
+          - option "हिन्दी"
+        - generic [ref=e43]:
+          - button "Profile" [ref=e44] [cursor=pointer]
+          - generic:
+            - link "Login":
+              - /url: /login
+            - link "Sign Up":
+              - /url: /register
+        - link "Post Property FREE" [ref=e52] [cursor=pointer]:
+          - /url: /sell/list-property
+          - generic [ref=e53]: Post Property
+          - generic [ref=e54]: FREE
+    - generic [ref=e56]:
+      - heading "Get Involved with PropertySerch" [level=1] [ref=e57]
+      - paragraph [ref=e58]: Whether you're an investor, developer, or industry professional, PropertySerch connects you with the tools and opportunities to grow
+    - generic [ref=e61]:
+      - generic [ref=e62]:
+        - heading "Help Us Expand" [level=2] [ref=e63]
+        - paragraph [ref=e64]: Don't see your city yet? Let us know. We're continuously expanding our coverage based on demand and market opportunities.
+        - generic [ref=e65]:
+          - generic [ref=e69]:
+            - heading "Market Analysis" [level=3] [ref=e70]
+            - paragraph [ref=e71]: We conduct deep legal and valuation audits in every new city.
+          - generic [ref=e75]:
+            - heading "Partner Onboarding" [level=3] [ref=e76]
+            - paragraph [ref=e77]: Connecting with local legal experts and verified brokers.
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e81]: Full Name
+          - textbox "Full Name" [ref=e82]:
+            - /placeholder: Enter your full name
+        - generic [ref=e83]:
+          - generic [ref=e84]: Mobile Number
+          - generic [ref=e85]:
+            - generic [ref=e86]: "+91"
+            - textbox "Mobile Number +91" [ref=e87]:
+              - /placeholder: Enter your mobile number
+        - generic [ref=e88]:
+          - generic [ref=e89]: Desired City
+          - generic [ref=e90]:
+            - textbox "Desired City" [ref=e94]:
+              - /placeholder: Select or enter your city
+            - generic:
+              - generic:
+                - button "Use “” Custom":
+                  - generic: Use “”
+                  - generic: Custom
+        - generic [ref=e95] [cursor=pointer]:
+          - checkbox "I agree to be contacted by PropertySerch regarding availability in my requested city and accept the Privacy Policy" [checked] [ref=e96]
+          - generic [ref=e97]: I agree to be contacted by PropertySerch regarding availability in my requested city and accept the Privacy Policy
+        - paragraph [ref=e239]: Thank you - our team will review your enquiry and get in touch.
+        - button "Request City" [ref=e98] [cursor=pointer]
+    - generic [ref=e100]:
+      - heading "Grow Your Business with PropertySerch" [level=2] [ref=e101]
+      - generic [ref=e102]:
+        - article [ref=e103]:
+          - heading "Become a Broker Partner" [level=3] [ref=e104]
+          - paragraph [ref=e105]: Join 50,000+ verified agents. Get quality leads, premium listing tools, and exclusive market insights
+          - button "Join Network" [ref=e106] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e108]: →
+        - article [ref=e109]:
+          - heading "Become a Builder Partner" [level=3] [ref=e110]
+          - paragraph [ref=e111]: Showcase projects to verified buyers. Generate qualified leads, promote launches, and accelerate sales.
+          - button "Grow Your Business" [ref=e112] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e114]: →
+        - article [ref=e115]:
+          - heading "Become a Franchise Partner" [level=3] [ref=e116]
+          - paragraph [ref=e117]: Build your real estate business with confidence. Manage brokers, expand your network, and grow with powerful tools.
+          - button "Get Started" [ref=e118] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e120]: →
+        - article [ref=e121]:
+          - heading "Advertise With Us" [level=3] [ref=e122]
+          - paragraph [ref=e123]: Banks, NBFCs, insurers, interior designers, legal and moving services - reach buyers and owners at the right moment.
+          - button "Enquire" [ref=e124] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e126]: →
+    - generic [ref=e129]:
+      - generic [ref=e130]:
+        - generic [ref=e131]: Careers at PropertySerch
+        - heading "Join Our Team to that's building the Future of Real Estate" [level=2] [ref=e132]:
+          - text: Join Our Team to that's building the Future
+          - generic [ref=e133]: of Real Estate
+        - paragraph [ref=e134]: We're more than a portal, We're an operating system. We hire builders, thinkers, and executors who are passionate about transparency and efficiency in real estate
+        - generic [ref=e135]:
+          - button "Contact Institutional Desk" [ref=e136] [cursor=pointer]
+          - link "Sample Data Room" [ref=e137] [cursor=pointer]:
+            - /url: /buy/institutional-properties
+      - generic [ref=e139]:
+        - generic [ref=e140]:
+          - generic [ref=e141]: Full Name
+          - textbox "Full Name" [ref=e142]:
+            - /placeholder: Enter your full name
+        - generic [ref=e143]:
+          - generic [ref=e144]: Mobile Number
+          - generic [ref=e145]:
+            - generic [ref=e146]: "+91"
+            - textbox "Mobile Number +91" [ref=e147]:
+              - /placeholder: Enter your mobile number
+        - generic [ref=e148]:
+          - generic [ref=e149]: Email Address
+          - textbox "Email Address" [ref=e150]:
+            - /placeholder: Enter your email address
+        - generic [ref=e151]:
+          - generic [ref=e152]: Position of Interest
+          - generic [ref=e153]:
+            - button "Position of Interest Select a role Builder Broker Marketing Operations Other" [ref=e154] [cursor=pointer]:
+              - generic [ref=e155]: Select the role you're applying for
+            - generic:
+              - generic:
+                - paragraph: Select a role
+              - generic:
+                - button "Builder"
+                - button "Broker"
+                - button "Marketing"
+                - button "Operations"
+                - button "Other"
+        - generic [ref=e156]:
+          - generic [ref=e157]: Resume (PDF or Word, optional)
+          - button "Resume (PDF or Word, optional)" [ref=e158]
+        - generic [ref=e159] [cursor=pointer]:
+          - checkbox "I agree to be contacted regarding my application and accept the Privacy Policy" [checked] [ref=e160]
+          - generic [ref=e161]: I agree to be contacted regarding my application and accept the Privacy Policy
+        - button "Submit Application" [disabled] [ref=e162]
+    - generic [ref=e165]:
+      - heading "Popular Real Estate Guides" [level=3] [ref=e167]
+      - generic [ref=e168]:
+        - heading "Popular Searches" [level=3] [ref=e169]
+        - generic [ref=e237]: Flats for sale in Gurgaon
+      - generic [ref=e170]:
+        - heading "Why PropertySerch" [level=3] [ref=e171]
+        - generic [ref=e172]:
+          - generic [ref=e173]: Verified Users
+          - generic [ref=e174]: Private Contact Protection
+          - generic [ref=e175]: End-to-End Assistance
+    - generic [ref=e177]:
+      - generic [ref=e178]:
+        - generic [ref=e179]:
+          - generic [ref=e180]: PropertySerch
+          - generic [ref=e181]: Wholly owned by A R Buildwel
+          - paragraph [ref=e182]: Beyond Listings. Built for Deals. A Real Estate Transaction Operating System, wholly owned by A R Buildwel, G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+          - generic [ref=e183]:
+            - img "Facebook" [ref=e184]
+            - img "X" [ref=e185]
+            - img "Instagram" [ref=e186]
+            - img "LinkedIn" [ref=e187]
+        - generic [ref=e188]:
+          - generic [ref=e189]: Platform
+          - generic [ref=e190]:
+            - link "For Buyers & Tenants" [ref=e191] [cursor=pointer]:
+              - /url: /for-buyers
+            - link "For Sellers & Owners" [ref=e192] [cursor=pointer]:
+              - /url: /for-sellers
+            - link "For Brokers" [ref=e193] [cursor=pointer]:
+              - /url: /for-brokers
+            - link "Post Property" [ref=e194] [cursor=pointer]:
+              - /url: /sell/list-property
+            - link "Post Requirements" [ref=e195] [cursor=pointer]:
+              - /url: /post-requirement
+            - link "Buyer Requirements" [ref=e196] [cursor=pointer]:
+              - /url: /requirements
+            - link "Broker CRM" [ref=e197] [cursor=pointer]:
+              - /url: https://property-dashboard-one-navy.vercel.app/
+            - link "Fees & Pricing" [ref=e198] [cursor=pointer]:
+              - /url: /pricing
+        - generic [ref=e199]:
+          - generic [ref=e200]: Services
+          - generic [ref=e201]:
+            - link "Bank Auction Properties" [ref=e202] [cursor=pointer]:
+              - /url: /buy/bank-auction-properties
+            - link "Special Situation Properties" [ref=e203] [cursor=pointer]:
+              - /url: /buy/special-situation-properties
+            - link "Institutional" [ref=e204] [cursor=pointer]:
+              - /url: /institutional
+            - link "For NRIs" [ref=e205] [cursor=pointer]:
+              - /url: /for-nri
+            - link "For HNI Investors" [ref=e206] [cursor=pointer]:
+              - /url: /for-hni
+            - link "Due Diligence" [ref=e207] [cursor=pointer]:
+              - /url: /due-diligence
+            - link "Legal Coordination" [ref=e208] [cursor=pointer]:
+              - /url: /legal-coordination
+            - link "Loan Assistance" [ref=e209] [cursor=pointer]:
+              - /url: /loan-assistance
+            - link "Insurance" [ref=e210] [cursor=pointer]:
+              - /url: /insurance
+            - link "Investment Calculators" [ref=e211] [cursor=pointer]:
+              - /url: /tools
+        - generic [ref=e212]:
+          - generic [ref=e213]: Company
+          - generic [ref=e214]:
+            - link "About Us" [ref=e215] [cursor=pointer]:
+              - /url: /about
+            - link "Contact" [ref=e216] [cursor=pointer]:
+              - /url: /contact
+            - link "Partner With Us" [ref=e217] [cursor=pointer]:
+              - /url: /partner-with-us
+            - link "Advertise" [ref=e218] [cursor=pointer]:
+              - /url: /advertise
+            - link "Careers & City Requests" [ref=e219] [cursor=pointer]:
+              - /url: /services/get-involved
+            - link "Blogs & Insights" [ref=e220] [cursor=pointer]:
+              - /url: /news-guide/insights-guides
+            - link "Legal & Compliance" [ref=e221] [cursor=pointer]:
+              - /url: /legal
+      - generic [ref=e223]:
+        - generic [ref=e224]: (c) 2026 A R Buildwel · PropertySerch.com · G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+        - generic [ref=e225]:
+          - link "TERMS OF SERVICE" [ref=e226] [cursor=pointer]:
+            - /url: /legal#terms
+          - link "PRIVACY POLICY" [ref=e227] [cursor=pointer]:
+            - /url: /legal#privacy
+          - link "STATUS" [ref=e228] [cursor=pointer]:
+            - /url: /status
+          - link "RERA COMPLIANCE" [ref=e229] [cursor=pointer]:
+            - /url: /legal#rera

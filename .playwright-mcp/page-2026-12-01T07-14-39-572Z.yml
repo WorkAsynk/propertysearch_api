@@ -1,0 +1,300 @@
+- generic [ref=f18e1]:
+  - generic [ref=f18e3]:
+    - complementary [ref=f18e4]:
+      - navigation [ref=f18e10]:
+        - generic [ref=f18e12]:
+          - 'link "Overview: Dashboard" [ref=f18e13] [cursor=pointer]':
+            - /url: /app/dashboard
+          - 'link "Overview: Messages" [ref=f18e19] [cursor=pointer]':
+            - /url: /app/messages
+          - 'link "Overview: Tasks & Follow-ups" [ref=f18e22] [cursor=pointer]':
+            - /url: /app/tasks
+        - generic [ref=f18e27]:
+          - 'link "Sales & CRM: Leads" [ref=f18e28] [cursor=pointer]':
+            - /url: /app/leads
+          - 'link "Sales & CRM: Enquiries" [ref=f18e34] [cursor=pointer]':
+            - /url: /app/enquiries
+          - 'link "Sales & CRM: Customers" [ref=f18e38] [cursor=pointer]':
+            - /url: /app/customers
+          - 'link "Sales & CRM: Deal Pipeline" [ref=f18e42] [cursor=pointer]':
+            - /url: /app/deals
+          - 'link "Sales & CRM: Requirement Marketplace" [ref=f18e45] [cursor=pointer]':
+            - /url: /app/matching
+          - 'link "Sales & CRM: Lead Sources" [ref=f18e48] [cursor=pointer]':
+            - /url: /app/lead-sources
+          - 'link "Sales & CRM: Chat listings" [ref=f18e52] [cursor=pointer]':
+            - /url: /app/chat-intake
+          - 'link "Sales & CRM: Business Leads" [ref=f18e56] [cursor=pointer]':
+            - /url: /app/business-leads
+          - 'link "Sales & CRM: WhatsApp" [ref=f18e60] [cursor=pointer]':
+            - /url: /app/whatsapp
+          - 'link "Sales & CRM: AI Qualification" [ref=f18e63] [cursor=pointer]':
+            - /url: /app/ai
+          - 'link "Sales & CRM: AI credits" [ref=f18e66] [cursor=pointer]':
+            - /url: /app/ai-credits
+        - generic [ref=f18e73]:
+          - 'link "Listings & projects: Properties" [ref=f18e74] [cursor=pointer]':
+            - /url: /app/properties
+          - 'link "Listings & projects: Builders" [ref=f18e79] [cursor=pointer]':
+            - /url: /app/builders
+          - 'link "Listings & projects: Projects" [ref=f18e84] [cursor=pointer]':
+            - /url: /app/projects
+          - 'link "Listings & projects: Mandates" [ref=f18e87] [cursor=pointer]':
+            - /url: /app/mandates
+          - 'link "Listings & projects: Opportunity Deals" [ref=f18e91] [cursor=pointer]':
+            - /url: /app/opportunities
+          - 'link "Listings & projects: Property Exchange" [ref=f18e98] [cursor=pointer]':
+            - /url: /app/exchange
+          - 'link "Listings & projects: Institutional" [ref=f18e102] [cursor=pointer]':
+            - /url: /app/institutional
+        - generic [ref=f18e109]:
+          - 'link "Partners & network: Brokers" [ref=f18e110] [cursor=pointer]':
+            - /url: /app/brokers
+          - 'link "Partners & network: Agencies" [ref=f18e116] [cursor=pointer]':
+            - /url: /app/agencies
+          - 'link "Partners & network: Co-broking" [ref=f18e122] [cursor=pointer]':
+            - /url: /app/broker-network
+          - 'link "Partners & network: Onboarding desk" [ref=f18e128] [cursor=pointer]':
+            - /url: /app/onboarding-desk
+          - 'link "Partners & network: Franchise" [ref=f18e133] [cursor=pointer]':
+            - /url: /app/franchise
+          - 'link "Partners & network: Representatives" [ref=f18e139] [cursor=pointer]':
+            - /url: /app/representatives
+          - 'link "Partners & network: Incentives" [ref=f18e144] [cursor=pointer]':
+            - /url: /app/incentives
+          - 'link "Partners & network: Field Network" [ref=f18e148] [cursor=pointer]':
+            - /url: /app/field-network
+          - 'link "Partners & network: NRI / HNI Investors" [ref=f18e153] [cursor=pointer]':
+            - /url: /app/investors
+        - generic [ref=f18e158]:
+          - 'link "Trust & compliance: Trust & Reviews" [ref=f18e159] [cursor=pointer]':
+            - /url: /app/trust
+          - 'link "Trust & compliance: Reviews" [ref=f18e163] [cursor=pointer]':
+            - /url: /app/reviews
+          - 'link "Trust & compliance: Suspended accounts" [ref=f18e166] [cursor=pointer]':
+            - /url: /app/suspensions
+          - 'link "Trust & compliance: Legal Desk" [ref=f18e169] [cursor=pointer]':
+            - /url: /app/legal
+          - 'link "Trust & compliance: Verification & Fraud" [ref=f18e174] [cursor=pointer]':
+            - /url: /app/fraud
+          - 'link "Trust & compliance: Compliance & Risk" [ref=f18e177] [cursor=pointer]':
+            - /url: /app/compliance
+          - 'link "Trust & compliance: Disputes & DD" [ref=f18e180] [cursor=pointer]':
+            - /url: /app/disputes
+          - 'link "Trust & compliance: Reputation Graph" [ref=f18e185] [cursor=pointer]':
+            - /url: /app/reputation
+        - generic [ref=f18e194]:
+          - 'link "Finance: Coupons" [ref=f18e195] [cursor=pointer]':
+            - /url: /app/coupons
+          - 'link "Finance: Tax and payouts" [ref=f18e199] [cursor=pointer]':
+            - /url: /app/tax
+          - 'link "Finance: Loan & Insurance Desk" [ref=f18e204] [cursor=pointer]':
+            - /url: /app/finance-desk
+          - 'link "Finance: Invoice Centre" [ref=f18e207] [cursor=pointer]':
+            - /url: /app/invoices
+          - 'link "Finance: Rewards & Leaderboard" [ref=f18e211] [cursor=pointer]':
+            - /url: /app/rewards
+          - 'link "Finance: Payments" [ref=f18e218] [cursor=pointer]':
+            - /url: /app/payments
+        - generic [ref=f18e223]:
+          - 'link "Documents: Document Templates" [ref=f18e224] [cursor=pointer]':
+            - /url: /app/templates
+          - 'link "Documents: Documents" [ref=f18e228] [cursor=pointer]':
+            - /url: /app/documents
+        - generic [ref=f18e235]:
+          - 'link "Insights & marketing: Daily market update" [ref=f18e236] [cursor=pointer]':
+            - /url: /app/market-digest
+          - 'link "Insights & marketing: Notification Intelligence" [ref=f18e240] [cursor=pointer]':
+            - /url: /app/notification-intelligence
+          - 'link "Insights & marketing: Deal Intelligence" [ref=f18e246] [cursor=pointer]':
+            - /url: /app/intelligence
+          - 'link "Insights & marketing: Market intelligence" [ref=f18e259] [cursor=pointer]':
+            - /url: /app/market-intelligence
+          - 'link "Insights & marketing: Advertising" [ref=f18e262] [cursor=pointer]':
+            - /url: /app/advertising
+          - 'link "Insights & marketing: Audiences" [ref=f18e266] [cursor=pointer]':
+            - /url: /app/audiences
+          - 'link "Insights & marketing: Reports" [ref=f18e271] [cursor=pointer]':
+            - /url: /app/reports
+          - 'link "Insights & marketing: Website Content" [ref=f18e274] [cursor=pointer]':
+            - /url: /app/content
+        - generic [ref=f18e279]:
+          - 'link "Setup & administration: Field Manager" [ref=f18e280] [cursor=pointer]':
+            - /url: /app/field-manager
+          - 'link "Setup & administration: Site configuration" [ref=f18e284] [cursor=pointer]':
+            - /url: /app/site-config
+          - 'link "Setup & administration: AI settings" [ref=f18e286] [cursor=pointer]':
+            - /url: /app/ai-settings
+          - 'link "Setup & administration: Users & Roles" [ref=f18e299] [cursor=pointer]':
+            - /url: /app/users
+          - 'link "Setup & administration: API & Webhooks" [ref=f18e303] [cursor=pointer]':
+            - /url: /app/developer
+          - 'link "Setup & administration: Languages" [ref=f18e307] [cursor=pointer]':
+            - /url: /app/languages
+          - 'link "Setup & administration: Platform status" [ref=f18e312] [cursor=pointer]':
+            - /url: /app/status
+          - 'link "Setup & administration: Admin Panel" [ref=f18e316] [cursor=pointer]':
+            - /url: /app/admin
+          - 'link "Setup & administration: Settings" [ref=f18e321] [cursor=pointer]':
+            - /url: /app/settings
+      - button "Log out" [ref=f18e326] [cursor=pointer]
+    - generic [ref=f18e330]:
+      - banner [ref=f18e331]:
+        - generic [ref=f18e332]:
+          - heading "Team members" [level=1] [ref=f18e584]
+          - generic [ref=f18e335]:
+            - textbox "Search leads, properties, customers…" [ref=f18e341]
+            - button "SA Super Admin Super Admin" [ref=f18e343] [cursor=pointer]:
+              - generic [ref=f18e344]: SA
+              - generic [ref=f18e345]:
+                - paragraph [ref=f18e346]: Super Admin
+                - paragraph [ref=f18e347]: Super Admin
+            - link "0 credits" [ref=f18e350] [cursor=pointer]:
+              - /url: /app/ai-credits
+              - generic [ref=f18e356]: "0"
+              - generic [ref=f18e357]: credits
+            - combobox "Language" [ref=f18e358] [cursor=pointer]:
+              - option "English" [selected]
+              - option "हिन्दी"
+            - button "Settings" [ref=f18e359] [cursor=pointer]
+            - button "8" [ref=f18e364] [cursor=pointer]
+      - main [ref=f18e369]:
+        - generic [ref=f18e374]:
+          - generic [ref=f18e376]:
+            - generic [ref=f18e377]:
+              - button "Table View" [ref=f18e381] [cursor=pointer]
+              - button "Filter" [ref=f18e385] [cursor=pointer]
+            - button "Invite user" [ref=f18e389] [cursor=pointer]
+          - generic [ref=f18e392]:
+            - generic [ref=f18e393]:
+              - generic [ref=f18e394]: Total Users
+              - paragraph [ref=f18e398]: "3"
+              - generic [ref=f18e399]: workspace members
+            - generic [ref=f18e401]:
+              - generic [ref=f18e402]: Active
+              - paragraph [ref=f18e406]: "3"
+              - generic [ref=f18e407]: can access now
+            - generic [ref=f18e409]:
+              - generic [ref=f18e410]: Pending Approval
+              - paragraph [ref=f18e414]: "0"
+              - generic [ref=f18e415]: awaiting activation
+            - generic [ref=f18e417]:
+              - generic [ref=f18e418]: Verified Email
+              - paragraph [ref=f18e422]: "1"
+              - generic [ref=f18e423]: trusted identities
+          - generic [ref=f18e425]:
+            - table [ref=f18e427]:
+              - rowgroup [ref=f18e428]:
+                - row [ref=f18e429]:
+                  - columnheader [ref=f18e430]:
+                    - checkbox [ref=f18e432]
+                  - columnheader "User" [ref=f18e433]
+                  - columnheader "Role" [ref=f18e434]
+                  - columnheader "Mobile" [ref=f18e435]
+                  - columnheader "Status" [ref=f18e436]
+                  - columnheader "Created" [ref=f18e437]
+                  - columnheader "Last Login" [ref=f18e438]
+                  - columnheader "+" [ref=f18e439]
+              - rowgroup [ref=f18e440]:
+                - row [ref=f18e441]:
+                  - cell [ref=f18e442]:
+                    - checkbox [ref=f18e444]
+                  - cell "GT Guest Tester guest.tester@propertyserch.com" [ref=f18e445]:
+                    - generic [ref=f18e446]:
+                      - generic [ref=f18e447]: GT
+                      - generic [ref=f18e448]:
+                        - generic [ref=f18e449]:
+                          - paragraph [ref=f18e450]: Guest Tester
+                          - generic "Email not verified" [ref=f18e451]
+                        - paragraph [ref=f18e455]: guest.tester@propertyserch.com
+                  - cell "Customer" [ref=f18e456]
+                  - cell "9123456780" [ref=f18e457]:
+                    - generic [ref=f18e458]:
+                      - generic [ref=f18e459]: "9123456780"
+                      - generic "Mobile not verified" [ref=f18e460]
+                  - cell "Active" [ref=f18e464]
+                  - cell "Dec 01, 2026" [ref=f18e465]
+                  - cell "Dec 01, 2026, 01:27 AM" [ref=f18e470]
+                  - cell [ref=f18e476]:
+                    - button "Open row actions" [ref=f18e478] [cursor=pointer]
+                - row [ref=f18e483]:
+                  - cell [ref=f18e484]:
+                    - checkbox [ref=f18e486]
+                  - cell "TC Test Customer test.customer@propertyserch.com" [ref=f18e487]:
+                    - generic [ref=f18e488]:
+                      - generic [ref=f18e489]: TC
+                      - generic [ref=f18e490]:
+                        - generic [ref=f18e491]:
+                          - paragraph [ref=f18e492]: Test Customer
+                          - generic "Email not verified" [ref=f18e493]
+                        - paragraph [ref=f18e497]: test.customer@propertyserch.com
+                  - cell "Customer" [ref=f18e498]
+                  - cell "9876543210" [ref=f18e499]:
+                    - generic [ref=f18e500]:
+                      - generic [ref=f18e501]: "9876543210"
+                      - generic "Mobile not verified" [ref=f18e502]
+                  - cell "Active" [ref=f18e506]
+                  - cell "Dec 01, 2026" [ref=f18e507]
+                  - cell "Dec 01, 2026, 12:41 PM" [ref=f18e512]
+                  - cell [ref=f18e518]:
+                    - button "Open row actions" [ref=f18e520] [cursor=pointer]
+                - row [ref=f18e525]:
+                  - cell [ref=f18e526]:
+                    - checkbox [ref=f18e528]
+                  - cell "SA Super Admin superadmin@propertyserch.com" [ref=f18e529]:
+                    - generic [ref=f18e530]:
+                      - generic [ref=f18e531]: SA
+                      - generic [ref=f18e532]:
+                        - generic [ref=f18e533]:
+                          - paragraph [ref=f18e534]: Super Admin
+                          - generic "Email verified" [ref=f18e535]
+                        - paragraph [ref=f18e539]: superadmin@propertyserch.com
+                  - cell "Super Admin" [ref=f18e540]
+                  - cell "—" [ref=f18e541]
+                  - cell "Active" [ref=f18e544]
+                  - cell "Nov 30, 2026" [ref=f18e545]
+                  - cell "Dec 01, 2026, 12:43 PM" [ref=f18e550]
+                  - cell [ref=f18e556]:
+                    - button "Open row actions" [ref=f18e558] [cursor=pointer]
+            - generic [ref=f18e564]:
+              - generic [ref=f18e565]:
+                - generic [ref=f18e566]: Showing per page
+                - button "10" [ref=f18e568] [cursor=pointer]
+              - generic [ref=f18e572]:
+                - button [disabled] [ref=f18e573]
+                - button "1" [ref=f18e576] [cursor=pointer]
+                - button [disabled] [ref=f18e577]
+              - generic [ref=f18e580]:
+                - generic [ref=f18e581]: Go to page
+                - spinbutton [ref=f18e582]: "1"
+                - button "Go ›" [ref=f18e583] [cursor=pointer]
+  - generic:
+    - generic:
+      - generic:
+        - dialog "Invite user" [active]:
+          - generic [ref=f18e587]:
+            - generic [ref=f18e588]:
+              - generic [ref=f18e589]:
+                - heading "Invite user" [level=2] [ref=f18e590]
+                - paragraph [ref=f18e591]: New users get access scoped to their role and tenant.
+              - button [ref=f18e592] [cursor=pointer]
+            - generic [ref=f18e596]:
+              - generic [ref=f18e597]:
+                - generic [ref=f18e598]:
+                  - generic [ref=f18e599]: Full name
+                  - textbox "e.g. Jane Doe" [ref=f18e600]
+                - generic [ref=f18e601]:
+                  - generic [ref=f18e602]: Email
+                  - textbox "name@propertyserch.com" [ref=f18e603]
+                - generic [ref=f18e604]:
+                  - generic [ref=f18e605]: Mobile
+                  - textbox "9876543210" [ref=f18e606]
+                - generic [ref=f18e607]:
+                  - generic [ref=f18e608]: Temporary password
+                  - textbox "••••••••" [ref=f18e609]
+                - generic [ref=f18e610]:
+                  - generic [ref=f18e611]: Role
+                  - button "Super Admin" [ref=f18e613] [cursor=pointer]
+              - generic [ref=f18e617]:
+                - button "Cancel" [ref=f18e618] [cursor=pointer]
+                - button "Send invite" [ref=f18e619] [cursor=pointer]

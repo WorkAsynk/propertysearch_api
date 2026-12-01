@@ -15,6 +15,9 @@ const pool = new Pool({
   password: process.env.DB_PASSWORD,
   max: 10,
   idleTimeoutMillis: 30000,
+  // RDS (and most managed Postgres) reject plain-text connections outright.
+  // Opt-in via DB_SSL so a local/Cloud SQL socket setup is untouched.
+  ssl: process.env.DB_SSL === 'true' ? { rejectUnauthorized: false } : false,
 });
 
 pool.on('error', (err) => {

@@ -1,0 +1,224 @@
+- generic [ref=f16e1]:
+  - generic [ref=f16e2]:
+    - generic [ref=f16e53]:
+      - complementary [aria-hidden] [ref=f16e54]:
+        - navigation [ref=f16e60]:
+          - generic [ref=f16e62]:
+            - link [ref=f16e1280] [cursor=pointer]:
+              - /url: /app/dashboard
+            - link [ref=f16e1281] [cursor=pointer]:
+              - /url: /app/messages
+            - link [ref=f16e1282] [cursor=pointer]:
+              - /url: /app/tasks
+          - generic [ref=f16e77]:
+            - link [ref=f16e1283] [cursor=pointer]:
+              - /url: /app/leads
+            - link [ref=f16e1284] [cursor=pointer]:
+              - /url: /app/enquiries
+            - link [ref=f16e1285] [cursor=pointer]:
+              - /url: /app/customers
+            - link [ref=f16e1286] [cursor=pointer]:
+              - /url: /app/deals
+            - link [ref=f16e1287] [cursor=pointer]:
+              - /url: /app/matching
+            - link [ref=f16e1288] [cursor=pointer]:
+              - /url: /app/lead-sources
+            - link [ref=f16e1289] [cursor=pointer]:
+              - /url: /app/chat-intake
+            - link [ref=f16e1290] [cursor=pointer]:
+              - /url: /app/business-leads
+            - link [ref=f16e1291] [cursor=pointer]:
+              - /url: /app/whatsapp
+            - link [ref=f16e1292] [cursor=pointer]:
+              - /url: /app/ai
+            - link [ref=f16e1293] [cursor=pointer]:
+              - /url: /app/ai-credits
+          - generic [ref=f16e123]:
+            - link [ref=f16e1294] [cursor=pointer]:
+              - /url: /app/properties
+            - link [ref=f16e1295] [cursor=pointer]:
+              - /url: /app/builders
+            - link [ref=f16e1296] [cursor=pointer]:
+              - /url: /app/projects
+            - link [ref=f16e1297] [cursor=pointer]:
+              - /url: /app/mandates
+            - link [ref=f16e1298] [cursor=pointer]:
+              - /url: /app/opportunities
+            - link [ref=f16e1299] [cursor=pointer]:
+              - /url: /app/exchange
+            - link [ref=f16e1300] [cursor=pointer]:
+              - /url: /app/institutional
+          - generic [ref=f16e159]:
+            - link [ref=f16e1301] [cursor=pointer]:
+              - /url: /app/brokers
+            - link [ref=f16e1302] [cursor=pointer]:
+              - /url: /app/agencies
+            - link [ref=f16e1303] [cursor=pointer]:
+              - /url: /app/broker-network
+            - link [ref=f16e1304] [cursor=pointer]:
+              - /url: /app/onboarding-desk
+            - link [ref=f16e1305] [cursor=pointer]:
+              - /url: /app/franchise
+            - link [ref=f16e1306] [cursor=pointer]:
+              - /url: /app/representatives
+            - link [ref=f16e1307] [cursor=pointer]:
+              - /url: /app/incentives
+            - link [ref=f16e1308] [cursor=pointer]:
+              - /url: /app/field-network
+            - link [ref=f16e1309] [cursor=pointer]:
+              - /url: /app/investors
+          - generic [ref=f16e208]:
+            - link [ref=f16e1310] [cursor=pointer]:
+              - /url: /app/trust
+            - link [ref=f16e1311] [cursor=pointer]:
+              - /url: /app/reviews
+            - link [ref=f16e1312] [cursor=pointer]:
+              - /url: /app/suspensions
+            - link [ref=f16e1313] [cursor=pointer]:
+              - /url: /app/legal
+            - link [ref=f16e1314] [cursor=pointer]:
+              - /url: /app/fraud
+            - link [ref=f16e1315] [cursor=pointer]:
+              - /url: /app/compliance
+            - link [ref=f16e1316] [cursor=pointer]:
+              - /url: /app/disputes
+            - link [ref=f16e1317] [cursor=pointer]:
+              - /url: /app/reputation
+          - generic [ref=f16e244]:
+            - link [ref=f16e1318] [cursor=pointer]:
+              - /url: /app/coupons
+            - link [ref=f16e1319] [cursor=pointer]:
+              - /url: /app/tax
+            - link [ref=f16e1320] [cursor=pointer]:
+              - /url: /app/finance-desk
+            - link [ref=f16e1321] [cursor=pointer]:
+              - /url: /app/invoices
+            - link [ref=f16e1322] [cursor=pointer]:
+              - /url: /app/rewards
+            - link [ref=f16e1323] [cursor=pointer]:
+              - /url: /app/payments
+          - generic [ref=f16e273]:
+            - link [ref=f16e1324] [cursor=pointer]:
+              - /url: /app/templates
+            - link [ref=f16e1325] [cursor=pointer]:
+              - /url: /app/documents
+          - generic [ref=f16e285]:
+            - link [ref=f16e1326] [cursor=pointer]:
+              - /url: /app/market-digest
+            - link [ref=f16e1327] [cursor=pointer]:
+              - /url: /app/notification-intelligence
+            - link [ref=f16e1328] [cursor=pointer]:
+              - /url: /app/intelligence
+            - link [ref=f16e1329] [cursor=pointer]:
+              - /url: /app/market-intelligence
+            - link [ref=f16e1330] [cursor=pointer]:
+              - /url: /app/advertising
+            - link [ref=f16e1331] [cursor=pointer]:
+              - /url: /app/audiences
+            - link [ref=f16e1332] [cursor=pointer]:
+              - /url: /app/reports
+            - link [ref=f16e1333] [cursor=pointer]:
+              - /url: /app/content
+          - generic [ref=f16e329]:
+            - link [ref=f16e1334] [cursor=pointer]:
+              - /url: /app/field-manager
+            - link [ref=f16e1335] [cursor=pointer]:
+              - /url: /app/site-config
+            - link [ref=f16e1336] [cursor=pointer]:
+              - /url: /app/ai-settings
+            - link [ref=f16e1337] [cursor=pointer]:
+              - /url: /app/users
+            - link [ref=f16e1338] [cursor=pointer]:
+              - /url: /app/developer
+            - link [ref=f16e1339] [cursor=pointer]:
+              - /url: /app/languages
+            - link [ref=f16e1340] [cursor=pointer]:
+              - /url: /app/status
+            - link [ref=f16e1341] [cursor=pointer]:
+              - /url: /app/admin
+            - link [ref=f16e1342] [cursor=pointer]:
+              - /url: /app/settings
+        - button [ref=f16e1343] [cursor=pointer]
+      - generic [ref=f16e380]:
+        - banner [aria-hidden] [ref=f16e381]:
+          - generic [ref=f16e382]:
+            - heading [level=1] [ref=f16e1344]: Add a new lead
+            - generic [ref=f16e385]:
+              - textbox [ref=f16e1345]:
+                - /placeholder: Search leads, properties, customers…
+              - button [ref=f16e1346] [cursor=pointer]:
+                - generic [ref=f16e394]: SA
+                - generic [ref=f16e395]:
+                  - paragraph [ref=f16e396]: Super Admin
+                  - paragraph [ref=f16e397]: Super Admin
+              - link [ref=f16e1347] [cursor=pointer]:
+                - /url: /app/ai-credits
+                - generic [ref=f16e406]: "0"
+                - generic [ref=f16e407]: credits
+              - combobox [ref=f16e1348] [cursor=pointer]
+              - button [ref=f16e1349] [cursor=pointer]
+              - button [ref=f16e1350] [cursor=pointer]:
+                - generic [ref=f16e418]: "8"
+        - main [ref=f16e419]:
+          - generic [ref=f16e1171]:
+            - generic [aria-hidden] [ref=f16e1172]:
+              - heading [level=3] [ref=f16e1351]: Customer
+              - generic [ref=f16e1174]:
+                - generic [ref=f16e1175]:
+                  - generic [ref=f16e1176]: Search customer
+                  - textbox [ref=f16e1352]:
+                    - /placeholder: Search by name, email or mobile
+                - generic [ref=f16e1178]:
+                  - generic [ref=f16e1179]: Customer
+                  - button [ref=f16e1353] [cursor=pointer]:
+                    - generic [ref=f16e1182]: Lifecycle Test Lead — 9988001122
+              - button [ref=f16e1354] [cursor=pointer]: Can't find them? Add a new customer
+            - generic [ref=f16e1189]:
+              - heading [level=3] [aria-hidden] [ref=f16e1355]: Requirement
+              - generic [ref=f16e1191]:
+                - generic [aria-hidden] [ref=f16e1192]:
+                  - generic [ref=f16e1193]: Interested property (optional)
+                  - button [ref=f16e1356] [cursor=pointer]:
+                    - generic [ref=f16e1196]: None
+                - generic [aria-hidden] [ref=f16e1199]:
+                  - generic [ref=f16e1200]: Source
+                  - button [ref=f16e1357] [cursor=pointer]:
+                    - generic [ref=f16e1203]: website
+                - generic [ref=f16e1206]:
+                  - generic [aria-hidden] [ref=f16e1207]: Assign to (optional)
+                  - generic [ref=f16e1208]:
+                    - button "Unassigned" [expanded] [ref=f16e1209] [cursor=pointer]
+                    - listbox "Unassigned" [active] [ref=f16e1358]:
+                      - option "Unassigned" [selected] [ref=f16e1359] [cursor=pointer]
+                      - option "Super Admin" [ref=f16e1363] [cursor=pointer]
+            - generic [aria-hidden] [ref=f16e1213]:
+              - heading [level=3] [ref=f16e1365]: Budget & requirement
+              - generic [ref=f16e1245]:
+                - generic [ref=f16e1246]:
+                  - generic [ref=f16e1247]: Budget min (₹)
+                  - spinbutton [ref=f16e1366]
+                - generic [ref=f16e1249]:
+                  - generic [ref=f16e1250]: Budget max (₹)
+                  - spinbutton [ref=f16e1367]
+                - generic [ref=f16e1252]:
+                  - generic [ref=f16e1253]: Bedrooms
+                  - spinbutton [ref=f16e1368]
+                - generic [ref=f16e1255]:
+                  - generic [ref=f16e1256]: Property type
+                  - button [ref=f16e1369] [cursor=pointer]:
+                    - generic [ref=f16e1259]: Any
+                - generic [ref=f16e1262]:
+                  - generic [ref=f16e1263]: Transaction type
+                  - button [ref=f16e1370] [cursor=pointer]:
+                    - generic [ref=f16e1266]: Any
+              - generic [ref=f16e1269]:
+                - generic [ref=f16e1270]: Notes
+                - textbox [ref=f16e1371]:
+                  - /placeholder: Preferred locations, must-haves, timeline…
+            - generic [aria-hidden] [ref=f16e1216]:
+              - button [ref=f16e1372] [cursor=pointer]: Cancel
+              - button [ref=f16e1373] [cursor=pointer]: Create lead
+    - generic [ref=f16e1272]:
+      - text: Lifecycle Test Lead added as a customer.
+      - button [ref=f16e1276] [cursor=pointer]
+  - generic [aria-hidden] [ref=f16e719]: "0"

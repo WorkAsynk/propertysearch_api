@@ -1,0 +1,36 @@
+- generic [ref=f28e220]:
+  - generic [ref=f28e227]:
+    - paragraph [ref=f28e228]: You can easily
+    - heading "Get access your personal hub for clarity and productivity" [level=2] [ref=f28e229]
+  - generic [ref=f28e230]:
+    - combobox "Language" [ref=f28e232] [cursor=pointer]:
+      - option "English" [selected]
+      - option "हिन्दी"
+    - generic [ref=f28e233]:
+      - generic [ref=f28e234]:
+        - heading "Welcome back" [level=1] [ref=f28e238]
+        - paragraph [ref=f28e239]: Access your leads, listings and broker workflow from one clean workspace.
+        - generic [ref=f28e242]:
+          - button "Continue with Google. Opens in new tab" [ref=f28e244] [cursor=pointer]:
+            - generic [ref=f28e246]: Continue with Google
+          - iframe
+      - generic [ref=f28e256]:
+        - button "Email & Password" [ref=f28e257] [cursor=pointer]
+        - button "Phone & OTP" [ref=f28e258] [cursor=pointer]
+      - generic [ref=f28e259]:
+        - generic [ref=f28e260]:
+          - generic [ref=f28e261]: Your email or mobile
+          - textbox "you@propertyserch.com or 9876543210" [ref=f28e263]: broker.roletest@propertyserch.com
+        - generic [ref=f28e264]:
+          - generic [ref=f28e265]: Password
+          - generic [ref=f28e266]:
+            - textbox "••••••••" [ref=f28e267]: Broker@1234
+            - button [ref=f28e268] [cursor=pointer]
+        - generic [ref=f28e273]:
+          - checkbox "Remember me" [ref=f28e274]
+          - text: Remember me
+        - button "Sign in" [ref=f28e275] [cursor=pointer]
+      - paragraph [ref=f28e279]:
+        - text: New to PropertySerch?
+        - link "Sign up" [ref=f28e280] [cursor=pointer]:
+          - /url: /register

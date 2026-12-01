@@ -1,0 +1,465 @@
+- generic [ref=f6e2]:
+  - generic [ref=f6e50]:
+    - generic [ref=f6e51]:
+      - paragraph [ref=f6e52]: Install PropertySerch
+      - paragraph [ref=f6e53]: Open faster and get alerts on new matches.
+    - button "Install" [ref=f6e54] [cursor=pointer]
+    - button "Not now" [ref=f6e55] [cursor=pointer]: ✕
+  - main [ref=f6e59]:
+    - generic [ref=f6e60]:
+      - generic [ref=f6e61]:
+        - generic [ref=f6e64]:
+          - generic [ref=f6e65]:
+            - generic [ref=f6e66]: Private
+            - generic [ref=f6e67]: Your contact details stay private on every enquiry
+          - generic [ref=f6e69]:
+            - generic [ref=f6e70]: Support
+            - generic [ref=f6e71]: An A R Buildwel representative handles every enquiry
+          - generic [ref=f6e73]:
+            - generic [ref=f6e74]: Post
+            - generic [ref=f6e75]: Post your requirement or property on the website, WhatsApp or Telegram
+          - generic [ref=f6e77]:
+            - generic [ref=f6e78]: Private
+            - generic [ref=f6e79]: Your contact details stay private on every enquiry
+          - generic [ref=f6e81]:
+            - generic [ref=f6e82]: Support
+            - generic [ref=f6e83]: An A R Buildwel representative handles every enquiry
+          - generic [ref=f6e85]:
+            - generic [ref=f6e86]: Post
+            - generic [ref=f6e87]: Post your requirement or property on the website, WhatsApp or Telegram
+        - generic [ref=f6e88]:
+          - generic [ref=f6e89]:
+            - link "PropertySerch A brand of A R Buildwel" [ref=f6e90] [cursor=pointer]:
+              - /url: /
+              - generic [ref=f6e91]: PropertySerch
+              - generic [ref=f6e92]: A brand of A R Buildwel
+            - generic [ref=f6e94]:
+              - button "City" [ref=f6e95] [cursor=pointer]
+              - generic:
+                - generic:
+                  - button "Gurgaon"
+          - navigation [ref=f6e99]:
+            - generic [ref=f6e100]:
+              - button "Buy" [ref=f6e101] [cursor=pointer]
+              - generic:
+                - generic:
+                  - link "Institutional Properties":
+                    - /url: /buy/institutional-properties
+                  - link "Bank Auction Properties":
+                    - /url: /buy/bank-auction-properties
+                  - link "Special Situation Properties":
+                    - /url: /buy/special-situation-properties
+            - generic [ref=f6e105]:
+              - button "Rent" [ref=f6e106] [cursor=pointer]
+              - generic:
+                - generic:
+                  - link "Family Homes":
+                    - /url: /rent/family-homes
+                  - link "Studio Homes":
+                    - /url: /rent/studio-homes
+                  - link "PG & Co-living":
+                    - /url: /rent/pg-co-living
+                  - link "Furnished Flats":
+                    - /url: /rent/furnished-flats
+            - generic [ref=f6e110]:
+              - button "Sell" [ref=f6e111] [cursor=pointer]
+              - generic:
+                - generic:
+                  - link "List Property":
+                    - /url: /sell/list-property
+                  - link "Property Valuation":
+                    - /url: /sell/property-valuation
+                  - link "Owner Services":
+                    - /url: /sell/owner-services
+                  - link "Broker Tools":
+                    - /url: /sell/broker-tools
+            - generic [ref=f6e115]:
+              - button "Services" [ref=f6e116] [cursor=pointer]
+              - generic:
+                - generic:
+                  - link "Due Diligence":
+                    - /url: /due-diligence
+                  - link "Legal Coordination":
+                    - /url: /legal-coordination
+                  - link "Loan Assistance":
+                    - /url: /loan-assistance
+                  - link "Insurance":
+                    - /url: /insurance
+                  - link "Fees & Pricing":
+                    - /url: /pricing
+                  - link "Property Calculators":
+                    - /url: /tools
+                  - link "Partner With Us":
+                    - /url: /partner-with-us
+                  - link "Get Involved":
+                    - /url: /services/get-involved
+            - generic [ref=f6e120]:
+              - button "News & Guide" [ref=f6e121] [cursor=pointer]
+              - generic:
+                - generic:
+                  - link "Blogs & Insights":
+                    - /url: /news-guide/insights-guides
+          - generic [ref=f6e125]:
+            - combobox "Language" [ref=f6e126] [cursor=pointer]:
+              - option "English" [selected]
+              - option "हिन्दी"
+            - generic [ref=f6e127]:
+              - button "T Test" [ref=f6e128] [cursor=pointer]:
+                - generic [ref=f6e129]: T
+                - generic [ref=f6e130]: Test
+              - generic:
+                - paragraph: Signed in as test.customer@propertyserch.com
+                - link "My Dashboard":
+                  - /url: /dashboard
+                - link "Saved Properties":
+                  - /url: /dashboard/saved
+                - link "My Enquiries":
+                  - /url: /dashboard/enquiries
+                - link "Investor Profile (NRI / HNI)":
+                  - /url: /account/investor-profile
+                - button "Logout"
+            - link "Post Property FREE" [ref=f6e133] [cursor=pointer]:
+              - /url: /sell/list-property
+              - generic [ref=f6e134]: Post Property
+              - generic [ref=f6e135]: FREE
+      - generic [ref=f6e136]:
+        - generic [ref=f6e137]:
+          - generic [ref=f6e138]:
+            - generic [ref=f6e139]: Real Estate Transaction Operating System
+            - heading "Beyond listings. Built for the entire deal" [level=1] [ref=f6e141]
+          - generic [ref=f6e143]:
+            - paragraph [ref=f6e144]: Verified properties, legal facilitation, financing, and closure tracked end-to-end on one platform
+            - paragraph [ref=f6e145]: Not a portal, an operating system for real estate transactions
+          - generic [ref=f6e146]:
+            - generic [ref=f6e147]:
+              - button "Buy" [ref=f6e148] [cursor=pointer]
+              - button "Rent" [ref=f6e149] [cursor=pointer]
+              - button "Commercial" [ref=f6e150] [cursor=pointer]
+              - button "Institutional" [ref=f6e151] [cursor=pointer]
+            - generic [ref=f6e152]:
+              - combobox "Search City, Locality or Landmark" [ref=f6e156]
+              - textbox "Property Type" [ref=f6e160]
+              - textbox "Budget" [ref=f6e164]
+              - button "Search" [ref=f6e165] [cursor=pointer]
+          - generic [ref=f6e169]:
+            - generic [ref=f6e170]: Are you a Property Owner?
+            - generic [ref=f6e171]: Post for FREE
+          - generic [ref=f6e172]: Verified users • Secure contact • End-to-end tracking
+        - generic [ref=f6e173]:
+          - generic [ref=f6e174]:
+            - generic [ref=f6e175]:
+              - heading "Latest Listings" [level=2] [ref=f6e176]
+              - paragraph [ref=f6e177]: Newly listed properties across our cities
+            - link "View All" [ref=f6e178] [cursor=pointer]:
+              - /url: /properties?purpose=all
+          - generic [ref=f6e181]:
+            - link "Verified ₹25,000 2 BHK Flat for Rent near Metro Sector 62, Noida 2 BHK 950 sq.ft Message via Platform" [ref=f6e182] [cursor=pointer]:
+              - /url: /properties/ba298913-f776-43fd-824b-1a40bfa1eabd
+              - generic [ref=f6e183]: Verified
+              - generic [ref=f6e190]:
+                - generic [ref=f6e192]:
+                  - generic [ref=f6e193]: ₹25,000
+                  - generic [ref=f6e194]: 2 BHK Flat for Rent near Metro
+                - generic [ref=f6e195]: Sector 62, Noida
+                - generic [ref=f6e198]:
+                  - generic [ref=f6e199]: 2 BHK
+                  - generic [ref=f6e202]: 950 sq.ft
+                - generic [ref=f6e205]: Message via Platform
+            - link "Verified ₹1.5 Cr 3 BHK Independent House for Sale Sector 45, Gurgaon 3 BHK 2200 sq.ft Message via Platform" [ref=f6e208] [cursor=pointer]:
+              - /url: /properties/172e0cbd-fa15-4014-807c-79793f95065a
+              - generic [ref=f6e209]: Verified
+              - generic [ref=f6e216]:
+                - generic [ref=f6e218]:
+                  - generic [ref=f6e219]: ₹1.5 Cr
+                  - generic [ref=f6e220]: 3 BHK Independent House for Sale
+                - generic [ref=f6e221]: Sector 45, Gurgaon
+                - generic [ref=f6e224]:
+                  - generic [ref=f6e225]: 3 BHK
+                  - generic [ref=f6e228]: 2200 sq.ft
+                - generic [ref=f6e231]: Message via Platform
+            - link "Verified ₹75 Lakh Spacious 2 BHK Apartment in Sector 56 Sector 56, Gurgaon 2 BHK 1200 sq.ft Message via Platform" [ref=f6e234] [cursor=pointer]:
+              - /url: /properties/997e85b4-80fa-4242-ba64-52b5681e4b77
+              - generic [ref=f6e235]: Verified
+              - generic [ref=f6e242]:
+                - generic [ref=f6e244]:
+                  - generic [ref=f6e245]: ₹75 Lakh
+                  - generic [ref=f6e246]: Spacious 2 BHK Apartment in Sector 56
+                - generic [ref=f6e247]: Sector 56, Gurgaon
+                - generic [ref=f6e250]:
+                  - generic [ref=f6e251]: 2 BHK
+                  - generic [ref=f6e254]: 1200 sq.ft
+                - generic [ref=f6e257]: Message via Platform
+        - img "The full service agency banner" [ref=f6e261]
+        - generic [ref=f6e262]:
+          - generic [ref=f6e263]:
+            - heading "Exclusive in Gurgaon" [level=2] [ref=f6e264]
+            - paragraph [ref=f6e265]: Latest listings in our most active city
+          - link "View All" [ref=f6e266] [cursor=pointer]:
+            - /url: /properties?purpose=all&city=Gurgaon
+        - generic [ref=f6e269]:
+          - link "Verified ₹1.5 Cr 3 BHK Independent House for Sale Sector 45, Gurgaon 3 BHK 2200 sq.ft Message via Platform" [ref=f6e270] [cursor=pointer]:
+            - /url: /properties/172e0cbd-fa15-4014-807c-79793f95065a
+            - generic [ref=f6e271]: Verified
+            - generic [ref=f6e278]:
+              - generic [ref=f6e280]:
+                - generic [ref=f6e281]: ₹1.5 Cr
+                - generic [ref=f6e282]: 3 BHK Independent House for Sale
+              - generic [ref=f6e283]: Sector 45, Gurgaon
+              - generic [ref=f6e286]:
+                - generic [ref=f6e287]: 3 BHK
+                - generic [ref=f6e290]: 2200 sq.ft
+              - generic [ref=f6e293]: Message via Platform
+          - link "Verified ₹75 Lakh Spacious 2 BHK Apartment in Sector 56 Sector 56, Gurgaon 2 BHK 1200 sq.ft Message via Platform" [ref=f6e296] [cursor=pointer]:
+            - /url: /properties/997e85b4-80fa-4242-ba64-52b5681e4b77
+            - generic [ref=f6e297]: Verified
+            - generic [ref=f6e304]:
+              - generic [ref=f6e306]:
+                - generic [ref=f6e307]: ₹75 Lakh
+                - generic [ref=f6e308]: Spacious 2 BHK Apartment in Sector 56
+              - generic [ref=f6e309]: Sector 56, Gurgaon
+              - generic [ref=f6e312]:
+                - generic [ref=f6e313]: 2 BHK
+                - generic [ref=f6e316]: 1200 sq.ft
+              - generic [ref=f6e319]: Message via Platform
+        - generic [ref=f6e323]:
+          - generic [ref=f6e324]:
+            - generic [ref=f6e325]: Every deal carries an Investment Score
+            - heading "Special Situation Properties" [level=3] [ref=f6e326]
+            - paragraph [ref=f6e327]: Curated bank auction, NBFC, and ARC-sourced deals, each carrying an Investment Score. Access for verified brokers, NRI, and HNI users.
+            - generic [ref=f6e328]:
+              - generic [ref=f6e329]: Investment Score
+              - generic [ref=f6e330]: Liquidity Score
+              - generic [ref=f6e331]: Do your own due diligence
+            - button "View Curated Deals" [ref=f6e332] [cursor=pointer]
+            - paragraph [ref=f6e333]: Special situation property. Independent legal and financial due diligence required before proceeding.
+          - generic [ref=f6e334]:
+            - heading "Need financing?" [level=3] [ref=f6e335]
+            - paragraph [ref=f6e336]: Home loan, construction finance, loan against property, and NRI mortgage across leading banks and NBFCs.
+            - generic [ref=f6e337]: ₹10L - ₹100Cr
+            - button "Check Eligibility" [ref=f6e338] [cursor=pointer]
+            - paragraph [ref=f6e339]: Loan eligibility subject to lender assessment and applicable T&Cs.
+        - generic [ref=f6e343]:
+          - generic [ref=f6e344]:
+            - generic [ref=f6e345]: Institutional Marketplace
+            - heading "Buy or sell a school, college, or university. Confidentially." [level=3] [ref=f6e347]:
+              - text: Buy or sell a school, college, or
+              - generic [ref=f6e348]: university. Confidentially.
+            - paragraph [ref=f6e349]: A nine-stage structured pipeline - Intent, Buyer Qualification, NDA, Data Room, Site Visit, Valuation, Legal Due Diligence, Offer, Closure. Institution identity and financials stay masked until a signed NDA unlocks access.
+            - generic [ref=f6e350]:
+              - button "Contact Institutional Desk" [ref=f6e351] [cursor=pointer]
+              - button "Sample Data Room" [ref=f6e352] [cursor=pointer]
+            - paragraph [ref=f6e353]: Institution identity and financials stay masked until a signed NDA unlocks access.
+          - img "Buy or sell" [ref=f6e355]
+        - generic [ref=f6e357]:
+          - generic [ref=f6e359]:
+            - heading "Your India property. Managed while you're abroad." [level=3] [ref=f6e360]
+            - paragraph [ref=f6e361]: A dedicated relationship manager handles renting, repairs, and tax payments on your behalf. One point of contact, one simple monthly fee, no visits required.
+            - generic [ref=f6e362]:
+              - paragraph [ref=f6e369]: Tenant placement & rent collection
+              - paragraph [ref=f6e374]: Repairs & maintenance coordination
+              - paragraph [ref=f6e381]: Property tax & statutory payments
+            - button "Talk to a Relationship Manager" [ref=f6e382] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e384]: →
+            - generic [ref=f6e386]:
+              - generic [ref=f6e387]: i
+              - paragraph [ref=f6e389]: Service fees are billed monthly and communicated upfront; tax rules vary by state and individual situation. Consult a qualified CA before transacting.
+          - generic [ref=f6e391]:
+            - generic [ref=f6e392]:
+              - generic [ref=f6e393]: Dedicated Manager · One Point of Contact
+              - heading "Tension-free ownership, from anywhere" [level=3] [ref=f6e398]: Tension-free ownership,from anywhere
+              - paragraph [ref=f6e399]: Whether you're in Dubai, London, or Singapore, your relationship manager keeps your property earning, maintained, and compliant with regular updates, so you're never left wondering.
+              - button "View NRI Property Management" [ref=f6e400] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f6e402]: →
+            - generic [ref=f6e403]:
+              - paragraph [ref=f6e407]:
+                - generic [ref=f6e408]: Always updated,
+                - generic [ref=f6e409]: wherever you are
+              - paragraph [ref=f6e413]:
+                - generic [ref=f6e414]: Compliant &
+                - generic [ref=f6e415]: well maintained
+              - paragraph [ref=f6e419]:
+                - generic [ref=f6e420]: Earnings
+                - generic [ref=f6e421]: that stay on track
+        - generic [ref=f6e423]:
+          - heading "Fractional Ownership - for every kind of investor" [level=3] [ref=f6e433]:
+            - text: Fractional Ownership -
+            - generic [ref=f6e434]: for every kind of investor
+          - paragraph [ref=f6e435]: Beyond our HNI & NRI SPV opportunities in the ₹10 Cr-₹100 Cr range, we're also building a path for smaller-ticket investors to participate in professionally managed real estate valued between ₹1 Cr and ₹10 Cr - structured through its own dedicated vehicle.
+          - button "Register Your Interest →" [ref=f6e436] [cursor=pointer]:
+            - text: Register Your Interest
+            - generic [ref=f6e437]: →
+          - generic [ref=f6e439]:
+            - paragraph [ref=f6e449]: For everykind of investor
+            - paragraph [ref=f6e459]: Professionallymanagedreal estate
+            - paragraph [ref=f6e466]: Structured throughits own dedicatedvehicle
+            - paragraph [ref=f6e473]: Secure.Transparent.Compliant.
+          - img "Fractional ownership real estate" [ref=f6e478]
+          - paragraph [ref=f6e484]: Built for trust.Designed forperformance.
+          - generic [ref=f6e486]:
+            - generic [ref=f6e487]: i
+            - paragraph [ref=f6e488]: Coming soon, subject to regulatory structuring. Not currently open for subscription. Not a public offer or solicitation.
+        - generic [ref=f6e489]:
+          - generic [ref=f6e490]:
+            - heading "Grow your business on PropertySerch" [level=3] [ref=f6e491]
+            - paragraph [ref=f6e492]: Join brokers and builders already running their entire pipeline - from first WhatsApp message to signed closure - on one system.
+            - generic [ref=f6e493]:
+              - article [ref=f6e494]:
+                - heading "Become a Broker Partner" [level=4] [ref=f6e495]
+                - paragraph [ref=f6e496]: Post in 60 seconds Straight from WhatsApp — auto-structured into your CRM.
+                - link "Join Network" [ref=f6e497] [cursor=pointer]:
+                  - /url: /services/get-involved
+                  - generic [aria-hidden] [ref=f6e499]: →
+              - article [ref=f6e500]:
+                - heading "Become a Builder Partner" [level=4] [ref=f6e501]
+                - paragraph [ref=f6e502]: Free CRM workspace Every lead scored Hot, Warm, or Cold — automatically..
+                - link "Grow Your Business" [ref=f6e503] [cursor=pointer]:
+                  - /url: /services/get-involved
+                  - generic [aria-hidden] [ref=f6e505]: →
+              - article [ref=f6e506]:
+                - heading "Become a Franchise Partner" [level=4] [ref=f6e507]
+                - paragraph [ref=f6e508]: SLA-tracked pipeline See exactly where every deal stands, and what's overdue..
+                - link "Get Started" [ref=f6e509] [cursor=pointer]:
+                  - /url: /services/get-involved
+                  - generic [aria-hidden] [ref=f6e511]: →
+          - generic [ref=f6e513]:
+            - generic [ref=f6e514]:
+              - heading "Controlled Contact" [level=4] [ref=f6e524]
+              - paragraph [ref=f6e526]: Numbers, emails & links auto-blocked publicly
+            - generic [ref=f6e527]:
+              - heading "Trust Score" [level=4] [ref=f6e535]
+              - paragraph [ref=f6e537]: Fraud & duplicate detection on every listing
+            - generic [ref=f6e538]:
+              - heading "Institutional Marketplace" [level=4] [ref=f6e546]
+              - paragraph [ref=f6e548]: India's first for schools & colleges
+            - generic [ref=f6e549]:
+              - heading "NRI Dashboard" [level=4] [ref=f6e558]
+              - paragraph [ref=f6e560]: Manage your India property from anywhere
+            - generic [ref=f6e561]:
+              - heading "Legal Network" [level=4] [ref=f6e570]
+              - paragraph [ref=f6e572]: Connect with verified property lawyers
+        - generic [ref=f6e575]:
+          - generic [ref=f6e576]:
+            - generic [ref=f6e577]: Exclusive Access · HNI & NRI
+            - generic [ref=f6e578]:
+              - generic [ref=f6e579]:
+                - generic [ref=f6e581]:
+                  - generic [ref=f6e582]: "01"
+                  - generic [ref=f6e583]: By invitation, subject to eligibility
+                - generic [ref=f6e586]:
+                  - generic [ref=f6e587]: "02"
+                  - generic [ref=f6e588]: Assets in the Rs10 Cr - Rs100 Cr range
+                - generic [ref=f6e591]:
+                  - generic [ref=f6e592]: "03"
+                  - generic [ref=f6e593]: Independently valued & professionally managed
+              - generic [ref=f6e594]:
+                - heading "Own a share of premium real estate. Not the whole property." [level=2] [ref=f6e595]:
+                  - text: Own a share of premium real estate.
+                  - generic [ref=f6e596]: Not the whole property.
+                - paragraph [ref=f6e597]: Available only to verified, eligible investors — not a public offer or solicitation. Returns are not guaranteed. Investment involves risk; independent legal and financial due diligence is required before proceeding.
+                - generic [ref=f6e599]:
+                  - button "Register Your Interest" [ref=f6e600] [cursor=pointer]:
+                    - generic [aria-hidden] [ref=f6e602]: →
+                  - button "For NRI & HNI Investors" [ref=f6e603] [cursor=pointer]
+          - generic [ref=f6e604]:
+            - img "Premium real estate" [ref=f6e605]
+            - generic [ref=f6e607]:
+              - generic [ref=f6e608]: Verified Access
+              - paragraph [ref=f6e616]: An invite-only opportunity structured through a dedicated Private Limited SPV, managed with an empanelled CA/CS and independent valuer at every step. Details are shared only after eligibility is confirmed.
+        - generic [ref=f6e619]:
+          - generic [ref=f6e620]:
+            - heading "Popular Real Estate Guides" [level=4] [ref=f6e621]
+            - link "5 Things to Check Before Buying in Gurgaon 1 MIN READ" [ref=f6e623] [cursor=pointer]:
+              - /url: /news-guide/article/5-things-to-check-before-buying-in-gurgaon
+              - generic [ref=f6e627]:
+                - generic [ref=f6e628]: 5 Things to Check Before Buying in Gurgaon
+                - generic [ref=f6e629]: 1 MIN READ
+          - generic [ref=f6e630]:
+            - heading "Popular Searches" [level=4] [ref=f6e631]
+            - generic [ref=f6e632]: Flats for sale in Gurgaon
+          - generic [ref=f6e634]:
+            - heading "Why PropertySerch" [level=4] [ref=f6e635]
+            - generic [ref=f6e636]:
+              - generic [ref=f6e637]: Verified Users
+              - generic [ref=f6e638]: Private Contact Protection
+              - generic [ref=f6e639]: End-to-End Assistance
+      - generic [ref=f6e641]:
+        - generic [ref=f6e642]:
+          - generic [ref=f6e643]:
+            - generic [ref=f6e644]: PropertySerch
+            - generic [ref=f6e645]: Wholly owned by A R Buildwel
+            - paragraph [ref=f6e646]: Beyond Listings. Built for Deals. A Real Estate Transaction Operating System, wholly owned by A R Buildwel, G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+            - generic [ref=f6e647]:
+              - img "Facebook" [ref=f6e648]
+              - img "X" [ref=f6e649]
+              - img "Instagram" [ref=f6e650]
+              - img "LinkedIn" [ref=f6e651]
+          - generic [ref=f6e652]:
+            - generic [ref=f6e653]: Platform
+            - generic [ref=f6e654]:
+              - link "For Buyers & Tenants" [ref=f6e655] [cursor=pointer]:
+                - /url: /for-buyers
+              - link "For Sellers & Owners" [ref=f6e656] [cursor=pointer]:
+                - /url: /for-sellers
+              - link "For Brokers" [ref=f6e657] [cursor=pointer]:
+                - /url: /for-brokers
+              - link "Post Property" [ref=f6e658] [cursor=pointer]:
+                - /url: /sell/list-property
+              - link "Post Requirements" [ref=f6e659] [cursor=pointer]:
+                - /url: /post-requirement
+              - link "Buyer Requirements" [ref=f6e660] [cursor=pointer]:
+                - /url: /requirements
+              - link "Broker CRM" [ref=f6e661] [cursor=pointer]:
+                - /url: https://property-dashboard-one-navy.vercel.app/
+              - link "Fees & Pricing" [ref=f6e662] [cursor=pointer]:
+                - /url: /pricing
+          - generic [ref=f6e663]:
+            - generic [ref=f6e664]: Services
+            - generic [ref=f6e665]:
+              - link "Bank Auction Properties" [ref=f6e666] [cursor=pointer]:
+                - /url: /buy/bank-auction-properties
+              - link "Special Situation Properties" [ref=f6e667] [cursor=pointer]:
+                - /url: /buy/special-situation-properties
+              - link "Institutional" [ref=f6e668] [cursor=pointer]:
+                - /url: /institutional
+              - link "For NRIs" [ref=f6e669] [cursor=pointer]:
+                - /url: /for-nri
+              - link "For HNI Investors" [ref=f6e670] [cursor=pointer]:
+                - /url: /for-hni
+              - link "Due Diligence" [ref=f6e671] [cursor=pointer]:
+                - /url: /due-diligence
+              - link "Legal Coordination" [ref=f6e672] [cursor=pointer]:
+                - /url: /legal-coordination
+              - link "Loan Assistance" [ref=f6e673] [cursor=pointer]:
+                - /url: /loan-assistance
+              - link "Insurance" [ref=f6e674] [cursor=pointer]:
+                - /url: /insurance
+              - link "Investment Calculators" [ref=f6e675] [cursor=pointer]:
+                - /url: /tools
+          - generic [ref=f6e676]:
+            - generic [ref=f6e677]: Company
+            - generic [ref=f6e678]:
+              - link "About Us" [ref=f6e679] [cursor=pointer]:
+                - /url: /about
+              - link "Contact" [ref=f6e680] [cursor=pointer]:
+                - /url: /contact
+              - link "Partner With Us" [ref=f6e681] [cursor=pointer]:
+                - /url: /partner-with-us
+              - link "Advertise" [ref=f6e682] [cursor=pointer]:
+                - /url: /advertise
+              - link "Careers & City Requests" [ref=f6e683] [cursor=pointer]:
+                - /url: /services/get-involved
+              - link "Blogs & Insights" [ref=f6e684] [cursor=pointer]:
+                - /url: /news-guide/insights-guides
+              - link "Legal & Compliance" [ref=f6e685] [cursor=pointer]:
+                - /url: /legal
+        - generic [ref=f6e687]:
+          - generic [ref=f6e688]: (c) 2026 A R Buildwel · PropertySerch.com · G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+          - generic [ref=f6e689]:
+            - link "TERMS OF SERVICE" [ref=f6e690] [cursor=pointer]:
+              - /url: /legal#terms
+            - link "PRIVACY POLICY" [ref=f6e691] [cursor=pointer]:
+              - /url: /legal#privacy
+            - link "STATUS" [ref=f6e692] [cursor=pointer]:
+              - /url: /status
+            - link "RERA COMPLIANCE" [ref=f6e693] [cursor=pointer]:
+              - /url: /legal#rera

@@ -1,0 +1,43 @@
+- main [ref=f34e3]:
+  - generic [ref=f34e5]:
+    - generic [ref=f34e6]:
+      - link "PropertySerch" [ref=f34e8] [cursor=pointer]:
+        - /url: /
+      - heading "Log in or create your account" [level=1] [ref=f34e10]
+      - paragraph [ref=f34e11]: Create a free PropertySerch account to get more from every search.
+    - generic [ref=f34e13]:
+      - paragraph [ref=f34e16]: Log In
+      - generic [ref=f34e17]:
+        - button "Email & Password" [ref=f34e18] [cursor=pointer]
+        - button "Phone & OTP" [ref=f34e19] [cursor=pointer]
+      - generic [ref=f34e20]:
+        - generic [ref=f34e21]:
+          - generic [ref=f34e22]: Are you
+          - generic [ref=f34e23]:
+            - generic [ref=f34e24]:
+              - radio "Buyer/Tenant/Owner" [checked] [ref=f34e25]
+              - generic [ref=f34e26]: Buyer/Tenant/Owner
+            - generic [ref=f34e27]:
+              - radio "Agent" [ref=f34e28]
+              - generic [ref=f34e29]: Agent
+            - generic [ref=f34e30]:
+              - radio "Builder" [ref=f34e31]
+              - generic [ref=f34e32]: Builder
+        - generic [ref=f34e33]:
+          - generic [ref=f34e34]: Email ID or Mobile Number
+          - textbox "Email ID or Mobile Number" [ref=f34e36]:
+            - /placeholder: Enter your email address or mobile number
+            - text: test.customer@propertyserch.com
+        - generic [ref=f34e37]:
+          - generic [ref=f34e38]: Password
+          - generic [ref=f34e39]:
+            - textbox "Password Show" [ref=f34e40]:
+              - /placeholder: Enter your password
+              - text: Test@1234
+            - button "Show" [ref=f34e42] [cursor=pointer]
+        - button "Log In" [ref=f34e43] [cursor=pointer]
+      - generic [ref=f34e44]: Or login with
+      - generic [ref=f34e48]:
+        - text: Don't have an account?
+        - link "Sign Up" [ref=f34e49] [cursor=pointer]:
+          - /url: /register

@@ -1,0 +1,277 @@
+- main [ref=f11e3]:
+  - generic [ref=f11e4]:
+    - generic [ref=f11e7]:
+      - generic [ref=f11e8]:
+        - generic [ref=f11e9]: Private
+        - generic [ref=f11e10]: Your contact details stay private on every enquiry
+      - generic [ref=f11e12]:
+        - generic [ref=f11e13]: Support
+        - generic [ref=f11e14]: An A R Buildwel representative handles every enquiry
+      - generic [ref=f11e16]:
+        - generic [ref=f11e17]: Post
+        - generic [ref=f11e18]: Post your requirement or property on the website, WhatsApp or Telegram
+      - generic [ref=f11e20]:
+        - generic [ref=f11e21]: Private
+        - generic [ref=f11e22]: Your contact details stay private on every enquiry
+      - generic [ref=f11e24]:
+        - generic [ref=f11e25]: Support
+        - generic [ref=f11e26]: An A R Buildwel representative handles every enquiry
+      - generic [ref=f11e28]:
+        - generic [ref=f11e29]: Post
+        - generic [ref=f11e30]: Post your requirement or property on the website, WhatsApp or Telegram
+    - generic [ref=f11e31]:
+      - generic [ref=f11e32]:
+        - link "PropertySerch A brand of A R Buildwel" [ref=f11e33] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f11e34]: PropertySerch
+          - generic [ref=f11e35]: A brand of A R Buildwel
+        - button "City" [ref=f11e38] [cursor=pointer]
+      - navigation [ref=f11e42]:
+        - generic [ref=f11e43]:
+          - button "Buy" [ref=f11e44] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Institutional Properties":
+                - /url: /buy/institutional-properties
+              - link "Bank Auction Properties":
+                - /url: /buy/bank-auction-properties
+              - link "Special Situation Properties":
+                - /url: /buy/special-situation-properties
+        - generic [ref=f11e48]:
+          - button "Rent" [ref=f11e49] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Family Homes":
+                - /url: /rent/family-homes
+              - link "Studio Homes":
+                - /url: /rent/studio-homes
+              - link "PG & Co-living":
+                - /url: /rent/pg-co-living
+              - link "Furnished Flats":
+                - /url: /rent/furnished-flats
+        - generic [ref=f11e53]:
+          - button "Sell" [ref=f11e54] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "List Property":
+                - /url: /sell/list-property
+              - link "Property Valuation":
+                - /url: /sell/property-valuation
+              - link "Owner Services":
+                - /url: /sell/owner-services
+              - link "Broker Tools":
+                - /url: /sell/broker-tools
+        - generic [ref=f11e58]:
+          - button "Services" [ref=f11e59] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Due Diligence":
+                - /url: /due-diligence
+              - link "Legal Coordination":
+                - /url: /legal-coordination
+              - link "Loan Assistance":
+                - /url: /loan-assistance
+              - link "Insurance":
+                - /url: /insurance
+              - link "Fees & Pricing":
+                - /url: /pricing
+              - link "Property Calculators":
+                - /url: /tools
+              - link "Partner With Us":
+                - /url: /partner-with-us
+              - link "Get Involved":
+                - /url: /services/get-involved
+        - generic [ref=f11e63]:
+          - button "News & Guide" [ref=f11e64] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Blogs & Insights":
+                - /url: /news-guide/insights-guides
+      - generic [ref=f11e68]:
+        - combobox "Language" [ref=f11e133] [cursor=pointer]:
+          - option "English" [selected]
+          - option "हिन्दी"
+        - generic [ref=f11e69]:
+          - button "T Test" [ref=f11e70] [cursor=pointer]:
+            - generic [ref=f11e71]: T
+            - generic [ref=f11e72]: Test
+          - generic:
+            - paragraph: Signed in as test.customer@propertyserch.com
+            - link "My Dashboard":
+              - /url: /dashboard
+            - link "Saved Properties":
+              - /url: /dashboard/saved
+            - link "My Enquiries":
+              - /url: /dashboard/enquiries
+            - link "Investor Profile (NRI / HNI)":
+              - /url: /account/investor-profile
+            - button "Logout"
+        - link "Post Property FREE" [ref=f11e75] [cursor=pointer]:
+          - /url: /sell/list-property
+          - generic [ref=f11e76]: Post Property
+          - generic [ref=f11e77]: FREE
+  - navigation "Breadcrumb" [ref=f11e135]:
+    - link "Home" [ref=f11e136] [cursor=pointer]:
+      - /url: /
+    - generic [aria-hidden] [ref=f11e137]: ">"
+    - link "Gurgaon" [ref=f11e138] [cursor=pointer]:
+      - /url: /properties?city=Gurgaon
+    - generic [aria-hidden] [ref=f11e139]: ">"
+    - generic [ref=f11e140]: Spacious 2 BHK Apartment in Sector 56
+  - generic [ref=f11e143]:
+    - generic [ref=f11e144]:
+      - generic [ref=f11e145]:
+        - generic [ref=f11e146]:
+          - heading "Spacious 2 BHK Apartment in Sector 56" [level=1] [ref=f11e148]
+          - paragraph [ref=f11e149]: Sector 56, Gurgaon
+        - generic [ref=f11e153]: ₹75 Lakh
+      - generic [ref=f11e155]:
+        - generic [ref=f11e156]:
+          - generic [ref=f11e157]: Configuration
+          - generic [ref=f11e158]: 2 BHK Apartment
+        - generic [ref=f11e161]:
+          - generic [ref=f11e162]: Area
+          - generic [ref=f11e163]: 1200 sq.ft
+      - generic [ref=f11e166]:
+        - heading "Property Details" [level=2] [ref=f11e167]
+        - generic [ref=f11e169]:
+          - generic [ref=f11e170]: Bathrooms
+          - generic [ref=f11e171]: "2"
+      - generic [ref=f11e172]:
+        - paragraph [ref=f11e173]: "Disclaimer: The information provided on this page is based on data collected from the builder or primary source. PropertySerch.com does not guarantee the accuracy of this information. Buyers are advised to verify details with the developer before making any financial commitment."
+        - generic [ref=f11e174]:
+          - generic [ref=f11e176]:
+            - heading "Reviews for this property" [level=2] [ref=f11e177]
+            - paragraph [ref=f11e178]: From customers who visited, bought or rented it through PropertySerch.
+          - paragraph [ref=f11e179]: No reviews for this property yet.
+          - paragraph [ref=f11e180]:
+            - text: Visited, bought or rented this property through us?
+            - link "Write a review" [ref=f11e181] [cursor=pointer]:
+              - /url: /dashboard/reviews
+            - text: from your dashboard.
+        - generic [ref=f11e182]:
+          - generic [ref=f11e183]:
+            - generic [ref=f11e184]:
+              - heading "Listed by a verified lister" [level=2] [ref=f11e185]
+              - paragraph [ref=f11e186]: First listed on 1 Dec 2026 · 0 completed deals on PropertySerch
+            - generic [ref=f11e187]:
+              - paragraph [ref=f11e188]: 32/100
+              - paragraph [ref=f11e189]: Trust score
+          - generic [ref=f11e190]:
+            - paragraph [ref=f11e191]: No reviews yet
+            - paragraph [ref=f11e192]: Only customers with a closed deal, completed site visit or confirmed lease can review.
+        - paragraph [ref=f11e193]:
+          - text: Something wrong with this listing?
+          - link "Report it" [ref=f11e194] [cursor=pointer]:
+            - /url: /dashboard/disputes?new=1&property=997e85b4-80fa-4242-ba64-52b5681e4b77
+          - text: "- our team reviews every report within 48 hours."
+    - generic [ref=f11e196]:
+      - generic [ref=f11e197]:
+        - heading "Interested in this property?" [level=2] [ref=f11e198]
+        - paragraph [ref=f11e199]: Schedule a personalized site visit via platform or request an expert callback
+        - generic [ref=f11e200]:
+          - button "Enquire Now" [active] [ref=f11e201] [cursor=pointer]
+          - button "Request a call back" [ref=f11e202] [cursor=pointer]
+        - generic [ref=f11e204]:
+          - button "Save" [ref=f11e205] [cursor=pointer]
+          - button "Share" [ref=f11e207] [cursor=pointer]
+        - generic [ref=f11e209]: Your A R Buildwel representative handles your enquiry
+      - link "View more properties in Gurgaon" [ref=f11e211] [cursor=pointer]:
+        - /url: /properties?purpose=all&city=Gurgaon
+      - generic [ref=f11e216]:
+        - generic [ref=f11e217]: PropertySerch Promise
+        - paragraph [ref=f11e218]: Your contact details stay private. Every enquiry goes through your A R Buildwel representative, and any professional fee is agreed with you in advance.
+  - generic [ref=f11e274]:
+    - generic [ref=f11e275]:
+      - generic [ref=f11e276]:
+        - heading "Enquire about this property" [level=3] [ref=f11e277]
+        - paragraph [ref=f11e278]: Spacious 2 BHK Apartment in Sector 56 - Sector 56, Gurgaon. Your A R Buildwel representative will call you back and can arrange a site visit.
+      - button "Close" [ref=f11e279] [cursor=pointer]: ✕
+    - generic [ref=f11e280]:
+      - textbox "Full name" [ref=f11e281]: Test Customer
+      - textbox "Mobile number" [ref=f11e282]: "9876543210"
+      - textbox "Email address" [ref=f11e283]: test.customer@propertyserch.com
+      - textbox "How can we help? (optional)" [ref=f11e284]
+      - button "Request a call back" [ref=f11e285] [cursor=pointer]
+      - paragraph [ref=f11e286]: Your details are shared only with your A R Buildwel representative.
+  - generic [ref=f11e220]:
+    - generic [ref=f11e221]:
+      - generic [ref=f11e222]:
+        - generic [ref=f11e223]: PropertySerch
+        - generic [ref=f11e224]: Wholly owned by A R Buildwel
+        - paragraph [ref=f11e225]: Beyond Listings. Built for Deals. A Real Estate Transaction Operating System, wholly owned by A R Buildwel, G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+        - generic [ref=f11e226]:
+          - img "Facebook" [ref=f11e227]
+          - img "X" [ref=f11e228]
+          - img "Instagram" [ref=f11e229]
+          - img "LinkedIn" [ref=f11e230]
+      - generic [ref=f11e231]:
+        - generic [ref=f11e232]: Platform
+        - generic [ref=f11e233]:
+          - link "For Buyers & Tenants" [ref=f11e234] [cursor=pointer]:
+            - /url: /for-buyers
+          - link "For Sellers & Owners" [ref=f11e235] [cursor=pointer]:
+            - /url: /for-sellers
+          - link "For Brokers" [ref=f11e236] [cursor=pointer]:
+            - /url: /for-brokers
+          - link "Post Property" [ref=f11e237] [cursor=pointer]:
+            - /url: /sell/list-property
+          - link "Post Requirements" [ref=f11e238] [cursor=pointer]:
+            - /url: /post-requirement
+          - link "Buyer Requirements" [ref=f11e239] [cursor=pointer]:
+            - /url: /requirements
+          - link "Broker CRM" [ref=f11e240] [cursor=pointer]:
+            - /url: https://property-dashboard-one-navy.vercel.app/
+          - link "Fees & Pricing" [ref=f11e241] [cursor=pointer]:
+            - /url: /pricing
+      - generic [ref=f11e242]:
+        - generic [ref=f11e243]: Services
+        - generic [ref=f11e244]:
+          - link "Bank Auction Properties" [ref=f11e245] [cursor=pointer]:
+            - /url: /buy/bank-auction-properties
+          - link "Special Situation Properties" [ref=f11e246] [cursor=pointer]:
+            - /url: /buy/special-situation-properties
+          - link "Institutional" [ref=f11e247] [cursor=pointer]:
+            - /url: /institutional
+          - link "For NRIs" [ref=f11e248] [cursor=pointer]:
+            - /url: /for-nri
+          - link "For HNI Investors" [ref=f11e249] [cursor=pointer]:
+            - /url: /for-hni
+          - link "Due Diligence" [ref=f11e250] [cursor=pointer]:
+            - /url: /due-diligence
+          - link "Legal Coordination" [ref=f11e251] [cursor=pointer]:
+            - /url: /legal-coordination
+          - link "Loan Assistance" [ref=f11e252] [cursor=pointer]:
+            - /url: /loan-assistance
+          - link "Insurance" [ref=f11e253] [cursor=pointer]:
+            - /url: /insurance
+          - link "Investment Calculators" [ref=f11e254] [cursor=pointer]:
+            - /url: /tools
+      - generic [ref=f11e255]:
+        - generic [ref=f11e256]: Company
+        - generic [ref=f11e257]:
+          - link "About Us" [ref=f11e258] [cursor=pointer]:
+            - /url: /about
+          - link "Contact" [ref=f11e259] [cursor=pointer]:
+            - /url: /contact
+          - link "Partner With Us" [ref=f11e260] [cursor=pointer]:
+            - /url: /partner-with-us
+          - link "Advertise" [ref=f11e261] [cursor=pointer]:
+            - /url: /advertise
+          - link "Careers & City Requests" [ref=f11e262] [cursor=pointer]:
+            - /url: /services/get-involved
+          - link "Blogs & Insights" [ref=f11e263] [cursor=pointer]:
+            - /url: /news-guide/insights-guides
+          - link "Legal & Compliance" [ref=f11e264] [cursor=pointer]:
+            - /url: /legal
+    - generic [ref=f11e266]:
+      - generic [ref=f11e267]: (c) 2026 A R Buildwel · PropertySerch.com · G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+      - generic [ref=f11e268]:
+        - link "TERMS OF SERVICE" [ref=f11e269] [cursor=pointer]:
+          - /url: /legal#terms
+        - link "PRIVACY POLICY" [ref=f11e270] [cursor=pointer]:
+          - /url: /legal#privacy
+        - link "STATUS" [ref=f11e271] [cursor=pointer]:
+          - /url: /status
+        - link "RERA COMPLIANCE" [ref=f11e272] [cursor=pointer]:
+          - /url: /legal#rera

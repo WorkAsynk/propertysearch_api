@@ -1,0 +1,209 @@
+- generic [ref=f16e1]:
+  - generic [ref=f16e53]:
+    - complementary [ref=f16e54]:
+      - navigation [ref=f16e60]:
+        - generic [ref=f16e62]:
+          - 'link "Overview: Dashboard" [ref=f16e1374] [cursor=pointer]':
+            - /url: /app/dashboard
+          - 'link "Overview: Messages" [ref=f16e1375] [cursor=pointer]':
+            - /url: /app/messages
+          - 'link "Overview: Tasks & Follow-ups" [ref=f16e1376] [cursor=pointer]':
+            - /url: /app/tasks
+        - generic [ref=f16e77]:
+          - 'link "Sales & CRM: Leads" [ref=f16e1377] [cursor=pointer]':
+            - /url: /app/leads
+          - 'link "Sales & CRM: Enquiries" [ref=f16e1378] [cursor=pointer]':
+            - /url: /app/enquiries
+          - 'link "Sales & CRM: Customers" [ref=f16e1379] [cursor=pointer]':
+            - /url: /app/customers
+          - 'link "Sales & CRM: Deal Pipeline" [ref=f16e1380] [cursor=pointer]':
+            - /url: /app/deals
+          - 'link "Sales & CRM: Requirement Marketplace" [ref=f16e1381] [cursor=pointer]':
+            - /url: /app/matching
+          - 'link "Sales & CRM: Lead Sources" [ref=f16e1382] [cursor=pointer]':
+            - /url: /app/lead-sources
+          - 'link "Sales & CRM: Chat listings" [ref=f16e1383] [cursor=pointer]':
+            - /url: /app/chat-intake
+          - 'link "Sales & CRM: Business Leads" [ref=f16e1384] [cursor=pointer]':
+            - /url: /app/business-leads
+          - 'link "Sales & CRM: WhatsApp" [ref=f16e1385] [cursor=pointer]':
+            - /url: /app/whatsapp
+          - 'link "Sales & CRM: AI Qualification" [ref=f16e1386] [cursor=pointer]':
+            - /url: /app/ai
+          - 'link "Sales & CRM: AI credits" [ref=f16e1387] [cursor=pointer]':
+            - /url: /app/ai-credits
+        - generic [ref=f16e123]:
+          - 'link "Listings & projects: Properties" [ref=f16e1388] [cursor=pointer]':
+            - /url: /app/properties
+          - 'link "Listings & projects: Builders" [ref=f16e1389] [cursor=pointer]':
+            - /url: /app/builders
+          - 'link "Listings & projects: Projects" [ref=f16e1390] [cursor=pointer]':
+            - /url: /app/projects
+          - 'link "Listings & projects: Mandates" [ref=f16e1391] [cursor=pointer]':
+            - /url: /app/mandates
+          - 'link "Listings & projects: Opportunity Deals" [ref=f16e1392] [cursor=pointer]':
+            - /url: /app/opportunities
+          - 'link "Listings & projects: Property Exchange" [ref=f16e1393] [cursor=pointer]':
+            - /url: /app/exchange
+          - 'link "Listings & projects: Institutional" [ref=f16e1394] [cursor=pointer]':
+            - /url: /app/institutional
+        - generic [ref=f16e159]:
+          - 'link "Partners & network: Brokers" [ref=f16e1395] [cursor=pointer]':
+            - /url: /app/brokers
+          - 'link "Partners & network: Agencies" [ref=f16e1396] [cursor=pointer]':
+            - /url: /app/agencies
+          - 'link "Partners & network: Co-broking" [ref=f16e1397] [cursor=pointer]':
+            - /url: /app/broker-network
+          - 'link "Partners & network: Onboarding desk" [ref=f16e1398] [cursor=pointer]':
+            - /url: /app/onboarding-desk
+          - 'link "Partners & network: Franchise" [ref=f16e1399] [cursor=pointer]':
+            - /url: /app/franchise
+          - 'link "Partners & network: Representatives" [ref=f16e1400] [cursor=pointer]':
+            - /url: /app/representatives
+          - 'link "Partners & network: Incentives" [ref=f16e1401] [cursor=pointer]':
+            - /url: /app/incentives
+          - 'link "Partners & network: Field Network" [ref=f16e1402] [cursor=pointer]':
+            - /url: /app/field-network
+          - 'link "Partners & network: NRI / HNI Investors" [ref=f16e1403] [cursor=pointer]':
+            - /url: /app/investors
+        - generic [ref=f16e208]:
+          - 'link "Trust & compliance: Trust & Reviews" [ref=f16e1404] [cursor=pointer]':
+            - /url: /app/trust
+          - 'link "Trust & compliance: Reviews" [ref=f16e1405] [cursor=pointer]':
+            - /url: /app/reviews
+          - 'link "Trust & compliance: Suspended accounts" [ref=f16e1406] [cursor=pointer]':
+            - /url: /app/suspensions
+          - 'link "Trust & compliance: Legal Desk" [ref=f16e1407] [cursor=pointer]':
+            - /url: /app/legal
+          - 'link "Trust & compliance: Verification & Fraud" [ref=f16e1408] [cursor=pointer]':
+            - /url: /app/fraud
+          - 'link "Trust & compliance: Compliance & Risk" [ref=f16e1409] [cursor=pointer]':
+            - /url: /app/compliance
+          - 'link "Trust & compliance: Disputes & DD" [ref=f16e1410] [cursor=pointer]':
+            - /url: /app/disputes
+          - 'link "Trust & compliance: Reputation Graph" [ref=f16e1411] [cursor=pointer]':
+            - /url: /app/reputation
+        - generic [ref=f16e244]:
+          - 'link "Finance: Coupons" [ref=f16e1412] [cursor=pointer]':
+            - /url: /app/coupons
+          - 'link "Finance: Tax and payouts" [ref=f16e1413] [cursor=pointer]':
+            - /url: /app/tax
+          - 'link "Finance: Loan & Insurance Desk" [ref=f16e1414] [cursor=pointer]':
+            - /url: /app/finance-desk
+          - 'link "Finance: Invoice Centre" [ref=f16e1415] [cursor=pointer]':
+            - /url: /app/invoices
+          - 'link "Finance: Rewards & Leaderboard" [ref=f16e1416] [cursor=pointer]':
+            - /url: /app/rewards
+          - 'link "Finance: Payments" [ref=f16e1417] [cursor=pointer]':
+            - /url: /app/payments
+        - generic [ref=f16e273]:
+          - 'link "Documents: Document Templates" [ref=f16e1418] [cursor=pointer]':
+            - /url: /app/templates
+          - 'link "Documents: Documents" [ref=f16e1419] [cursor=pointer]':
+            - /url: /app/documents
+        - generic [ref=f16e285]:
+          - 'link "Insights & marketing: Daily market update" [ref=f16e1420] [cursor=pointer]':
+            - /url: /app/market-digest
+          - 'link "Insights & marketing: Notification Intelligence" [ref=f16e1421] [cursor=pointer]':
+            - /url: /app/notification-intelligence
+          - 'link "Insights & marketing: Deal Intelligence" [ref=f16e1422] [cursor=pointer]':
+            - /url: /app/intelligence
+          - 'link "Insights & marketing: Market intelligence" [ref=f16e1423] [cursor=pointer]':
+            - /url: /app/market-intelligence
+          - 'link "Insights & marketing: Advertising" [ref=f16e1424] [cursor=pointer]':
+            - /url: /app/advertising
+          - 'link "Insights & marketing: Audiences" [ref=f16e1425] [cursor=pointer]':
+            - /url: /app/audiences
+          - 'link "Insights & marketing: Reports" [ref=f16e1426] [cursor=pointer]':
+            - /url: /app/reports
+          - 'link "Insights & marketing: Website Content" [ref=f16e1427] [cursor=pointer]':
+            - /url: /app/content
+        - generic [ref=f16e329]:
+          - 'link "Setup & administration: Field Manager" [ref=f16e1428] [cursor=pointer]':
+            - /url: /app/field-manager
+          - 'link "Setup & administration: Site configuration" [ref=f16e1429] [cursor=pointer]':
+            - /url: /app/site-config
+          - 'link "Setup & administration: AI settings" [ref=f16e1430] [cursor=pointer]':
+            - /url: /app/ai-settings
+          - 'link "Setup & administration: Users & Roles" [ref=f16e1431] [cursor=pointer]':
+            - /url: /app/users
+          - 'link "Setup & administration: API & Webhooks" [ref=f16e1432] [cursor=pointer]':
+            - /url: /app/developer
+          - 'link "Setup & administration: Languages" [ref=f16e1433] [cursor=pointer]':
+            - /url: /app/languages
+          - 'link "Setup & administration: Platform status" [ref=f16e1434] [cursor=pointer]':
+            - /url: /app/status
+          - 'link "Setup & administration: Admin Panel" [ref=f16e1435] [cursor=pointer]':
+            - /url: /app/admin
+          - 'link "Setup & administration: Settings" [ref=f16e1436] [cursor=pointer]':
+            - /url: /app/settings
+      - button "Log out" [ref=f16e1437] [cursor=pointer]
+    - generic [ref=f16e380]:
+      - banner [ref=f16e381]:
+        - generic [ref=f16e382]:
+          - heading "Add a new lead" [level=1] [ref=f16e1438]
+          - generic [ref=f16e385]:
+            - textbox "Search leads, properties, customers…" [ref=f16e1439]
+            - button "SA Super Admin Super Admin" [ref=f16e1440] [cursor=pointer]:
+              - generic [ref=f16e394]: SA
+              - generic [ref=f16e395]:
+                - paragraph [ref=f16e396]: Super Admin
+                - paragraph [ref=f16e397]: Super Admin
+            - link "0 credits" [ref=f16e1441] [cursor=pointer]:
+              - /url: /app/ai-credits
+              - generic [ref=f16e406]: "0"
+              - generic [ref=f16e407]: credits
+            - combobox "Language" [ref=f16e1442] [cursor=pointer]:
+              - option "English" [selected]
+              - option "हिन्दी"
+            - button "Settings" [ref=f16e1443] [cursor=pointer]
+            - button "8" [ref=f16e1444] [cursor=pointer]
+      - main [ref=f16e419]:
+        - generic [ref=f16e1171]:
+          - generic [ref=f16e1172]:
+            - heading "Customer" [level=3] [ref=f16e1445]
+            - generic [ref=f16e1174]:
+              - generic [ref=f16e1175]:
+                - generic [ref=f16e1176]: Search customer
+                - textbox "Search by name, email or mobile" [ref=f16e1446]
+              - generic [ref=f16e1178]:
+                - generic [ref=f16e1179]: Customer
+                - button "Lifecycle Test Lead — 9988001122" [ref=f16e1447] [cursor=pointer]
+            - button "Can't find them? Add a new customer" [ref=f16e1448] [cursor=pointer]
+          - generic [ref=f16e1189]:
+            - heading "Requirement" [level=3] [ref=f16e1449]
+            - generic [ref=f16e1191]:
+              - generic [ref=f16e1192]:
+                - generic [ref=f16e1193]: Interested property (optional)
+                - button "None" [ref=f16e1450] [cursor=pointer]
+              - generic [ref=f16e1199]:
+                - generic [ref=f16e1200]: Source
+                - button "website" [ref=f16e1451] [cursor=pointer]
+              - generic [ref=f16e1206]:
+                - generic [ref=f16e1207]: Assign to (optional)
+                - button "Super Admin" [active] [ref=f16e1452] [cursor=pointer]
+          - generic [ref=f16e1213]:
+            - heading "Budget & requirement" [level=3] [ref=f16e1453]
+            - generic [ref=f16e1245]:
+              - generic [ref=f16e1246]:
+                - generic [ref=f16e1247]: Budget min (₹)
+                - spinbutton "e.g. 8000000" [ref=f16e1454]
+              - generic [ref=f16e1249]:
+                - generic [ref=f16e1250]: Budget max (₹)
+                - spinbutton "e.g. 12000000" [ref=f16e1455]
+              - generic [ref=f16e1252]:
+                - generic [ref=f16e1253]: Bedrooms
+                - spinbutton "e.g. 3" [ref=f16e1456]
+              - generic [ref=f16e1255]:
+                - generic [ref=f16e1256]: Property type
+                - button "Any" [ref=f16e1457] [cursor=pointer]
+              - generic [ref=f16e1262]:
+                - generic [ref=f16e1263]: Transaction type
+                - button "Any" [ref=f16e1458] [cursor=pointer]
+            - generic [ref=f16e1269]:
+              - generic [ref=f16e1270]: Notes
+              - textbox "Preferred locations, must-haves, timeline…" [ref=f16e1459]
+          - generic [ref=f16e1216]:
+            - button "Cancel" [ref=f16e1460] [cursor=pointer]
+            - button "Create lead" [ref=f16e1461] [cursor=pointer]
+  - generic [aria-hidden] [ref=f16e719]: "0"

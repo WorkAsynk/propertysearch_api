@@ -1,0 +1,75 @@
+- generic [ref=f20e3]:
+  - complementary [ref=f20e4]:
+    - navigation [ref=f20e10]:
+      - generic [ref=f20e12]:
+        - 'link "Overview: Dashboard" [ref=f20e13] [cursor=pointer]':
+          - /url: /app/dashboard
+        - 'link "Overview: Get started" [ref=f20e19] [cursor=pointer]':
+          - /url: /app/get-started
+        - 'link "Overview: Messages" [ref=f20e25] [cursor=pointer]':
+          - /url: /app/messages
+        - 'link "Overview: Tasks & Follow-ups" [ref=f20e28] [cursor=pointer]':
+          - /url: /app/tasks
+      - generic [ref=f20e33]:
+        - 'link "Sales & CRM: Leads" [ref=f20e34] [cursor=pointer]':
+          - /url: /app/leads
+        - 'link "Sales & CRM: Enquiries" [ref=f20e40] [cursor=pointer]':
+          - /url: /app/enquiries
+        - 'link "Sales & CRM: Customers" [ref=f20e44] [cursor=pointer]':
+          - /url: /app/customers
+        - 'link "Sales & CRM: Deal Pipeline" [ref=f20e48] [cursor=pointer]':
+          - /url: /app/deals
+        - 'link "Sales & CRM: Requirement Marketplace" [ref=f20e51] [cursor=pointer]':
+          - /url: /app/matching
+        - 'link "Sales & CRM: AI credits" [ref=f20e54] [cursor=pointer]':
+          - /url: /app/ai-credits
+      - generic [ref=f20e61]:
+        - 'link "Listings & projects: Properties" [ref=f20e62] [cursor=pointer]':
+          - /url: /app/properties
+        - 'link "Listings & projects: Institutional" [ref=f20e67] [cursor=pointer]':
+          - /url: /app/institutional
+      - 'link "Partners & network: Co-broking" [ref=f20e75] [cursor=pointer]':
+        - /url: /app/broker-network
+      - generic [ref=f20e82]:
+        - 'link "Trust & compliance: Trust & Reviews" [ref=f20e83] [cursor=pointer]':
+          - /url: /app/trust
+        - 'link "Trust & compliance: Disputes & DD" [ref=f20e87] [cursor=pointer]':
+          - /url: /app/disputes
+        - 'link "Trust & compliance: Reputation Graph" [ref=f20e92] [cursor=pointer]':
+          - /url: /app/reputation
+      - generic [ref=f20e101]:
+        - 'link "Finance: Tax and payouts" [ref=f20e102] [cursor=pointer]':
+          - /url: /app/tax
+        - 'link "Finance: Invoice Centre" [ref=f20e107] [cursor=pointer]':
+          - /url: /app/invoices
+        - 'link "Finance: Rewards & Leaderboard" [ref=f20e111] [cursor=pointer]':
+          - /url: /app/rewards
+      - generic [ref=f20e119]:
+        - 'link "Documents: Document Templates" [ref=f20e120] [cursor=pointer]':
+          - /url: /app/templates
+        - 'link "Documents: Documents" [ref=f20e124] [cursor=pointer]':
+          - /url: /app/documents
+      - generic [ref=f20e131]:
+        - 'link "Insights & marketing: Daily market update" [ref=f20e132] [cursor=pointer]':
+          - /url: /app/market-digest
+        - 'link "Insights & marketing: Deal Intelligence" [ref=f20e136] [cursor=pointer]':
+          - /url: /app/intelligence
+        - 'link "Insights & marketing: Market intelligence" [ref=f20e149] [cursor=pointer]':
+          - /url: /app/market-intelligence
+      - 'link "Setup & administration: API & Webhooks" [ref=f20e154] [cursor=pointer]':
+        - /url: /app/developer
+    - button "Log out" [ref=f20e159] [cursor=pointer]
+  - generic [ref=f20e163]:
+    - banner [ref=f20e164]:
+      - generic [ref=f20e165]:
+        - heading "Dashboard" [level=1] [ref=f20e167]
+        - generic [ref=f20e168]:
+          - textbox "Search leads, properties, customers…" [ref=f20e174]
+          - button "BR Broker Role Test Broker / Agent" [ref=f20e176] [cursor=pointer]:
+            - generic [ref=f20e177]: BR
+            - generic [ref=f20e178]:
+              - paragraph [ref=f20e179]: Broker Role Test
+              - paragraph [ref=f20e180]: Broker / Agent
+          - button "Settings" [ref=f20e183] [cursor=pointer]
+          - button "Notifications" [ref=f20e188] [cursor=pointer]
+    - main [ref=f20e192]

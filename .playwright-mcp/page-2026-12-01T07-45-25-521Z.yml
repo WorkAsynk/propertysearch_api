@@ -1,0 +1,327 @@
+- generic [active] [ref=f28e1]:
+  - generic [ref=f28e282]:
+    - complementary [ref=f28e283]:
+      - navigation [ref=f28e289]:
+        - generic [ref=f28e291]:
+          - 'link "Overview: Dashboard" [ref=f28e292] [cursor=pointer]':
+            - /url: /app/dashboard
+          - 'link "Overview: Messages" [ref=f28e298] [cursor=pointer]':
+            - /url: /app/messages
+          - 'link "Overview: Tasks & Follow-ups" [ref=f28e301] [cursor=pointer]':
+            - /url: /app/tasks
+        - generic [ref=f28e306]:
+          - 'link "Sales & CRM: Leads" [ref=f28e307] [cursor=pointer]':
+            - /url: /app/leads
+          - 'link "Sales & CRM: Enquiries" [ref=f28e313] [cursor=pointer]':
+            - /url: /app/enquiries
+          - 'link "Sales & CRM: Customers" [ref=f28e317] [cursor=pointer]':
+            - /url: /app/customers
+          - 'link "Sales & CRM: Deal Pipeline" [ref=f28e321] [cursor=pointer]':
+            - /url: /app/deals
+          - 'link "Sales & CRM: Requirement Marketplace" [ref=f28e324] [cursor=pointer]':
+            - /url: /app/matching
+          - 'link "Sales & CRM: Lead Sources" [ref=f28e327] [cursor=pointer]':
+            - /url: /app/lead-sources
+          - 'link "Sales & CRM: Chat listings" [ref=f28e331] [cursor=pointer]':
+            - /url: /app/chat-intake
+          - 'link "Sales & CRM: Business Leads" [ref=f28e335] [cursor=pointer]':
+            - /url: /app/business-leads
+          - 'link "Sales & CRM: WhatsApp" [ref=f28e339] [cursor=pointer]':
+            - /url: /app/whatsapp
+          - 'link "Sales & CRM: AI Qualification" [ref=f28e342] [cursor=pointer]':
+            - /url: /app/ai
+          - 'link "Sales & CRM: AI credits" [ref=f28e345] [cursor=pointer]':
+            - /url: /app/ai-credits
+        - generic [ref=f28e352]:
+          - 'link "Listings & projects: Properties" [ref=f28e353] [cursor=pointer]':
+            - /url: /app/properties
+          - 'link "Listings & projects: Builders" [ref=f28e358] [cursor=pointer]':
+            - /url: /app/builders
+          - 'link "Listings & projects: Projects" [ref=f28e363] [cursor=pointer]':
+            - /url: /app/projects
+          - 'link "Listings & projects: Mandates" [ref=f28e366] [cursor=pointer]':
+            - /url: /app/mandates
+          - 'link "Listings & projects: Opportunity Deals" [ref=f28e370] [cursor=pointer]':
+            - /url: /app/opportunities
+          - 'link "Listings & projects: Property Exchange" [ref=f28e377] [cursor=pointer]':
+            - /url: /app/exchange
+          - 'link "Listings & projects: Institutional" [ref=f28e381] [cursor=pointer]':
+            - /url: /app/institutional
+        - generic [ref=f28e388]:
+          - 'link "Partners & network: Brokers" [ref=f28e389] [cursor=pointer]':
+            - /url: /app/brokers
+          - 'link "Partners & network: Agencies" [ref=f28e395] [cursor=pointer]':
+            - /url: /app/agencies
+          - 'link "Partners & network: Co-broking" [ref=f28e401] [cursor=pointer]':
+            - /url: /app/broker-network
+          - 'link "Partners & network: Onboarding desk" [ref=f28e407] [cursor=pointer]':
+            - /url: /app/onboarding-desk
+          - 'link "Partners & network: Franchise" [ref=f28e412] [cursor=pointer]':
+            - /url: /app/franchise
+          - 'link "Partners & network: Representatives" [ref=f28e418] [cursor=pointer]':
+            - /url: /app/representatives
+          - 'link "Partners & network: Incentives" [ref=f28e423] [cursor=pointer]':
+            - /url: /app/incentives
+          - 'link "Partners & network: Field Network" [ref=f28e427] [cursor=pointer]':
+            - /url: /app/field-network
+          - 'link "Partners & network: NRI / HNI Investors" [ref=f28e432] [cursor=pointer]':
+            - /url: /app/investors
+        - generic [ref=f28e437]:
+          - 'link "Trust & compliance: Trust & Reviews" [ref=f28e438] [cursor=pointer]':
+            - /url: /app/trust
+          - 'link "Trust & compliance: Reviews" [ref=f28e442] [cursor=pointer]':
+            - /url: /app/reviews
+          - 'link "Trust & compliance: Suspended accounts" [ref=f28e445] [cursor=pointer]':
+            - /url: /app/suspensions
+          - 'link "Trust & compliance: Legal Desk" [ref=f28e448] [cursor=pointer]':
+            - /url: /app/legal
+          - 'link "Trust & compliance: Verification & Fraud" [ref=f28e453] [cursor=pointer]':
+            - /url: /app/fraud
+          - 'link "Trust & compliance: Compliance & Risk" [ref=f28e456] [cursor=pointer]':
+            - /url: /app/compliance
+          - 'link "Trust & compliance: Disputes & DD" [ref=f28e459] [cursor=pointer]':
+            - /url: /app/disputes
+          - 'link "Trust & compliance: Reputation Graph" [ref=f28e464] [cursor=pointer]':
+            - /url: /app/reputation
+        - generic [ref=f28e473]:
+          - 'link "Finance: Coupons" [ref=f28e474] [cursor=pointer]':
+            - /url: /app/coupons
+          - 'link "Finance: Tax and payouts" [ref=f28e478] [cursor=pointer]':
+            - /url: /app/tax
+          - 'link "Finance: Loan & Insurance Desk" [ref=f28e483] [cursor=pointer]':
+            - /url: /app/finance-desk
+          - 'link "Finance: Invoice Centre" [ref=f28e486] [cursor=pointer]':
+            - /url: /app/invoices
+          - 'link "Finance: Rewards & Leaderboard" [ref=f28e490] [cursor=pointer]':
+            - /url: /app/rewards
+          - 'link "Finance: Payments" [ref=f28e497] [cursor=pointer]':
+            - /url: /app/payments
+        - generic [ref=f28e502]:
+          - 'link "Documents: Document Templates" [ref=f28e503] [cursor=pointer]':
+            - /url: /app/templates
+          - 'link "Documents: Documents" [ref=f28e507] [cursor=pointer]':
+            - /url: /app/documents
+        - generic [ref=f28e514]:
+          - 'link "Insights & marketing: Daily market update" [ref=f28e515] [cursor=pointer]':
+            - /url: /app/market-digest
+          - 'link "Insights & marketing: Notification Intelligence" [ref=f28e519] [cursor=pointer]':
+            - /url: /app/notification-intelligence
+          - 'link "Insights & marketing: Deal Intelligence" [ref=f28e525] [cursor=pointer]':
+            - /url: /app/intelligence
+          - 'link "Insights & marketing: Market intelligence" [ref=f28e538] [cursor=pointer]':
+            - /url: /app/market-intelligence
+          - 'link "Insights & marketing: Advertising" [ref=f28e541] [cursor=pointer]':
+            - /url: /app/advertising
+          - 'link "Insights & marketing: Audiences" [ref=f28e545] [cursor=pointer]':
+            - /url: /app/audiences
+          - 'link "Insights & marketing: Reports" [ref=f28e550] [cursor=pointer]':
+            - /url: /app/reports
+          - 'link "Insights & marketing: Website Content" [ref=f28e553] [cursor=pointer]':
+            - /url: /app/content
+        - generic [ref=f28e558]:
+          - 'link "Setup & administration: Field Manager" [ref=f28e559] [cursor=pointer]':
+            - /url: /app/field-manager
+          - 'link "Setup & administration: Site configuration" [ref=f28e563] [cursor=pointer]':
+            - /url: /app/site-config
+          - 'link "Setup & administration: AI settings" [ref=f28e565] [cursor=pointer]':
+            - /url: /app/ai-settings
+          - 'link "Setup & administration: Users & Roles" [ref=f28e578] [cursor=pointer]':
+            - /url: /app/users
+          - 'link "Setup & administration: API & Webhooks" [ref=f28e582] [cursor=pointer]':
+            - /url: /app/developer
+          - 'link "Setup & administration: Languages" [ref=f28e586] [cursor=pointer]':
+            - /url: /app/languages
+          - 'link "Setup & administration: Platform status" [ref=f28e591] [cursor=pointer]':
+            - /url: /app/status
+          - 'link "Setup & administration: Admin Panel" [ref=f28e595] [cursor=pointer]':
+            - /url: /app/admin
+          - 'link "Setup & administration: Settings" [ref=f28e600] [cursor=pointer]':
+            - /url: /app/settings
+      - button "Log out" [ref=f28e605] [cursor=pointer]
+    - generic [ref=f28e609]:
+      - banner [ref=f28e610]:
+        - generic [ref=f28e611]:
+          - heading "Dashboard" [level=1] [ref=f28e613]
+          - generic [ref=f28e614]:
+            - textbox "Search leads, properties, customers…" [ref=f28e620]
+            - button "SA Super Admin Super Admin" [ref=f28e622] [cursor=pointer]:
+              - generic [ref=f28e623]: SA
+              - generic [ref=f28e624]:
+                - paragraph [ref=f28e625]: Super Admin
+                - paragraph [ref=f28e626]: Super Admin
+            - link "0 credits" [ref=f28e629] [cursor=pointer]:
+              - /url: /app/ai-credits
+              - generic [ref=f28e635]: "0"
+              - generic [ref=f28e636]: credits
+            - combobox "Language" [ref=f28e637] [cursor=pointer]:
+              - option "English" [selected]
+              - option "हिन्दी"
+            - button "Settings" [ref=f28e638] [cursor=pointer]
+            - button "8" [ref=f28e643] [cursor=pointer]
+      - main [ref=f28e648]:
+        - generic [ref=f28e650]:
+          - generic [ref=f28e651]:
+            - button [ref=f28e652] [cursor=pointer]:
+              - paragraph [ref=f28e658]: "6"
+              - paragraph [ref=f28e659]: All Leads
+            - button [ref=f28e660] [cursor=pointer]:
+              - paragraph [ref=f28e666]: "0"
+              - paragraph [ref=f28e667]: Follow-ups Due Today
+            - button [ref=f28e668] [cursor=pointer]:
+              - paragraph [ref=f28e677]: "0"
+              - paragraph [ref=f28e678]: Leads Won (This Month)
+            - button [ref=f28e679] [cursor=pointer]:
+              - paragraph [ref=f28e686]: 0%
+              - paragraph [ref=f28e687]: Conversion Rate
+          - generic [ref=f28e688]:
+            - generic [ref=f28e689]:
+              - heading "Needs your attention" [level=3] [ref=f28e690]
+              - generic [ref=f28e691]: 14 items waiting
+            - generic [ref=f28e692]:
+              - button [ref=f28e693] [cursor=pointer]:
+                - paragraph [ref=f28e694]: "5"
+                - paragraph [ref=f28e695]: New enquiries
+                - paragraph [ref=f28e696]: Not contacted yet
+              - button [ref=f28e697] [cursor=pointer]:
+                - paragraph [ref=f28e698]: "1"
+                - paragraph [ref=f28e699]: Open disputes
+                - paragraph [ref=f28e700]: 48-hour resolution
+              - button [ref=f28e701] [cursor=pointer]:
+                - paragraph [ref=f28e702]: "8"
+                - paragraph [ref=f28e703]: New business leads
+                - paragraph [ref=f28e704]: Partners, careers, advertisers
+          - generic [ref=f28e705]:
+            - generic [ref=f28e706]:
+              - generic [ref=f28e707]:
+                - heading "Due today" [level=3] [ref=f28e711]
+                - generic [ref=f28e712]: "0"
+              - paragraph [ref=f28e713]: Nothing due today.
+            - generic [ref=f28e714]:
+              - generic [ref=f28e715]:
+                - heading "Overdue" [level=3] [ref=f28e723]
+                - generic [ref=f28e724]: "0"
+              - paragraph [ref=f28e725]: No overdue follow-ups - nice work.
+          - generic [ref=f28e726]:
+            - generic [ref=f28e727]:
+              - heading "Lead Status" [level=3] [ref=f28e729]
+              - generic [ref=f28e732]:
+                - generic [ref=f28e733]:
+                  - application [ref=f28e736]
+                  - generic:
+                    - generic:
+                      - paragraph: "6"
+                      - paragraph: Total leads
+                - generic [ref=f28e749]:
+                  - generic [ref=f28e750]:
+                    - generic [ref=f28e751]: Won
+                    - generic [ref=f28e754]: "0"
+                  - generic [ref=f28e755]:
+                    - generic [ref=f28e756]: Lost
+                    - generic [ref=f28e759]: "0"
+                  - generic [ref=f28e760]:
+                    - generic [ref=f28e761]: In Progress
+                    - generic [ref=f28e764]: "6"
+            - generic [ref=f28e765]:
+              - heading "Lead Pipeline by Status" [level=3] [ref=f28e767]
+              - application [ref=f28e773]:
+                - generic [ref=f28e787]:
+                  - generic [ref=f28e788]:
+                    - generic [ref=f28e789]: New
+                    - generic [ref=f28e791]: Contacted
+                    - generic [ref=f28e793]: Qualified
+                    - generic [ref=f28e795]: Hot
+                    - generic [ref=f28e797]: Warm
+                    - generic [ref=f28e799]: Cold
+                    - generic [ref=f28e801]: Won
+                    - generic [ref=f28e803]: Lost
+                  - generic [ref=f28e805]:
+                    - generic [ref=f28e806]: "0"
+                    - generic [ref=f28e808]: "2"
+                    - generic [ref=f28e810]: "4"
+                    - generic [ref=f28e812]: "6"
+                    - generic [ref=f28e814]: "8"
+          - generic [ref=f28e816]:
+            - heading "Your Property Inventory" [level=3] [ref=f28e818]
+            - generic [ref=f28e821]:
+              - article [ref=f28e822] [cursor=pointer]:
+                - generic [ref=f28e823]: approved
+                - generic [ref=f28e825]:
+                  - generic [ref=f28e826]:
+                    - heading "2 BHK Flat for Rent near Metro" [level=4] [ref=f28e827]
+                    - paragraph [ref=f28e828]:
+                      - generic [ref=f28e832]: Sector 62, Noida
+                  - paragraph [ref=f28e833]: ₹25,000
+                - generic [ref=f28e834]:
+                  - generic [ref=f28e835]: Bed 2
+                  - generic [ref=f28e836]: Bath 2
+              - article [ref=f28e837] [cursor=pointer]:
+                - generic [ref=f28e838]: approved
+                - generic [ref=f28e840]:
+                  - generic [ref=f28e841]:
+                    - heading "3 BHK Independent House for Sale" [level=4] [ref=f28e842]
+                    - paragraph [ref=f28e843]:
+                      - generic [ref=f28e847]: Sector 45, Gurgaon
+                  - paragraph [ref=f28e848]: ₹0
+                - generic [ref=f28e849]:
+                  - generic [ref=f28e850]: Bed 3
+                  - generic [ref=f28e851]: Bath 3
+              - article [ref=f28e852] [cursor=pointer]:
+                - generic [ref=f28e853]: approved
+                - generic [ref=f28e855]:
+                  - generic [ref=f28e856]:
+                    - heading "Spacious 2 BHK Apartment in Sector 56" [level=4] [ref=f28e857]
+                    - paragraph [ref=f28e858]:
+                      - generic [ref=f28e862]: Sector 56, Gurgaon
+                  - paragraph [ref=f28e863]: ₹0
+                - generic [ref=f28e864]:
+                  - generic [ref=f28e865]: Bed 2
+                  - generic [ref=f28e866]: Bath 2
+          - generic [ref=f28e867]:
+            - generic [ref=f28e868]:
+              - heading "Recent Activity" [level=3] [ref=f28e870]
+              - generic [ref=f28e874]:
+                - generic [ref=f28e876]:
+                  - generic [ref=f28e885]:
+                    - paragraph [ref=f28e886]: 2 BHK Flat for Rent near Metro
+                    - paragraph [ref=f28e887]: Noida • 13 hrs ago
+                  - generic [ref=f28e888]: Listing
+                - generic [ref=f28e890]:
+                  - generic [ref=f28e899]:
+                    - paragraph [ref=f28e900]: 3 BHK Independent House for Sale
+                    - paragraph [ref=f28e901]: Gurgaon • 13 hrs ago
+                  - generic [ref=f28e902]: Listing
+            - generic [ref=f28e903]:
+              - heading "Top Properties" [level=3] [ref=f28e905]
+              - table [ref=f28e913]:
+                - rowgroup [ref=f28e914]:
+                  - row [ref=f28e915]:
+                    - columnheader "Property" [ref=f28e916]
+                    - columnheader "Type" [ref=f28e917]
+                    - columnheader "Price" [ref=f28e918]
+                    - columnheader "Status" [ref=f28e919]
+                - rowgroup [ref=f28e920]:
+                  - row [ref=f28e921] [cursor=pointer]:
+                    - cell [ref=f28e922]:
+                      - generic [ref=f28e925]:
+                        - paragraph [ref=f28e926]: 2 BHK Flat for Rent near Metro
+                        - paragraph [ref=f28e927]: Noida
+                    - cell "apartment" [ref=f28e928]
+                    - cell "₹25,000" [ref=f28e929]
+                    - cell "approved" [ref=f28e930]
+                  - row [ref=f28e931] [cursor=pointer]:
+                    - cell [ref=f28e932]:
+                      - generic [ref=f28e935]:
+                        - paragraph [ref=f28e936]: 3 BHK Independent House for Sale
+                        - paragraph [ref=f28e937]: Gurgaon
+                    - cell "independent house" [ref=f28e938]
+                    - cell "₹0" [ref=f28e939]
+                    - cell "approved" [ref=f28e940]
+                  - row [ref=f28e941] [cursor=pointer]:
+                    - cell [ref=f28e942]:
+                      - generic [ref=f28e945]:
+                        - paragraph [ref=f28e946]: Spacious 2 BHK Apartment in Sector 56
+                        - paragraph [ref=f28e947]: Gurgaon
+                    - cell "apartment" [ref=f28e948]
+                    - cell "₹0" [ref=f28e949]
+                    - cell "approved" [ref=f28e950]
+  - generic [aria-hidden] [ref=f28e951]: "0"

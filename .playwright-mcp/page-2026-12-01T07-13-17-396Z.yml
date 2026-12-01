@@ -1,0 +1,320 @@
+- generic [ref=f16e1]:
+  - generic [ref=f16e53]:
+    - complementary [ref=f16e54]:
+      - generic [ref=f16e725]:
+        - paragraph [ref=f16e726]: PropertySerch
+        - paragraph [ref=f16e727]: Transaction OS
+      - navigation [ref=f16e60]:
+        - generic [ref=f16e61]:
+          - button "Overview" [expanded] [ref=f16e728] [cursor=pointer]
+          - generic [ref=f16e62]:
+            - link "Dashboard" [ref=f16e732] [cursor=pointer]:
+              - /url: /app/dashboard
+            - link "Messages" [ref=f16e734] [cursor=pointer]:
+              - /url: /app/messages
+            - link "Tasks & Follow-ups" [ref=f16e736] [cursor=pointer]:
+              - /url: /app/tasks
+        - generic [ref=f16e76]:
+          - button "Sales & CRM" [expanded] [ref=f16e738] [cursor=pointer]
+          - generic [ref=f16e77]:
+            - link "Leads" [active] [ref=f16e742] [cursor=pointer]:
+              - /url: /app/leads
+            - link "Enquiries" [ref=f16e744] [cursor=pointer]:
+              - /url: /app/enquiries
+            - link "Customers" [ref=f16e746] [cursor=pointer]:
+              - /url: /app/customers
+            - link "Deal Pipeline" [ref=f16e748] [cursor=pointer]:
+              - /url: /app/deals
+            - link "Requirement Marketplace" [ref=f16e750] [cursor=pointer]:
+              - /url: /app/matching
+            - link "Lead Sources" [ref=f16e752] [cursor=pointer]:
+              - /url: /app/lead-sources
+            - link "Chat listings" [ref=f16e754] [cursor=pointer]:
+              - /url: /app/chat-intake
+            - link "Business Leads" [ref=f16e756] [cursor=pointer]:
+              - /url: /app/business-leads
+            - link "WhatsApp" [ref=f16e758] [cursor=pointer]:
+              - /url: /app/whatsapp
+            - link "AI Qualification" [ref=f16e760] [cursor=pointer]:
+              - /url: /app/ai
+            - link "AI credits" [ref=f16e762] [cursor=pointer]:
+              - /url: /app/ai-credits
+        - generic [ref=f16e122]:
+          - button "Listings & projects" [expanded] [ref=f16e764] [cursor=pointer]
+          - generic [ref=f16e123]:
+            - link "Properties" [ref=f16e768] [cursor=pointer]:
+              - /url: /app/properties
+            - link "Builders" [ref=f16e770] [cursor=pointer]:
+              - /url: /app/builders
+            - link "Projects" [ref=f16e772] [cursor=pointer]:
+              - /url: /app/projects
+            - link "Mandates" [ref=f16e774] [cursor=pointer]:
+              - /url: /app/mandates
+            - link "Opportunity Deals" [ref=f16e776] [cursor=pointer]:
+              - /url: /app/opportunities
+            - link "Property Exchange" [ref=f16e778] [cursor=pointer]:
+              - /url: /app/exchange
+            - link "Institutional" [ref=f16e780] [cursor=pointer]:
+              - /url: /app/institutional
+        - generic [ref=f16e158]:
+          - button "Partners & network" [expanded] [ref=f16e782] [cursor=pointer]
+          - generic [ref=f16e159]:
+            - link "Brokers" [ref=f16e786] [cursor=pointer]:
+              - /url: /app/brokers
+            - link "Agencies" [ref=f16e788] [cursor=pointer]:
+              - /url: /app/agencies
+            - link "Co-broking" [ref=f16e790] [cursor=pointer]:
+              - /url: /app/broker-network
+            - link "Onboarding desk" [ref=f16e792] [cursor=pointer]:
+              - /url: /app/onboarding-desk
+            - link "Franchise" [ref=f16e794] [cursor=pointer]:
+              - /url: /app/franchise
+            - link "Representatives" [ref=f16e796] [cursor=pointer]:
+              - /url: /app/representatives
+            - link "Incentives" [ref=f16e798] [cursor=pointer]:
+              - /url: /app/incentives
+            - link "Field Network" [ref=f16e800] [cursor=pointer]:
+              - /url: /app/field-network
+            - link "NRI / HNI Investors" [ref=f16e802] [cursor=pointer]:
+              - /url: /app/investors
+        - generic [ref=f16e207]:
+          - button "Trust & compliance" [expanded] [ref=f16e804] [cursor=pointer]
+          - generic [ref=f16e208]:
+            - link "Trust & Reviews" [ref=f16e808] [cursor=pointer]:
+              - /url: /app/trust
+            - link "Reviews" [ref=f16e810] [cursor=pointer]:
+              - /url: /app/reviews
+            - link "Suspended accounts" [ref=f16e812] [cursor=pointer]:
+              - /url: /app/suspensions
+            - link "Legal Desk" [ref=f16e814] [cursor=pointer]:
+              - /url: /app/legal
+            - link "Verification & Fraud" [ref=f16e816] [cursor=pointer]:
+              - /url: /app/fraud
+            - link "Compliance & Risk" [ref=f16e818] [cursor=pointer]:
+              - /url: /app/compliance
+            - link "Disputes & DD" [ref=f16e820] [cursor=pointer]:
+              - /url: /app/disputes
+            - link "Reputation Graph" [ref=f16e822] [cursor=pointer]:
+              - /url: /app/reputation
+        - generic [ref=f16e243]:
+          - button "Finance" [expanded] [ref=f16e824] [cursor=pointer]
+          - generic [ref=f16e244]:
+            - link "Coupons" [ref=f16e828] [cursor=pointer]:
+              - /url: /app/coupons
+            - link "Tax and payouts" [ref=f16e830] [cursor=pointer]:
+              - /url: /app/tax
+            - link "Loan & Insurance Desk" [ref=f16e832] [cursor=pointer]:
+              - /url: /app/finance-desk
+            - link "Invoice Centre" [ref=f16e834] [cursor=pointer]:
+              - /url: /app/invoices
+            - link "Rewards & Leaderboard" [ref=f16e836] [cursor=pointer]:
+              - /url: /app/rewards
+            - link "Payments" [ref=f16e838] [cursor=pointer]:
+              - /url: /app/payments
+        - generic [ref=f16e272]:
+          - button "Documents" [expanded] [ref=f16e840] [cursor=pointer]
+          - generic [ref=f16e273]:
+            - link "Document Templates" [ref=f16e844] [cursor=pointer]:
+              - /url: /app/templates
+            - link "Documents" [ref=f16e846] [cursor=pointer]:
+              - /url: /app/documents
+        - generic [ref=f16e284]:
+          - button "Insights & marketing" [expanded] [ref=f16e848] [cursor=pointer]
+          - generic [ref=f16e285]:
+            - link "Daily market update" [ref=f16e852] [cursor=pointer]:
+              - /url: /app/market-digest
+            - link "Notification Intelligence" [ref=f16e854] [cursor=pointer]:
+              - /url: /app/notification-intelligence
+            - link "Deal Intelligence" [ref=f16e856] [cursor=pointer]:
+              - /url: /app/intelligence
+            - link "Market intelligence" [ref=f16e858] [cursor=pointer]:
+              - /url: /app/market-intelligence
+            - link "Advertising" [ref=f16e860] [cursor=pointer]:
+              - /url: /app/advertising
+            - link "Audiences" [ref=f16e862] [cursor=pointer]:
+              - /url: /app/audiences
+            - link "Reports" [ref=f16e864] [cursor=pointer]:
+              - /url: /app/reports
+            - link "Website Content" [ref=f16e866] [cursor=pointer]:
+              - /url: /app/content
+        - generic [ref=f16e328]:
+          - button "Setup & administration" [expanded] [ref=f16e868] [cursor=pointer]
+          - generic [ref=f16e329]:
+            - link "Field Manager" [ref=f16e872] [cursor=pointer]:
+              - /url: /app/field-manager
+            - link "Site configuration" [ref=f16e874] [cursor=pointer]:
+              - /url: /app/site-config
+            - link "AI settings" [ref=f16e876] [cursor=pointer]:
+              - /url: /app/ai-settings
+            - link "Users & Roles" [ref=f16e878] [cursor=pointer]:
+              - /url: /app/users
+            - link "API & Webhooks" [ref=f16e880] [cursor=pointer]:
+              - /url: /app/developer
+            - link "Languages" [ref=f16e882] [cursor=pointer]:
+              - /url: /app/languages
+            - link "Platform status" [ref=f16e884] [cursor=pointer]:
+              - /url: /app/status
+            - link "Admin Panel" [ref=f16e886] [cursor=pointer]:
+              - /url: /app/admin
+            - link "Settings" [ref=f16e888] [cursor=pointer]:
+              - /url: /app/settings
+      - button "Log out" [ref=f16e376] [cursor=pointer]
+    - generic [ref=f16e380]:
+      - banner [ref=f16e381]:
+        - generic [ref=f16e382]:
+          - heading "Leads" [level=1] [ref=f16e891]
+          - generic [ref=f16e385]:
+            - textbox "Search leads, properties, customers…" [ref=f16e391]
+            - button "SA Super Admin Super Admin" [ref=f16e393] [cursor=pointer]:
+              - generic [ref=f16e394]: SA
+              - generic [ref=f16e395]:
+                - paragraph [ref=f16e396]: Super Admin
+                - paragraph [ref=f16e397]: Super Admin
+            - link "0 credits" [ref=f16e400] [cursor=pointer]:
+              - /url: /app/ai-credits
+              - generic [ref=f16e406]: "0"
+              - generic [ref=f16e407]: credits
+            - combobox "Language" [ref=f16e408] [cursor=pointer]:
+              - option "English" [selected]
+              - option "हिन्दी"
+            - button "Settings" [ref=f16e409] [cursor=pointer]
+            - button "8" [ref=f16e414] [cursor=pointer]
+      - main [ref=f16e419]:
+        - generic [ref=f16e893]:
+          - generic [ref=f16e895]:
+            - generic [ref=f16e896]:
+              - button "Table View" [ref=f16e900] [cursor=pointer]
+              - button "Filter" [ref=f16e904] [cursor=pointer]
+            - generic [ref=f16e906]:
+              - button "Add lead" [ref=f16e908] [cursor=pointer]
+              - button "Export" [ref=f16e910] [cursor=pointer]
+          - generic [ref=f16e915]:
+            - generic [ref=f16e916]:
+              - generic [ref=f16e917]: Total Leads
+              - paragraph [ref=f16e921]: "5"
+              - generic [ref=f16e922]: vs last update
+            - generic [ref=f16e924]:
+              - generic [ref=f16e925]: New Leads
+              - paragraph [ref=f16e929]: "5"
+              - generic [ref=f16e930]: awaiting first response
+            - generic [ref=f16e932]:
+              - generic [ref=f16e933]: Contacted
+              - paragraph [ref=f16e937]: "0"
+              - generic [ref=f16e938]: active follow-ups
+            - generic [ref=f16e940]:
+              - generic [ref=f16e941]: Won
+              - paragraph [ref=f16e945]: "0"
+              - generic [ref=f16e946]: converted
+          - generic [ref=f16e948]:
+            - table [ref=f16e950]:
+              - rowgroup [ref=f16e951]:
+                - row [ref=f16e952]:
+                  - columnheader [ref=f16e953]:
+                    - checkbox [ref=f16e955]
+                  - columnheader "Lead" [ref=f16e956]
+                  - columnheader "Interested Property" [ref=f16e957]
+                  - columnheader "Budget" [ref=f16e958]
+                  - columnheader "Source" [ref=f16e959]
+                  - columnheader "Status" [ref=f16e960]
+                  - columnheader "Owner" [ref=f16e961]
+                  - columnheader "Updated" [ref=f16e962]
+                  - columnheader "+" [ref=f16e963]
+              - rowgroup [ref=f16e964]:
+                - row [ref=f16e965]:
+                  - cell [ref=f16e966]:
+                    - checkbox [ref=f16e968]
+                  - cell "LT Loan Tester 9112200334" [ref=f16e969]:
+                    - generic [ref=f16e970]:
+                      - generic [ref=f16e971]: LT
+                      - generic [ref=f16e972]:
+                        - paragraph [ref=f16e973]: Loan Tester
+                        - paragraph [ref=f16e974]: "9112200334"
+                  - cell "Unlinked" [ref=f16e975]
+                  - cell "—" [ref=f16e976]
+                  - cell "website" [ref=f16e977]
+                  - cell "new" [ref=f16e978]
+                  - cell "Unassigned" [ref=f16e980]
+                  - cell "Dec 01, 2026" [ref=f16e981]
+                  - cell [ref=f16e982]:
+                    - button "Open row actions" [ref=f16e984] [cursor=pointer]
+                - row [ref=f16e989]:
+                  - cell [ref=f16e990]:
+                    - checkbox [ref=f16e992]
+                  - cell "CT Contact Tester 9112233445" [ref=f16e993]:
+                    - generic [ref=f16e994]:
+                      - generic [ref=f16e995]: CT
+                      - generic [ref=f16e996]:
+                        - paragraph [ref=f16e997]: Contact Tester
+                        - paragraph [ref=f16e998]: "9112233445"
+                  - cell "Unlinked" [ref=f16e999]
+                  - cell "—" [ref=f16e1000]
+                  - cell "website" [ref=f16e1001]
+                  - cell "new" [ref=f16e1002]
+                  - cell "Unassigned" [ref=f16e1004]
+                  - cell "Dec 01, 2026" [ref=f16e1005]
+                  - cell [ref=f16e1006]:
+                    - button "Open row actions" [ref=f16e1008] [cursor=pointer]
+                - row [ref=f16e1013]:
+                  - cell [ref=f16e1014]:
+                    - checkbox [ref=f16e1016]
+                  - cell "G6 Guest 6655 9988776655" [ref=f16e1017]:
+                    - generic [ref=f16e1018]:
+                      - generic [ref=f16e1019]: G6
+                      - generic [ref=f16e1020]:
+                        - paragraph [ref=f16e1021]: Guest 6655
+                        - paragraph [ref=f16e1022]: "9988776655"
+                  - cell "Unlinked" [ref=f16e1023]
+                  - cell "—" [ref=f16e1024]
+                  - cell "website" [ref=f16e1025]
+                  - cell "new" [ref=f16e1026]
+                  - cell "Unassigned" [ref=f16e1028]
+                  - cell "Dec 01, 2026" [ref=f16e1029]
+                  - cell [ref=f16e1030]:
+                    - button "Open row actions" [ref=f16e1032] [cursor=pointer]
+                - row [ref=f16e1037]:
+                  - cell [ref=f16e1038]:
+                    - checkbox [ref=f16e1040]
+                  - cell "GT Guest Tester 9123456780" [ref=f16e1041]:
+                    - generic [ref=f16e1042]:
+                      - generic [ref=f16e1043]: GT
+                      - generic [ref=f16e1044]:
+                        - paragraph [ref=f16e1045]: Guest Tester
+                        - paragraph [ref=f16e1046]: "9123456780"
+                  - cell "Spacious 2 BHK Apartment in Sector 56" [ref=f16e1047]
+                  - cell "—" [ref=f16e1048]
+                  - cell "website" [ref=f16e1049]
+                  - cell "new" [ref=f16e1050]
+                  - cell "Unassigned" [ref=f16e1052]
+                  - cell "Dec 01, 2026" [ref=f16e1053]
+                  - cell [ref=f16e1054]:
+                    - button "Open row actions" [ref=f16e1056] [cursor=pointer]
+                - row [ref=f16e1061]:
+                  - cell [ref=f16e1062]:
+                    - checkbox [ref=f16e1064]
+                  - cell "TC Test Customer 9876543210" [ref=f16e1065]:
+                    - generic [ref=f16e1066]:
+                      - generic [ref=f16e1067]: TC
+                      - generic [ref=f16e1068]:
+                        - paragraph [ref=f16e1069]: Test Customer
+                        - paragraph [ref=f16e1070]: "9876543210"
+                  - cell "Spacious 2 BHK Apartment in Sector 56" [ref=f16e1071]
+                  - cell "—" [ref=f16e1072]
+                  - cell "website" [ref=f16e1073]
+                  - cell "new" [ref=f16e1074]
+                  - cell "Unassigned" [ref=f16e1076]
+                  - cell "Dec 01, 2026" [ref=f16e1077]
+                  - cell [ref=f16e1078]:
+                    - button "Open row actions" [ref=f16e1080] [cursor=pointer]
+            - generic [ref=f16e1086]:
+              - generic [ref=f16e1087]:
+                - generic [ref=f16e1088]: Showing per page
+                - button "10" [ref=f16e1090] [cursor=pointer]
+              - generic [ref=f16e1094]:
+                - button [disabled] [ref=f16e1095]
+                - button "1" [ref=f16e1098] [cursor=pointer]
+                - button [disabled] [ref=f16e1099]
+              - generic [ref=f16e1102]:
+                - generic [ref=f16e1103]: Go to page
+                - spinbutton [ref=f16e1104]: "1"
+                - button "Go ›" [ref=f16e1105] [cursor=pointer]
+  - generic [aria-hidden] [ref=f16e719]: "0"

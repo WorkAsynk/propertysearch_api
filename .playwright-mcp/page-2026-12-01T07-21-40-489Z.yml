@@ -1,0 +1,409 @@
+- generic [ref=f26e2]:
+  - generic [ref=f26e113]:
+    - generic [ref=f26e114]:
+      - paragraph [ref=f26e115]: Install PropertySerch
+      - paragraph [ref=f26e116]: Open faster and get alerts on new matches.
+    - button "Install" [ref=f26e117] [cursor=pointer]
+    - button "Not now" [ref=f26e118] [cursor=pointer]: ✕
+  - main [ref=f26e3]:
+    - generic [ref=f26e5]:
+      - generic [ref=f26e6]:
+        - link "PropertySerch A brand of A R Buildwel" [ref=f26e7] [cursor=pointer]:
+          - /url: /
+          - generic [ref=f26e8]: PropertySerch
+          - generic [ref=f26e9]: A brand of A R Buildwel
+        - generic [ref=f26e11]:
+          - button "City" [ref=f26e12] [cursor=pointer]
+          - generic:
+            - generic:
+              - button "Gurgaon"
+      - navigation [ref=f26e16]:
+        - generic [ref=f26e17]:
+          - button "Buy" [ref=f26e18] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Institutional Properties":
+                - /url: /buy/institutional-properties
+              - link "Bank Auction Properties":
+                - /url: /buy/bank-auction-properties
+              - link "Special Situation Properties":
+                - /url: /buy/special-situation-properties
+        - generic [ref=f26e22]:
+          - button "Rent" [ref=f26e23] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Family Homes":
+                - /url: /rent/family-homes
+              - link "Studio Homes":
+                - /url: /rent/studio-homes
+              - link "PG & Co-living":
+                - /url: /rent/pg-co-living
+              - link "Furnished Flats":
+                - /url: /rent/furnished-flats
+        - generic [ref=f26e27]:
+          - button "Sell" [ref=f26e28] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "List Property":
+                - /url: /sell/list-property
+              - link "Property Valuation":
+                - /url: /sell/property-valuation
+              - link "Owner Services":
+                - /url: /sell/owner-services
+              - link "Broker Tools":
+                - /url: /sell/broker-tools
+        - generic [ref=f26e32]:
+          - button "Services" [ref=f26e33] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Due Diligence":
+                - /url: /due-diligence
+              - link "Legal Coordination":
+                - /url: /legal-coordination
+              - link "Loan Assistance":
+                - /url: /loan-assistance
+              - link "Insurance":
+                - /url: /insurance
+              - link "Fees & Pricing":
+                - /url: /pricing
+              - link "Property Calculators":
+                - /url: /tools
+              - link "Partner With Us":
+                - /url: /partner-with-us
+              - link "Get Involved":
+                - /url: /services/get-involved
+        - generic [ref=f26e37]:
+          - button "News & Guide" [ref=f26e38] [cursor=pointer]
+          - generic:
+            - generic:
+              - link "Blogs & Insights":
+                - /url: /news-guide/insights-guides
+      - generic [ref=f26e42]:
+        - combobox "Language" [ref=f26e43] [cursor=pointer]:
+          - option "English" [selected]
+          - option "हिन्दी"
+        - generic [ref=f26e44]:
+          - button "T Test" [ref=f26e45] [cursor=pointer]:
+            - generic [ref=f26e46]: T
+            - generic [ref=f26e47]: Test
+          - generic:
+            - paragraph: Signed in as test.customer@propertyserch.com
+            - link "My Dashboard":
+              - /url: /dashboard
+            - link "Saved Properties":
+              - /url: /dashboard/saved
+            - link "My Enquiries":
+              - /url: /dashboard/enquiries
+            - link "Investor Profile (NRI / HNI)":
+              - /url: /account/investor-profile
+            - button "Logout"
+        - link "Post Property FREE" [ref=f26e50] [cursor=pointer]:
+          - /url: /sell/list-property
+          - generic [ref=f26e51]: Post Property
+          - generic [ref=f26e52]: FREE
+    - generic [ref=f26e53]:
+      - generic [ref=f26e54]:
+        - link "Home" [ref=f26e55] [cursor=pointer]:
+          - /url: /
+        - generic [ref=f26e56]: /
+        - generic [ref=f26e57]: My Dashboard
+      - generic [ref=f26e119]:
+        - complementary [ref=f26e120]:
+          - generic [ref=f26e121]:
+            - paragraph [ref=f26e122]: Test Customer
+            - paragraph [ref=f26e123]: Seller
+            - paragraph [ref=f26e124]: SE-3JDWC
+          - link "AI credits 0Top up" [ref=f26e125] [cursor=pointer]:
+            - /url: /dashboard/ai-credits
+            - generic [ref=f26e126]: AI credits
+            - generic [ref=f26e127]: 0Top up
+          - navigation [ref=f26e128]:
+            - link "Overview" [ref=f26e129] [cursor=pointer]:
+              - /url: /dashboard
+            - link "Saved" [ref=f26e130] [cursor=pointer]:
+              - /url: /dashboard/saved
+            - link "Enquiries & Visits" [ref=f26e131] [cursor=pointer]:
+              - /url: /dashboard/enquiries
+            - link "Messages" [ref=f26e132] [cursor=pointer]:
+              - /url: /dashboard/messages
+            - link "My Deals & Invoices" [ref=f26e133] [cursor=pointer]:
+              - /url: /dashboard/deals
+            - link "My Listings" [ref=f26e134] [cursor=pointer]:
+              - /url: /dashboard/listings
+            - link "Property Exchange" [ref=f26e135] [cursor=pointer]:
+              - /url: /dashboard/exchange
+            - link "Institutional" [ref=f26e136] [cursor=pointer]:
+              - /url: /dashboard/institutional
+            - link "Reviews" [ref=f26e137] [cursor=pointer]:
+              - /url: /dashboard/reviews
+            - link "Work From Home" [ref=f26e138] [cursor=pointer]:
+              - /url: /dashboard/work-from-home
+            - link "Rewards" [ref=f26e139] [cursor=pointer]:
+              - /url: /dashboard/rewards
+            - link "AI credits" [ref=f26e140] [cursor=pointer]:
+              - /url: /dashboard/ai-credits
+            - link "Legal help" [ref=f26e141] [cursor=pointer]:
+              - /url: /dashboard/legal-help
+            - link "Home loan" [ref=f26e142] [cursor=pointer]:
+              - /url: /dashboard/home-loan
+            - link "Insurance" [ref=f26e143] [cursor=pointer]:
+              - /url: /dashboard/insurance
+            - link "Help & disputes" [ref=f26e144] [cursor=pointer]:
+              - /url: /dashboard/disputes
+            - link "Documents" [ref=f26e145] [cursor=pointer]:
+              - /url: /dashboard/documents
+            - link "Draft documents" [ref=f26e146] [cursor=pointer]:
+              - /url: /dashboard/draft-documents
+            - link "Notifications" [ref=f26e147] [cursor=pointer]:
+              - /url: /dashboard/notifications
+            - link "Profile & Referral" [ref=f26e148] [cursor=pointer]:
+              - /url: /dashboard/profile
+            - link "Privacy & data" [ref=f26e149] [cursor=pointer]:
+              - /url: /dashboard/privacy
+        - generic [ref=f26e151]:
+          - generic [ref=f26e152]:
+            - generic [ref=f26e153]:
+              - heading "Notifications" [level=1] [ref=f26e154]
+              - paragraph [ref=f26e155]: Match alerts, updates from your representative, and rent and maintenance updates.
+            - button "Mark all as read" [ref=f26e156] [cursor=pointer]
+          - generic [ref=f26e157]:
+            - button "Notification settings Hide" [expanded] [ref=f26e184] [cursor=pointer]:
+              - text: Notification settings
+              - generic [ref=f26e159]: Hide
+            - generic [ref=f26e185]:
+              - table [ref=f26e187]:
+                - rowgroup [ref=f26e188]:
+                  - row [ref=f26e189]:
+                    - columnheader "Type" [ref=f26e190]
+                    - columnheader "Receive" [ref=f26e191]
+                    - columnheader "How often" [ref=f26e192]
+                    - columnheader "In-app push" [ref=f26e193]
+                    - columnheader "WhatsApp" [ref=f26e194]
+                    - columnheader "Email" [ref=f26e195]
+                    - columnheader "SMS" [ref=f26e196]
+                - rowgroup [ref=f26e197]:
+                  - row [ref=f26e352]:
+                    - cell "Matches" [ref=f26e199]
+                    - cell [ref=f26e200]:
+                      - checkbox [checked] [ref=f26e201]
+                    - cell [ref=f26e353]:
+                      - generic [ref=f26e203]:
+                        - button "Weekly summary" [expanded] [active] [ref=f26e351] [cursor=pointer]
+                        - listbox [ref=f26e354]:
+                          - option "Instant" [ref=f26e355] [cursor=pointer]
+                          - option "Daily digest" [ref=f26e356] [cursor=pointer]
+                          - option "Weekly summary" [selected] [ref=f26e357] [cursor=pointer]
+                    - cell [ref=f26e208]:
+                      - checkbox [checked] [ref=f26e209]
+                    - cell [ref=f26e210]:
+                      - checkbox [checked] [ref=f26e211]
+                    - cell [ref=f26e212]:
+                      - checkbox [checked] [ref=f26e213]
+                    - cell [ref=f26e214]:
+                      - checkbox [ref=f26e215]
+                  - row [ref=f26e216]:
+                    - cell "Deals and enquiries" [ref=f26e217]
+                    - cell [ref=f26e218]:
+                      - checkbox [checked] [ref=f26e219]
+                    - cell [ref=f26e220]:
+                      - button "Instant" [ref=f26e222] [cursor=pointer]
+                    - cell [ref=f26e226]:
+                      - checkbox [checked] [ref=f26e227]
+                    - cell [ref=f26e228]:
+                      - checkbox [checked] [ref=f26e229]
+                    - cell [ref=f26e230]:
+                      - checkbox [checked] [ref=f26e231]
+                    - cell [ref=f26e232]:
+                      - checkbox [ref=f26e233]
+                  - row [ref=f26e234]:
+                    - cell "Mandates" [ref=f26e235]
+                    - cell [ref=f26e236]:
+                      - checkbox [checked] [ref=f26e237]
+                    - cell [ref=f26e238]:
+                      - button "Instant" [ref=f26e240] [cursor=pointer]
+                    - cell [ref=f26e244]:
+                      - checkbox [checked] [ref=f26e245]
+                    - cell [ref=f26e246]:
+                      - checkbox [checked] [ref=f26e247]
+                    - cell [ref=f26e248]:
+                      - checkbox [checked] [ref=f26e249]
+                    - cell [ref=f26e250]:
+                      - checkbox [ref=f26e251]
+                  - row [ref=f26e252]:
+                    - cell "Invoices and payments" [ref=f26e253]
+                    - cell [ref=f26e254]:
+                      - checkbox [checked] [ref=f26e255]
+                    - cell [ref=f26e256]:
+                      - button "Instant" [ref=f26e258] [cursor=pointer]
+                    - cell [ref=f26e262]:
+                      - checkbox [checked] [ref=f26e263]
+                    - cell [ref=f26e264]:
+                      - checkbox [checked] [ref=f26e265]
+                    - cell [ref=f26e266]:
+                      - checkbox [checked] [ref=f26e267]
+                    - cell [ref=f26e268]:
+                      - checkbox [ref=f26e269]
+                  - row [ref=f26e340]:
+                    - cell "Market updates" [ref=f26e271]
+                    - cell [ref=f26e272]:
+                      - checkbox [checked] [ref=f26e273]
+                    - cell [ref=f26e341]:
+                      - button "Daily digest" [ref=f26e276] [cursor=pointer]
+                    - cell [ref=f26e280]:
+                      - checkbox [checked] [ref=f26e281]
+                    - cell [ref=f26e282]:
+                      - checkbox [checked] [ref=f26e283]
+                    - cell [ref=f26e284]:
+                      - checkbox [checked] [ref=f26e285]
+                    - cell [ref=f26e286]:
+                      - checkbox [checked] [ref=f26e287]
+                  - row [ref=f26e288]:
+                    - cell "System" [ref=f26e289]
+                    - cell [ref=f26e290]:
+                      - checkbox [checked] [ref=f26e291]
+                    - cell [ref=f26e292]:
+                      - button "Instant" [ref=f26e294] [cursor=pointer]
+                    - cell [ref=f26e298]:
+                      - checkbox [checked] [ref=f26e299]
+                    - cell [ref=f26e300]:
+                      - checkbox [checked] [ref=f26e301]
+                    - cell [ref=f26e302]:
+                      - checkbox [checked] [ref=f26e303]
+                    - cell [ref=f26e304]:
+                      - checkbox [ref=f26e305]
+              - paragraph [ref=f26e306]: An overdue invoice, a mandate one day from expiry and a Hot match are always sent at once.
+              - paragraph [ref=f26e307]: Push topics on this account
+              - generic [ref=f26e308]:
+                - text: Matched properties, requirements and investment alerts
+                - checkbox "Matched properties, requirements and investment alerts" [checked] [ref=f26e309]
+              - generic [ref=f26e310]:
+                - text: Enquiries, site visits and assignments
+                - checkbox "Enquiries, site visits and assignments" [checked] [ref=f26e311]
+              - generic [ref=f26e312]:
+                - text: Deals, mandates, documents and invoices
+                - checkbox "Deals, mandates, documents and invoices" [checked] [ref=f26e313]
+              - generic [ref=f26e314]:
+                - text: Leases, rent and maintenance
+                - checkbox "Leases, rent and maintenance" [checked] [ref=f26e315]
+              - generic [ref=f26e316]:
+                - text: Verification, reviews, trust and disputes
+                - checkbox "Verification, reviews, trust and disputes" [checked] [ref=f26e317]
+              - generic [ref=f26e318]:
+                - text: Other updates
+                - checkbox "Other updates" [ref=f26e319]
+              - generic [ref=f26e320]:
+                - generic [ref=f26e321]:
+                  - text: Quiet from
+                  - textbox "Quiet from" [ref=f26e322]: 23:00
+                - generic [ref=f26e323]:
+                  - text: Until
+                  - textbox "Until" [ref=f26e324]: 07:00
+                - button "Save quiet hours" [ref=f26e325] [cursor=pointer]
+                - button "Clear" [ref=f26e326] [cursor=pointer]
+              - paragraph [ref=f26e327]: During quiet hours (Asia/Kolkata) only critical alerts are sent; the rest goes out together afterwards and always stays in this list. Saved.
+          - generic [ref=f26e160]:
+            - generic [ref=f26e161]:
+              - button "All" [ref=f26e162] [cursor=pointer]
+              - button "Unread (1)" [ref=f26e163] [cursor=pointer]
+              - button "Matches (1)" [ref=f26e164] [cursor=pointer]
+              - button "Deals and enquiries" [ref=f26e165] [cursor=pointer]
+              - button "Mandates" [ref=f26e166] [cursor=pointer]
+              - button "Invoices and payments" [ref=f26e167] [cursor=pointer]
+              - button "Market updates" [ref=f26e168] [cursor=pointer]
+              - button "System" [ref=f26e169] [cursor=pointer]
+            - generic [ref=f26e170]:
+              - generic [ref=f26e171]:
+                - text: From
+                - textbox "From" [ref=f26e172]
+              - generic [ref=f26e173]:
+                - text: To
+                - textbox "To" [ref=f26e174]
+          - list [ref=f26e175]:
+            - listitem [ref=f26e176]:
+              - link [ref=f26e177] [cursor=pointer]:
+                - /url: /properties/997e85b4-80fa-4242-ba64-52b5681e4b77
+                - generic [ref=f26e180]:
+                  - paragraph [ref=f26e181]: "Hot Match (100%): Spacious 2 BHK Apartment in Sector 56"
+                  - paragraph [ref=f26e182]: A listing in Sector 56, Gurgaon matches your requirement - 100% match.
+                  - paragraph [ref=f26e183]: 1 Dec 2026, 2:09 am
+    - generic [ref=f26e60]:
+      - generic [ref=f26e61]:
+        - generic [ref=f26e62]:
+          - generic [ref=f26e63]: PropertySerch
+          - generic [ref=f26e64]: Wholly owned by A R Buildwel
+          - paragraph [ref=f26e65]: Beyond Listings. Built for Deals. A Real Estate Transaction Operating System, wholly owned by A R Buildwel, G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+          - generic [ref=f26e66]:
+            - img "Facebook" [ref=f26e67]
+            - img "X" [ref=f26e68]
+            - img "Instagram" [ref=f26e69]
+            - img "LinkedIn" [ref=f26e70]
+        - generic [ref=f26e71]:
+          - generic [ref=f26e72]: Platform
+          - generic [ref=f26e73]:
+            - link "For Buyers & Tenants" [ref=f26e74] [cursor=pointer]:
+              - /url: /for-buyers
+            - link "For Sellers & Owners" [ref=f26e75] [cursor=pointer]:
+              - /url: /for-sellers
+            - link "For Brokers" [ref=f26e76] [cursor=pointer]:
+              - /url: /for-brokers
+            - link "Post Property" [ref=f26e77] [cursor=pointer]:
+              - /url: /sell/list-property
+            - link "Post Requirements" [ref=f26e78] [cursor=pointer]:
+              - /url: /post-requirement
+            - link "Buyer Requirements" [ref=f26e79] [cursor=pointer]:
+              - /url: /requirements
+            - link "Broker CRM" [ref=f26e80] [cursor=pointer]:
+              - /url: https://property-dashboard-one-navy.vercel.app/
+            - link "Fees & Pricing" [ref=f26e81] [cursor=pointer]:
+              - /url: /pricing
+        - generic [ref=f26e82]:
+          - generic [ref=f26e83]: Services
+          - generic [ref=f26e84]:
+            - link "Bank Auction Properties" [ref=f26e85] [cursor=pointer]:
+              - /url: /buy/bank-auction-properties
+            - link "Special Situation Properties" [ref=f26e86] [cursor=pointer]:
+              - /url: /buy/special-situation-properties
+            - link "Institutional" [ref=f26e87] [cursor=pointer]:
+              - /url: /institutional
+            - link "For NRIs" [ref=f26e88] [cursor=pointer]:
+              - /url: /for-nri
+            - link "For HNI Investors" [ref=f26e89] [cursor=pointer]:
+              - /url: /for-hni
+            - link "Due Diligence" [ref=f26e90] [cursor=pointer]:
+              - /url: /due-diligence
+            - link "Legal Coordination" [ref=f26e91] [cursor=pointer]:
+              - /url: /legal-coordination
+            - link "Loan Assistance" [ref=f26e92] [cursor=pointer]:
+              - /url: /loan-assistance
+            - link "Insurance" [ref=f26e93] [cursor=pointer]:
+              - /url: /insurance
+            - link "Investment Calculators" [ref=f26e94] [cursor=pointer]:
+              - /url: /tools
+        - generic [ref=f26e95]:
+          - generic [ref=f26e96]: Company
+          - generic [ref=f26e97]:
+            - link "About Us" [ref=f26e98] [cursor=pointer]:
+              - /url: /about
+            - link "Contact" [ref=f26e99] [cursor=pointer]:
+              - /url: /contact
+            - link "Partner With Us" [ref=f26e100] [cursor=pointer]:
+              - /url: /partner-with-us
+            - link "Advertise" [ref=f26e101] [cursor=pointer]:
+              - /url: /advertise
+            - link "Careers & City Requests" [ref=f26e102] [cursor=pointer]:
+              - /url: /services/get-involved
+            - link "Blogs & Insights" [ref=f26e103] [cursor=pointer]:
+              - /url: /news-guide/insights-guides
+            - link "Legal & Compliance" [ref=f26e104] [cursor=pointer]:
+              - /url: /legal
+      - generic [ref=f26e106]:
+        - generic [ref=f26e107]: (c) 2026 A R Buildwel · PropertySerch.com · G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+        - generic [ref=f26e108]:
+          - link "TERMS OF SERVICE" [ref=f26e109] [cursor=pointer]:
+            - /url: /legal#terms
+          - link "PRIVACY POLICY" [ref=f26e110] [cursor=pointer]:
+            - /url: /legal#privacy
+          - link "STATUS" [ref=f26e111] [cursor=pointer]:
+            - /url: /status
+          - link "RERA COMPLIANCE" [ref=f26e112] [cursor=pointer]:
+            - /url: /legal#rera

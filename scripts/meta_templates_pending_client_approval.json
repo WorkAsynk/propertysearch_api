@@ -1,0 +1,44 @@
+[
+  {
+    "name": "ar_listing_not_listed",
+    "language": "en",
+    "category": "UTILITY",
+    "registryKey": "listing_rejected",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hello, your property {{1}} could not be listed on PropertySerch.\n\nReason: {{2}}\n\nReply to this message with the missing details or photos and our team will review it again.",
+        "example": { "body_text": [["CL-2026-000123", "The price was not shared"]] }
+      },
+      { "type": "FOOTER", "text": "A R Buildwel | PropertySerch" }
+    ]
+  },
+  {
+    "name": "ar_listing_in_review",
+    "language": "en",
+    "category": "UTILITY",
+    "registryKey": "listing_in_review",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hello, your property {{1}} has been accepted and is in a final check by the A R Buildwel team. We will message you as soon as it is live on PropertySerch.",
+        "example": { "body_text": [["CL-2026-000123"]] }
+      },
+      { "type": "FOOTER", "text": "A R Buildwel | PropertySerch" }
+    ]
+  },
+  {
+    "name": "lead_acknowledgement",
+    "language": "en",
+    "category": "UTILITY",
+    "registryKey": null,
+    "note": "May already exist on Meta without the DPDP notice (used today by WHATSAPP_TEMPLATE_ACK). If so, delete and recreate under the same name - same pattern as ar_mandate_complete_link earlier.",
+    "components": [
+      {
+        "type": "BODY",
+        "text": "Hi {{1}}, thanks for your enquiry. Your details reached PropertySerch through a property portal, and our team will get in touch shortly.\n\nWe use your details only to respond to this enquiry, as our privacy policy explains: propertyserch.com/privacy\n\nReply STOP, or write to privacy@propertyserch.com, to have them deleted.",
+        "example": { "body_text": [["Rahul"]] }
+      }
+    ]
+  }
+]

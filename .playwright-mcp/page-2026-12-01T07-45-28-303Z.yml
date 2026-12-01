@@ -1,0 +1,165 @@
+- generic [ref=f30e3]:
+  - complementary [ref=f30e4]:
+    - navigation [ref=f30e10]:
+      - generic [ref=f30e12]:
+        - 'link "Overview: Dashboard" [ref=f30e13] [cursor=pointer]':
+          - /url: /app/dashboard
+        - 'link "Overview: Messages" [ref=f30e19] [cursor=pointer]':
+          - /url: /app/messages
+        - 'link "Overview: Tasks & Follow-ups" [ref=f30e22] [cursor=pointer]':
+          - /url: /app/tasks
+      - generic [ref=f30e27]:
+        - 'link "Sales & CRM: Leads" [ref=f30e28] [cursor=pointer]':
+          - /url: /app/leads
+        - 'link "Sales & CRM: Enquiries" [ref=f30e34] [cursor=pointer]':
+          - /url: /app/enquiries
+        - 'link "Sales & CRM: Customers" [ref=f30e38] [cursor=pointer]':
+          - /url: /app/customers
+        - 'link "Sales & CRM: Deal Pipeline" [ref=f30e42] [cursor=pointer]':
+          - /url: /app/deals
+        - 'link "Sales & CRM: Requirement Marketplace" [ref=f30e45] [cursor=pointer]':
+          - /url: /app/matching
+        - 'link "Sales & CRM: Lead Sources" [ref=f30e48] [cursor=pointer]':
+          - /url: /app/lead-sources
+        - 'link "Sales & CRM: Chat listings" [ref=f30e52] [cursor=pointer]':
+          - /url: /app/chat-intake
+        - 'link "Sales & CRM: Business Leads" [ref=f30e56] [cursor=pointer]':
+          - /url: /app/business-leads
+        - 'link "Sales & CRM: WhatsApp" [ref=f30e60] [cursor=pointer]':
+          - /url: /app/whatsapp
+        - 'link "Sales & CRM: AI Qualification" [ref=f30e63] [cursor=pointer]':
+          - /url: /app/ai
+        - 'link "Sales & CRM: AI credits" [ref=f30e66] [cursor=pointer]':
+          - /url: /app/ai-credits
+      - generic [ref=f30e73]:
+        - 'link "Listings & projects: Properties" [ref=f30e74] [cursor=pointer]':
+          - /url: /app/properties
+        - 'link "Listings & projects: Builders" [ref=f30e79] [cursor=pointer]':
+          - /url: /app/builders
+        - 'link "Listings & projects: Projects" [ref=f30e84] [cursor=pointer]':
+          - /url: /app/projects
+        - 'link "Listings & projects: Mandates" [ref=f30e87] [cursor=pointer]':
+          - /url: /app/mandates
+        - 'link "Listings & projects: Opportunity Deals" [ref=f30e91] [cursor=pointer]':
+          - /url: /app/opportunities
+        - 'link "Listings & projects: Property Exchange" [ref=f30e98] [cursor=pointer]':
+          - /url: /app/exchange
+        - 'link "Listings & projects: Institutional" [ref=f30e102] [cursor=pointer]':
+          - /url: /app/institutional
+      - generic [ref=f30e109]:
+        - 'link "Partners & network: Brokers" [ref=f30e110] [cursor=pointer]':
+          - /url: /app/brokers
+        - 'link "Partners & network: Agencies" [ref=f30e116] [cursor=pointer]':
+          - /url: /app/agencies
+        - 'link "Partners & network: Co-broking" [ref=f30e122] [cursor=pointer]':
+          - /url: /app/broker-network
+        - 'link "Partners & network: Onboarding desk" [ref=f30e128] [cursor=pointer]':
+          - /url: /app/onboarding-desk
+        - 'link "Partners & network: Franchise" [ref=f30e133] [cursor=pointer]':
+          - /url: /app/franchise
+        - 'link "Partners & network: Representatives" [ref=f30e139] [cursor=pointer]':
+          - /url: /app/representatives
+        - 'link "Partners & network: Incentives" [ref=f30e144] [cursor=pointer]':
+          - /url: /app/incentives
+        - 'link "Partners & network: Field Network" [ref=f30e148] [cursor=pointer]':
+          - /url: /app/field-network
+        - 'link "Partners & network: NRI / HNI Investors" [ref=f30e153] [cursor=pointer]':
+          - /url: /app/investors
+      - generic [ref=f30e158]:
+        - 'link "Trust & compliance: Trust & Reviews" [ref=f30e159] [cursor=pointer]':
+          - /url: /app/trust
+        - 'link "Trust & compliance: Reviews" [ref=f30e163] [cursor=pointer]':
+          - /url: /app/reviews
+        - 'link "Trust & compliance: Suspended accounts" [ref=f30e166] [cursor=pointer]':
+          - /url: /app/suspensions
+        - 'link "Trust & compliance: Legal Desk" [ref=f30e169] [cursor=pointer]':
+          - /url: /app/legal
+        - 'link "Trust & compliance: Verification & Fraud" [ref=f30e174] [cursor=pointer]':
+          - /url: /app/fraud
+        - 'link "Trust & compliance: Compliance & Risk" [ref=f30e177] [cursor=pointer]':
+          - /url: /app/compliance
+        - 'link "Trust & compliance: Disputes & DD" [ref=f30e180] [cursor=pointer]':
+          - /url: /app/disputes
+        - 'link "Trust & compliance: Reputation Graph" [ref=f30e185] [cursor=pointer]':
+          - /url: /app/reputation
+      - generic [ref=f30e194]:
+        - 'link "Finance: Coupons" [ref=f30e195] [cursor=pointer]':
+          - /url: /app/coupons
+        - 'link "Finance: Tax and payouts" [ref=f30e199] [cursor=pointer]':
+          - /url: /app/tax
+        - 'link "Finance: Loan & Insurance Desk" [ref=f30e204] [cursor=pointer]':
+          - /url: /app/finance-desk
+        - 'link "Finance: Invoice Centre" [ref=f30e207] [cursor=pointer]':
+          - /url: /app/invoices
+        - 'link "Finance: Rewards & Leaderboard" [ref=f30e211] [cursor=pointer]':
+          - /url: /app/rewards
+        - 'link "Finance: Payments" [ref=f30e218] [cursor=pointer]':
+          - /url: /app/payments
+      - generic [ref=f30e223]:
+        - 'link "Documents: Document Templates" [ref=f30e224] [cursor=pointer]':
+          - /url: /app/templates
+        - 'link "Documents: Documents" [ref=f30e228] [cursor=pointer]':
+          - /url: /app/documents
+      - generic [ref=f30e235]:
+        - 'link "Insights & marketing: Daily market update" [ref=f30e236] [cursor=pointer]':
+          - /url: /app/market-digest
+        - 'link "Insights & marketing: Notification Intelligence" [ref=f30e240] [cursor=pointer]':
+          - /url: /app/notification-intelligence
+        - 'link "Insights & marketing: Deal Intelligence" [ref=f30e246] [cursor=pointer]':
+          - /url: /app/intelligence
+        - 'link "Insights & marketing: Market intelligence" [ref=f30e259] [cursor=pointer]':
+          - /url: /app/market-intelligence
+        - 'link "Insights & marketing: Advertising" [ref=f30e262] [cursor=pointer]':
+          - /url: /app/advertising
+        - 'link "Insights & marketing: Audiences" [ref=f30e266] [cursor=pointer]':
+          - /url: /app/audiences
+        - 'link "Insights & marketing: Reports" [ref=f30e271] [cursor=pointer]':
+          - /url: /app/reports
+        - 'link "Insights & marketing: Website Content" [ref=f30e274] [cursor=pointer]':
+          - /url: /app/content
+      - generic [ref=f30e279]:
+        - 'link "Setup & administration: Field Manager" [ref=f30e280] [cursor=pointer]':
+          - /url: /app/field-manager
+        - 'link "Setup & administration: Site configuration" [ref=f30e284] [cursor=pointer]':
+          - /url: /app/site-config
+        - 'link "Setup & administration: AI settings" [ref=f30e286] [cursor=pointer]':
+          - /url: /app/ai-settings
+        - 'link "Setup & administration: Users & Roles" [ref=f30e299] [cursor=pointer]':
+          - /url: /app/users
+        - 'link "Setup & administration: API & Webhooks" [ref=f30e303] [cursor=pointer]':
+          - /url: /app/developer
+        - 'link "Setup & administration: Languages" [ref=f30e307] [cursor=pointer]':
+          - /url: /app/languages
+        - 'link "Setup & administration: Platform status" [ref=f30e312] [cursor=pointer]':
+          - /url: /app/status
+        - 'link "Setup & administration: Admin Panel" [ref=f30e316] [cursor=pointer]':
+          - /url: /app/admin
+        - 'link "Setup & administration: Settings" [ref=f30e321] [cursor=pointer]':
+          - /url: /app/settings
+    - button "Log out" [ref=f30e326] [cursor=pointer]
+  - generic [ref=f30e330]:
+    - banner [ref=f30e331]:
+      - generic [ref=f30e332]:
+        - heading "Disputes & Due Diligence" [level=1] [ref=f30e334]
+        - generic [ref=f30e335]:
+          - textbox "Search leads, properties, customers…" [ref=f30e341]
+          - button "SA Super Admin Super Admin" [ref=f30e343] [cursor=pointer]:
+            - generic [ref=f30e344]: SA
+            - generic [ref=f30e345]:
+              - paragraph [ref=f30e346]: Super Admin
+              - paragraph [ref=f30e347]: Super Admin
+          - button "Settings" [ref=f30e350] [cursor=pointer]
+          - button "Notifications" [ref=f30e355] [cursor=pointer]
+    - main [ref=f30e359]:
+      - generic [ref=f30e363]:
+        - generic [ref=f30e364]:
+          - button "Cases" [ref=f30e365] [cursor=pointer]
+          - button "Lead conflicts" [ref=f30e366] [cursor=pointer]
+          - button "Due diligence" [ref=f30e367] [cursor=pointer]
+        - generic [ref=f30e369]:
+          - combobox [ref=f30e370]:
+            - option "Unresolved" [selected]
+            - option "All"
+            - option "Resolved"
+            - option "Dismissed"
+          - button "Open dispute" [ref=f30e371] [cursor=pointer]

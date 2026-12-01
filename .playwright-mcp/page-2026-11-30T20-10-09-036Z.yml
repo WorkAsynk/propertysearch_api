@@ -1,0 +1,82 @@
+- main [ref=f21e3]:
+  - generic [ref=f21e5]:
+    - generic [ref=f21e6]:
+      - link "PropertySerch A brand of A R Buildwel" [ref=f21e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f21e8]: PropertySerch
+        - generic [ref=f21e9]: A brand of A R Buildwel
+      - button "City" [ref=f21e12] [cursor=pointer]
+    - navigation [ref=f21e16]:
+      - generic [ref=f21e17]:
+        - button "Buy" [ref=f21e18] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "Institutional Properties":
+              - /url: /buy/institutional-properties
+            - link "Bank Auction Properties":
+              - /url: /buy/bank-auction-properties
+            - link "Special Situation Properties":
+              - /url: /buy/special-situation-properties
+      - generic [ref=f21e22]:
+        - button "Rent" [ref=f21e23] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "Family Homes":
+              - /url: /rent/family-homes
+            - link "Studio Homes":
+              - /url: /rent/studio-homes
+            - link "PG & Co-living":
+              - /url: /rent/pg-co-living
+            - link "Furnished Flats":
+              - /url: /rent/furnished-flats
+      - generic [ref=f21e27]:
+        - button "Sell" [ref=f21e28] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "List Property":
+              - /url: /sell/list-property
+            - link "Property Valuation":
+              - /url: /sell/property-valuation
+            - link "Owner Services":
+              - /url: /sell/owner-services
+            - link "Broker Tools":
+              - /url: /sell/broker-tools
+      - generic [ref=f21e32]:
+        - button "Services" [ref=f21e33] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "Due Diligence":
+              - /url: /due-diligence
+            - link "Legal Coordination":
+              - /url: /legal-coordination
+            - link "Loan Assistance":
+              - /url: /loan-assistance
+            - link "Insurance":
+              - /url: /insurance
+            - link "Fees & Pricing":
+              - /url: /pricing
+            - link "Property Calculators":
+              - /url: /tools
+            - link "Partner With Us":
+              - /url: /partner-with-us
+            - link "Get Involved":
+              - /url: /services/get-involved
+      - generic [ref=f21e37]:
+        - button "News & Guide" [ref=f21e38] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "Blogs & Insights":
+              - /url: /news-guide/insights-guides
+    - generic [ref=f21e42]:
+      - generic [ref=f21e43]:
+        - button "Profile" [ref=f21e44] [cursor=pointer]
+        - generic:
+          - link "Login":
+            - /url: /login
+          - link "Sign Up":
+            - /url: /register
+      - link "Post Property FREE" [ref=f21e52] [cursor=pointer]:
+        - /url: /sell/list-property
+        - generic [ref=f21e53]: Post Property
+        - generic [ref=f21e54]: FREE
+  - paragraph [ref=f21e55]: Loading…

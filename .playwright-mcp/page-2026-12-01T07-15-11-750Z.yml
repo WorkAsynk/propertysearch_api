@@ -1,0 +1,172 @@
+- generic [active] [ref=f18e1]:
+  - generic [ref=f18e1555]:
+    - complementary [ref=f18e1556]:
+      - navigation [ref=f18e1562]:
+        - generic [ref=f18e1564]:
+          - 'link "Overview: Dashboard" [ref=f18e1565] [cursor=pointer]':
+            - /url: /app/dashboard
+          - 'link "Overview: Get started" [ref=f18e1571] [cursor=pointer]':
+            - /url: /app/get-started
+          - 'link "Overview: Messages" [ref=f18e1577] [cursor=pointer]':
+            - /url: /app/messages
+          - 'link "Overview: Tasks & Follow-ups" [ref=f18e1580] [cursor=pointer]':
+            - /url: /app/tasks
+        - generic [ref=f18e1585]:
+          - 'link "Sales & CRM: Leads" [ref=f18e1586] [cursor=pointer]':
+            - /url: /app/leads
+          - 'link "Sales & CRM: Enquiries" [ref=f18e1592] [cursor=pointer]':
+            - /url: /app/enquiries
+          - 'link "Sales & CRM: Customers" [ref=f18e1596] [cursor=pointer]':
+            - /url: /app/customers
+          - 'link "Sales & CRM: Deal Pipeline" [ref=f18e1600] [cursor=pointer]':
+            - /url: /app/deals
+          - 'link "Sales & CRM: Requirement Marketplace" [ref=f18e1603] [cursor=pointer]':
+            - /url: /app/matching
+          - 'link "Sales & CRM: AI credits" [ref=f18e1606] [cursor=pointer]':
+            - /url: /app/ai-credits
+        - generic [ref=f18e1613]:
+          - 'link "Listings & projects: Properties" [ref=f18e1614] [cursor=pointer]':
+            - /url: /app/properties
+          - 'link "Listings & projects: Institutional" [ref=f18e1619] [cursor=pointer]':
+            - /url: /app/institutional
+        - 'link "Partners & network: Co-broking" [ref=f18e1627] [cursor=pointer]':
+          - /url: /app/broker-network
+        - generic [ref=f18e1634]:
+          - 'link "Trust & compliance: Trust & Reviews" [ref=f18e1635] [cursor=pointer]':
+            - /url: /app/trust
+          - 'link "Trust & compliance: Disputes & DD" [ref=f18e1639] [cursor=pointer]':
+            - /url: /app/disputes
+          - 'link "Trust & compliance: Reputation Graph" [ref=f18e1644] [cursor=pointer]':
+            - /url: /app/reputation
+        - generic [ref=f18e1653]:
+          - 'link "Finance: Tax and payouts" [ref=f18e1654] [cursor=pointer]':
+            - /url: /app/tax
+          - 'link "Finance: Invoice Centre" [ref=f18e1659] [cursor=pointer]':
+            - /url: /app/invoices
+          - 'link "Finance: Rewards & Leaderboard" [ref=f18e1663] [cursor=pointer]':
+            - /url: /app/rewards
+        - generic [ref=f18e1671]:
+          - 'link "Documents: Document Templates" [ref=f18e1672] [cursor=pointer]':
+            - /url: /app/templates
+          - 'link "Documents: Documents" [ref=f18e1676] [cursor=pointer]':
+            - /url: /app/documents
+        - generic [ref=f18e1683]:
+          - 'link "Insights & marketing: Daily market update" [ref=f18e1684] [cursor=pointer]':
+            - /url: /app/market-digest
+          - 'link "Insights & marketing: Deal Intelligence" [ref=f18e1688] [cursor=pointer]':
+            - /url: /app/intelligence
+          - 'link "Insights & marketing: Market intelligence" [ref=f18e1701] [cursor=pointer]':
+            - /url: /app/market-intelligence
+        - 'link "Setup & administration: API & Webhooks" [ref=f18e1706] [cursor=pointer]':
+          - /url: /app/developer
+      - button "Log out" [ref=f18e1711] [cursor=pointer]
+    - generic [ref=f18e1715]:
+      - banner [ref=f18e1716]:
+        - generic [ref=f18e1717]:
+          - heading "Dashboard" [level=1] [ref=f18e1719]
+          - generic [ref=f18e1720]:
+            - textbox "Search leads, properties, customers…" [ref=f18e1726]
+            - button "BR Broker Role Test Broker / Agent" [ref=f18e1728] [cursor=pointer]:
+              - generic [ref=f18e1729]: BR
+              - generic [ref=f18e1730]:
+                - paragraph [ref=f18e1731]: Broker Role Test
+                - paragraph [ref=f18e1732]: Broker / Agent
+            - link "0 credits" [ref=f18e1735] [cursor=pointer]:
+              - /url: /app/ai-credits
+              - generic [ref=f18e1741]: "0"
+              - generic [ref=f18e1742]: credits
+            - combobox "Language" [ref=f18e1743] [cursor=pointer]:
+              - option "English" [selected]
+              - option "हिन्दी"
+            - button "Settings" [ref=f18e1744] [cursor=pointer]
+            - button "Notifications" [ref=f18e1749] [cursor=pointer]
+      - main [ref=f18e1753]:
+        - generic [ref=f18e1755]:
+          - generic [ref=f18e1756]:
+            - button [ref=f18e1757] [cursor=pointer]:
+              - paragraph [ref=f18e1763]: "0"
+              - paragraph [ref=f18e1764]: My Leads
+            - button [ref=f18e1765] [cursor=pointer]:
+              - paragraph [ref=f18e1771]: "0"
+              - paragraph [ref=f18e1772]: Follow-ups Due Today
+            - button [ref=f18e1773] [cursor=pointer]:
+              - paragraph [ref=f18e1782]: "0"
+              - paragraph [ref=f18e1783]: Leads Won (This Month)
+            - button [ref=f18e1784] [cursor=pointer]:
+              - paragraph [ref=f18e1791]: 0%
+              - paragraph [ref=f18e1792]: Conversion Rate
+          - generic [ref=f18e1793]:
+            - generic [ref=f18e1794]:
+              - heading "Needs your attention" [level=3] [ref=f18e1795]
+              - generic [ref=f18e1796]: Nothing waiting
+            - paragraph [ref=f18e1797]: You're all caught up - no enquiries, visit requests or approvals are waiting.
+          - generic [ref=f18e1798]:
+            - generic [ref=f18e1799]:
+              - generic [ref=f18e1800]:
+                - heading "Due today" [level=3] [ref=f18e1804]
+                - generic [ref=f18e1805]: "0"
+              - paragraph [ref=f18e1806]: Nothing due today.
+            - generic [ref=f18e1807]:
+              - generic [ref=f18e1808]:
+                - heading "Overdue" [level=3] [ref=f18e1816]
+                - generic [ref=f18e1817]: "0"
+              - paragraph [ref=f18e1818]: No overdue follow-ups - nice work.
+          - generic [ref=f18e1819]:
+            - generic [ref=f18e1820]:
+              - heading "Lead Status" [level=3] [ref=f18e1822]
+              - generic [ref=f18e1825]:
+                - generic [ref=f18e1826]:
+                  - application [ref=f18e1829]
+                  - generic:
+                    - generic:
+                      - paragraph: "0"
+                      - paragraph: Total leads
+                - generic [ref=f18e1837]:
+                  - generic [ref=f18e1838]:
+                    - generic [ref=f18e1839]: Won
+                    - generic [ref=f18e1842]: "0"
+                  - generic [ref=f18e1843]:
+                    - generic [ref=f18e1844]: Lost
+                    - generic [ref=f18e1847]: "0"
+                  - generic [ref=f18e1848]:
+                    - generic [ref=f18e1849]: In Progress
+                    - generic [ref=f18e1852]: "0"
+            - generic [ref=f18e1853]:
+              - heading "Lead Pipeline by Status" [level=3] [ref=f18e1855]
+              - application [ref=f18e1861]:
+                - generic [ref=f18e1865]:
+                  - generic [ref=f18e1866]:
+                    - generic [ref=f18e1867]: New
+                    - generic [ref=f18e1869]: Contacted
+                    - generic [ref=f18e1871]: Qualified
+                    - generic [ref=f18e1873]: Hot
+                    - generic [ref=f18e1875]: Warm
+                    - generic [ref=f18e1877]: Cold
+                    - generic [ref=f18e1879]: Won
+                    - generic [ref=f18e1881]: Lost
+                  - generic [ref=f18e1883]:
+                    - generic [ref=f18e1884]: "0"
+                    - generic [ref=f18e1886]: "1"
+                    - generic [ref=f18e1888]: "2"
+                    - generic [ref=f18e1890]: "3"
+                    - generic [ref=f18e1892]: "4"
+          - generic [ref=f18e1894]:
+            - heading "Your Property Inventory" [level=3] [ref=f18e1896]
+            - paragraph [ref=f18e1899]: No properties listed yet.
+          - generic [ref=f18e1900]:
+            - generic [ref=f18e1901]:
+              - heading "Recent Activity" [level=3] [ref=f18e1903]
+              - paragraph [ref=f18e1907]: Nothing recent yet.
+            - generic [ref=f18e1908]:
+              - heading "Top Properties" [level=3] [ref=f18e1910]
+              - table [ref=f18e1918]:
+                - rowgroup [ref=f18e1919]:
+                  - row [ref=f18e1920]:
+                    - columnheader "Property" [ref=f18e1921]
+                    - columnheader "Type" [ref=f18e1922]
+                    - columnheader "Price" [ref=f18e1923]
+                    - columnheader "Status" [ref=f18e1924]
+                - rowgroup [ref=f18e1925]:
+                  - row [ref=f18e1926]:
+                    - cell "No properties yet." [ref=f18e1927]
+  - generic [aria-hidden] [ref=f18e1928]: "0"

@@ -1,0 +1,192 @@
+- main [ref=f16e3]:
+  - generic [ref=f16e5]:
+    - generic [ref=f16e6]:
+      - link "PropertySerch A brand of A R Buildwel" [ref=f16e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f16e8]: PropertySerch
+        - generic [ref=f16e9]: A brand of A R Buildwel
+      - button "City" [ref=f16e12] [cursor=pointer]
+    - navigation [ref=f16e16]:
+      - generic [ref=f16e17]:
+        - button "Buy" [ref=f16e18] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "Institutional Properties":
+              - /url: /buy/institutional-properties
+            - link "Bank Auction Properties":
+              - /url: /buy/bank-auction-properties
+            - link "Special Situation Properties":
+              - /url: /buy/special-situation-properties
+      - generic [ref=f16e22]:
+        - button "Rent" [ref=f16e23] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "Family Homes":
+              - /url: /rent/family-homes
+            - link "Studio Homes":
+              - /url: /rent/studio-homes
+            - link "PG & Co-living":
+              - /url: /rent/pg-co-living
+            - link "Furnished Flats":
+              - /url: /rent/furnished-flats
+      - generic [ref=f16e27]:
+        - button "Sell" [ref=f16e28] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "List Property":
+              - /url: /sell/list-property
+            - link "Property Valuation":
+              - /url: /sell/property-valuation
+            - link "Owner Services":
+              - /url: /sell/owner-services
+            - link "Broker Tools":
+              - /url: /sell/broker-tools
+      - generic [ref=f16e32]:
+        - button "Services" [ref=f16e33] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "Due Diligence":
+              - /url: /due-diligence
+            - link "Legal Coordination":
+              - /url: /legal-coordination
+            - link "Loan Assistance":
+              - /url: /loan-assistance
+            - link "Insurance":
+              - /url: /insurance
+            - link "Fees & Pricing":
+              - /url: /pricing
+            - link "Property Calculators":
+              - /url: /tools
+            - link "Partner With Us":
+              - /url: /partner-with-us
+            - link "Get Involved":
+              - /url: /services/get-involved
+      - generic [ref=f16e37]:
+        - button "News & Guide" [ref=f16e38] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "Blogs & Insights":
+              - /url: /news-guide/insights-guides
+    - generic [ref=f16e42]:
+      - generic [ref=f16e43]:
+        - button "Profile" [ref=f16e44] [cursor=pointer]
+        - generic:
+          - link "Login":
+            - /url: /login
+          - link "Sign Up":
+            - /url: /register
+      - link "Post Property FREE" [ref=f16e52] [cursor=pointer]:
+        - /url: /sell/list-property
+        - generic [ref=f16e53]: Post Property
+        - generic [ref=f16e54]: FREE
+  - generic [ref=f16e56]:
+    - paragraph [ref=f16e57]: Contact
+    - heading "We'll call you back" [level=1] [ref=f16e58]
+    - paragraph [ref=f16e59]: Tell us what you need and a representative will get in touch. For a specific property, use Enquire on that listing so the right person has the details.
+  - generic [ref=f16e61]:
+    - generic [ref=f16e62]:
+      - term [ref=f16e63]: Office
+      - definition [ref=f16e64]: A R Buildwel, G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+    - generic [ref=f16e65]:
+      - term [ref=f16e66]: Existing enquiry or deal
+      - definition [ref=f16e67]: Sign in and open My Dashboard - your representative's name and number are shown on each enquiry.
+    - generic [ref=f16e68]:
+      - term [ref=f16e69]: A problem with a listing or a deal
+      - definition [ref=f16e70]: Use Help & disputes in My Dashboard. Every case is resolved within 48 hours.
+  - generic [ref=f16e72]:
+    - heading "Request a call back" [level=2] [ref=f16e73]
+    - generic [ref=f16e75]:
+      - textbox "Full name" [ref=f16e76]
+      - textbox "Mobile number" [ref=f16e77]
+      - textbox "Email address" [ref=f16e78]
+      - textbox "How can we help? (optional)" [ref=f16e79]
+      - button "Send" [ref=f16e80] [cursor=pointer]
+      - paragraph [ref=f16e81]: Your details are used only by the A R Buildwel team to respond to you.
+  - generic [ref=f16e83]:
+    - link "Join as a broker, builder or franchise partner →" [ref=f16e84] [cursor=pointer]:
+      - /url: /partner-with-us
+    - link "Advertise with us →" [ref=f16e85] [cursor=pointer]:
+      - /url: /advertise
+    - link "Careers and city requests →" [ref=f16e86] [cursor=pointer]:
+      - /url: /services/get-involved
+  - generic [ref=f16e88]:
+    - generic [ref=f16e89]:
+      - generic [ref=f16e90]:
+        - generic [ref=f16e91]: PropertySerch
+        - generic [ref=f16e92]: Wholly owned by A R Buildwel
+        - paragraph [ref=f16e93]: Beyond Listings. Built for Deals. A Real Estate Transaction Operating System, wholly owned by A R Buildwel, G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+        - generic [ref=f16e94]:
+          - img "Facebook" [ref=f16e95]
+          - img "X" [ref=f16e96]
+          - img "Instagram" [ref=f16e97]
+          - img "LinkedIn" [ref=f16e98]
+      - generic [ref=f16e99]:
+        - generic [ref=f16e100]: Platform
+        - generic [ref=f16e101]:
+          - link "For Buyers & Tenants" [ref=f16e102] [cursor=pointer]:
+            - /url: /for-buyers
+          - link "For Sellers & Owners" [ref=f16e103] [cursor=pointer]:
+            - /url: /for-sellers
+          - link "For Brokers" [ref=f16e104] [cursor=pointer]:
+            - /url: /for-brokers
+          - link "Post Property" [ref=f16e105] [cursor=pointer]:
+            - /url: /sell/list-property
+          - link "Post Requirements" [ref=f16e106] [cursor=pointer]:
+            - /url: /post-requirement
+          - link "Buyer Requirements" [ref=f16e107] [cursor=pointer]:
+            - /url: /requirements
+          - link "Broker CRM" [ref=f16e108] [cursor=pointer]:
+            - /url: https://property-dashboard-one-navy.vercel.app/
+          - link "Fees & Pricing" [ref=f16e109] [cursor=pointer]:
+            - /url: /pricing
+      - generic [ref=f16e110]:
+        - generic [ref=f16e111]: Services
+        - generic [ref=f16e112]:
+          - link "Bank Auction Properties" [ref=f16e113] [cursor=pointer]:
+            - /url: /buy/bank-auction-properties
+          - link "Special Situation Properties" [ref=f16e114] [cursor=pointer]:
+            - /url: /buy/special-situation-properties
+          - link "Institutional" [ref=f16e115] [cursor=pointer]:
+            - /url: /institutional
+          - link "For NRIs" [ref=f16e116] [cursor=pointer]:
+            - /url: /for-nri
+          - link "For HNI Investors" [ref=f16e117] [cursor=pointer]:
+            - /url: /for-hni
+          - link "Due Diligence" [ref=f16e118] [cursor=pointer]:
+            - /url: /due-diligence
+          - link "Legal Coordination" [ref=f16e119] [cursor=pointer]:
+            - /url: /legal-coordination
+          - link "Loan Assistance" [ref=f16e120] [cursor=pointer]:
+            - /url: /loan-assistance
+          - link "Insurance" [ref=f16e121] [cursor=pointer]:
+            - /url: /insurance
+          - link "Investment Calculators" [ref=f16e122] [cursor=pointer]:
+            - /url: /tools
+      - generic [ref=f16e123]:
+        - generic [ref=f16e124]: Company
+        - generic [ref=f16e125]:
+          - link "About Us" [ref=f16e126] [cursor=pointer]:
+            - /url: /about
+          - link "Contact" [ref=f16e127] [cursor=pointer]:
+            - /url: /contact
+          - link "Partner With Us" [ref=f16e128] [cursor=pointer]:
+            - /url: /partner-with-us
+          - link "Advertise" [ref=f16e129] [cursor=pointer]:
+            - /url: /advertise
+          - link "Careers & City Requests" [ref=f16e130] [cursor=pointer]:
+            - /url: /services/get-involved
+          - link "Blogs & Insights" [ref=f16e131] [cursor=pointer]:
+            - /url: /news-guide/insights-guides
+          - link "Legal & Compliance" [ref=f16e132] [cursor=pointer]:
+            - /url: /legal
+    - generic [ref=f16e134]:
+      - generic [ref=f16e135]: (c) 2026 A R Buildwel · PropertySerch.com · G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+      - generic [ref=f16e136]:
+        - link "TERMS OF SERVICE" [ref=f16e137] [cursor=pointer]:
+          - /url: /legal#terms
+        - link "PRIVACY POLICY" [ref=f16e138] [cursor=pointer]:
+          - /url: /legal#privacy
+        - link "STATUS" [ref=f16e139] [cursor=pointer]:
+          - /url: /status
+        - link "RERA COMPLIANCE" [ref=f16e140] [cursor=pointer]:
+          - /url: /legal#rera

@@ -1,0 +1,247 @@
+- main [ref=f15e3]:
+  - generic [ref=f15e5]:
+    - generic [ref=f15e6]:
+      - link "PropertySerch A brand of A R Buildwel" [ref=f15e7] [cursor=pointer]:
+        - /url: /
+        - generic [ref=f15e8]: PropertySerch
+        - generic [ref=f15e9]: A brand of A R Buildwel
+      - button "City" [ref=f15e12] [cursor=pointer]
+    - navigation [ref=f15e16]:
+      - generic [ref=f15e17]:
+        - button "Buy" [ref=f15e18] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "Institutional Properties":
+              - /url: /buy/institutional-properties
+            - link "Bank Auction Properties":
+              - /url: /buy/bank-auction-properties
+            - link "Special Situation Properties":
+              - /url: /buy/special-situation-properties
+      - generic [ref=f15e22]:
+        - button "Rent" [ref=f15e23] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "Family Homes":
+              - /url: /rent/family-homes
+            - link "Studio Homes":
+              - /url: /rent/studio-homes
+            - link "PG & Co-living":
+              - /url: /rent/pg-co-living
+            - link "Furnished Flats":
+              - /url: /rent/furnished-flats
+      - generic [ref=f15e27]:
+        - button "Sell" [ref=f15e28] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "List Property":
+              - /url: /sell/list-property
+            - link "Property Valuation":
+              - /url: /sell/property-valuation
+            - link "Owner Services":
+              - /url: /sell/owner-services
+            - link "Broker Tools":
+              - /url: /sell/broker-tools
+      - generic [ref=f15e32]:
+        - button "Services" [ref=f15e33] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "Due Diligence":
+              - /url: /due-diligence
+            - link "Legal Coordination":
+              - /url: /legal-coordination
+            - link "Loan Assistance":
+              - /url: /loan-assistance
+            - link "Insurance":
+              - /url: /insurance
+            - link "Fees & Pricing":
+              - /url: /pricing
+            - link "Property Calculators":
+              - /url: /tools
+            - link "Partner With Us":
+              - /url: /partner-with-us
+            - link "Get Involved":
+              - /url: /services/get-involved
+      - generic [ref=f15e37]:
+        - button "News & Guide" [ref=f15e38] [cursor=pointer]
+        - generic:
+          - generic:
+            - link "Blogs & Insights":
+              - /url: /news-guide/insights-guides
+    - generic [ref=f15e42]:
+      - combobox "Language" [ref=f15e43] [cursor=pointer]:
+        - option "English" [selected]
+        - option "हिन्दी"
+      - generic [ref=f15e44]:
+        - button "Profile" [ref=f15e45] [cursor=pointer]
+        - generic:
+          - link "Login":
+            - /url: /login
+          - link "Sign Up":
+            - /url: /register
+      - link "Post Property FREE" [ref=f15e53] [cursor=pointer]:
+        - /url: /sell/list-property
+        - generic [ref=f15e54]: Post Property
+        - generic [ref=f15e55]: FREE
+  - generic [ref=f15e57]:
+    - paragraph [ref=f15e58]: Fees
+    - heading "One fee, payable when your deal happens" [level=1] [ref=f15e59]
+    - paragraph [ref=f15e60]: A R Buildwel charges a professional fee on completed transactions. It is the same whether you choose an Exclusive Mandate or Standard engagement - the mandate adds services, not cost.
+    - generic [ref=f15e61]:
+      - link "Post my property" [ref=f15e62] [cursor=pointer]:
+        - /url: /post-property
+      - link "Post my requirement" [ref=f15e63] [cursor=pointer]:
+        - /url: /post-requirement
+  - generic [ref=f15e64]:
+    - heading "Professional fee" [level=2] [ref=f15e65]
+    - table [ref=f15e67]:
+      - rowgroup [ref=f15e68]:
+        - row [ref=f15e69]:
+          - columnheader "Transaction" [ref=f15e70]
+          - columnheader "Fee" [ref=f15e71]
+          - columnheader "When it is payable" [ref=f15e72]
+      - rowgroup [ref=f15e73]:
+        - row [ref=f15e74]:
+          - cell "Sale or purchase" [ref=f15e75]
+          - cell "1% of the transaction value + GST" [ref=f15e76]
+          - cell "50% when the Agreement to Sell is executed, 50% when the Sale Deed is executed" [ref=f15e77]
+        - row [ref=f15e78]:
+          - cell "Rental or lease" [ref=f15e79]
+          - cell "One month's gross rent + GST" [ref=f15e80]
+          - cell "On execution of the lease / leave-and-licence agreement" [ref=f15e81]
+    - list [ref=f15e82]:
+      - listitem [ref=f15e83]: GST is charged as CGST + SGST for residents and as IGST for NRI / OCI clients.
+      - listitem [ref=f15e84]: Each invoice is payable within 7 days of its date.
+      - listitem [ref=f15e85]: Stamp duty, registration charges and other Sale Deed execution expenses are borne by the purchaser and are paid to the government, not to A R Buildwel.
+      - listitem [ref=f15e86]: You accept the fee terms with a one-time code before a listing or requirement goes live; a consent record is kept for you.
+  - generic [ref=f15e87]:
+    - heading "Exclusive Mandate vs Standard" [level=2] [ref=f15e88]
+    - table [ref=f15e90]:
+      - rowgroup [ref=f15e91]:
+        - row [ref=f15e92]:
+          - columnheader [ref=f15e93]
+          - columnheader "Exclusive Mandate" [ref=f15e94]
+          - columnheader "Standard" [ref=f15e95]
+      - rowgroup [ref=f15e96]:
+        - row [ref=f15e97]:
+          - cell "Professional fee" [ref=f15e98]
+          - cell "1% + GST" [ref=f15e99]
+          - cell "1% + GST" [ref=f15e100]
+        - row [ref=f15e101]:
+          - cell "Term" [ref=f15e102]
+          - cell "6 months (sellers) · 90 days (buyers)" [ref=f15e103]
+          - cell "No fixed term" [ref=f15e104]
+        - row [ref=f15e105]:
+          - cell "Priority placement / priority matching" [ref=f15e106]
+          - cell "Yes" [ref=f15e107]
+          - cell "—" [ref=f15e108]
+        - row [ref=f15e109]:
+          - cell "Dedicated representative for the term" [ref=f15e110]
+          - cell "Yes" [ref=f15e111]
+          - cell "Assigned per enquiry" [ref=f15e112]
+        - row [ref=f15e113]:
+          - cell "Free valuation by a registered valuer (sellers)" [ref=f15e114]
+          - cell "Yes" [ref=f15e115]
+          - cell "—" [ref=f15e116]
+        - row [ref=f15e117]:
+          - cell "Legal due diligence free of cost" [ref=f15e118]
+          - cell "Yes" [ref=f15e119]
+          - cell "—" [ref=f15e120]
+        - row [ref=f15e121]:
+          - cell "Deed writer drafting charges waived" [ref=f15e122]
+          - cell "Yes" [ref=f15e123]
+          - cell "—" [ref=f15e124]
+  - generic [ref=f15e125]:
+    - heading "Common questions" [level=2] [ref=f15e126]
+    - generic [ref=f15e127]:
+      - group [ref=f15e128]:
+        - generic "Is there a discount on the fee with an Exclusive Mandate?" [ref=f15e129] [cursor=pointer]
+      - group [ref=f15e130]:
+        - generic "When is the fee invoiced?" [ref=f15e131] [cursor=pointer]
+      - group [ref=f15e132]:
+        - generic "What does the deed writer waiver cover?" [ref=f15e133] [cursor=pointer]
+  - generic [ref=f15e135]:
+    - generic [ref=f15e136]:
+      - heading "Questions about fees?" [level=2] [ref=f15e137]
+      - paragraph [ref=f15e138]: A representative will call you back.
+    - button "Request a call back" [ref=f15e139] [cursor=pointer]
+  - generic [ref=f15e141]:
+    - generic [ref=f15e142]:
+      - generic [ref=f15e143]:
+        - generic [ref=f15e144]: PropertySerch
+        - generic [ref=f15e145]: Wholly owned by A R Buildwel
+        - paragraph [ref=f15e146]: Beyond Listings. Built for Deals. A Real Estate Transaction Operating System, wholly owned by A R Buildwel, G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+        - generic [ref=f15e147]:
+          - img "Facebook" [ref=f15e148]
+          - img "X" [ref=f15e149]
+          - img "Instagram" [ref=f15e150]
+          - img "LinkedIn" [ref=f15e151]
+      - generic [ref=f15e152]:
+        - generic [ref=f15e153]: Platform
+        - generic [ref=f15e154]:
+          - link "For Buyers & Tenants" [ref=f15e155] [cursor=pointer]:
+            - /url: /for-buyers
+          - link "For Sellers & Owners" [ref=f15e156] [cursor=pointer]:
+            - /url: /for-sellers
+          - link "For Brokers" [ref=f15e157] [cursor=pointer]:
+            - /url: /for-brokers
+          - link "Post Property" [ref=f15e158] [cursor=pointer]:
+            - /url: /sell/list-property
+          - link "Post Requirements" [ref=f15e159] [cursor=pointer]:
+            - /url: /post-requirement
+          - link "Buyer Requirements" [ref=f15e160] [cursor=pointer]:
+            - /url: /requirements
+          - link "Broker CRM" [ref=f15e161] [cursor=pointer]:
+            - /url: https://property-dashboard-one-navy.vercel.app/
+          - link "Fees & Pricing" [ref=f15e162] [cursor=pointer]:
+            - /url: /pricing
+      - generic [ref=f15e163]:
+        - generic [ref=f15e164]: Services
+        - generic [ref=f15e165]:
+          - link "Bank Auction Properties" [ref=f15e166] [cursor=pointer]:
+            - /url: /buy/bank-auction-properties
+          - link "Special Situation Properties" [ref=f15e167] [cursor=pointer]:
+            - /url: /buy/special-situation-properties
+          - link "Institutional" [ref=f15e168] [cursor=pointer]:
+            - /url: /institutional
+          - link "For NRIs" [ref=f15e169] [cursor=pointer]:
+            - /url: /for-nri
+          - link "For HNI Investors" [ref=f15e170] [cursor=pointer]:
+            - /url: /for-hni
+          - link "Due Diligence" [ref=f15e171] [cursor=pointer]:
+            - /url: /due-diligence
+          - link "Legal Coordination" [ref=f15e172] [cursor=pointer]:
+            - /url: /legal-coordination
+          - link "Loan Assistance" [ref=f15e173] [cursor=pointer]:
+            - /url: /loan-assistance
+          - link "Insurance" [ref=f15e174] [cursor=pointer]:
+            - /url: /insurance
+          - link "Investment Calculators" [ref=f15e175] [cursor=pointer]:
+            - /url: /tools
+      - generic [ref=f15e176]:
+        - generic [ref=f15e177]: Company
+        - generic [ref=f15e178]:
+          - link "About Us" [ref=f15e179] [cursor=pointer]:
+            - /url: /about
+          - link "Contact" [ref=f15e180] [cursor=pointer]:
+            - /url: /contact
+          - link "Partner With Us" [ref=f15e181] [cursor=pointer]:
+            - /url: /partner-with-us
+          - link "Advertise" [ref=f15e182] [cursor=pointer]:
+            - /url: /advertise
+          - link "Careers & City Requests" [ref=f15e183] [cursor=pointer]:
+            - /url: /services/get-involved
+          - link "Blogs & Insights" [ref=f15e184] [cursor=pointer]:
+            - /url: /news-guide/insights-guides
+          - link "Legal & Compliance" [ref=f15e185] [cursor=pointer]:
+            - /url: /legal
+    - generic [ref=f15e187]:
+      - generic [ref=f15e188]: (c) 2026 A R Buildwel · PropertySerch.com · G-53, Vardhman Location Plaza-II, Rajouri Garden, New Delhi - 110027
+      - generic [ref=f15e189]:
+        - link "TERMS OF SERVICE" [ref=f15e190] [cursor=pointer]:
+          - /url: /legal#terms
+        - link "PRIVACY POLICY" [ref=f15e191] [cursor=pointer]:
+          - /url: /legal#privacy
+        - link "STATUS" [ref=f15e192] [cursor=pointer]:
+          - /url: /status
+        - link "RERA COMPLIANCE" [ref=f15e193] [cursor=pointer]:
+          - /url: /legal#rera
