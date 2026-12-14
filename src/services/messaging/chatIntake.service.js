@@ -363,12 +363,13 @@ async function handleMandateOfferReply(contact, buttonText) {
   await pool.query('UPDATE chat_listing_submissions SET mandate_type_requested = $2 WHERE id = $1', [sub.id, mandateType]);
   if (mandateType === 'exclusive') {
     // ar_mandate_complete_link (approved wording): user.first_name,
-    // mandate.range_label, link.ttl_hours - only applies to the Exclusive
-    // path, where a price range still needs collecting (see doc Step 3).
+    // mandate.range_label - only applies to the Exclusive path, where a
+    // price range still needs collecting (see doc Step 3). Approved with
+    // 2 variables, no hours/TTL variable.
     await metaWhatsapp().sendTemplate({
       ...waContactFor(sub),
       templateName: 'ar_mandate_complete_link',
-      variables: [sub.contact_name || 'there', 'minimum and maximum price', '24'],
+      variables: [sub.contact_name || 'there', 'minimum and maximum price'],
       buttonUrlSuffix: sub.id,
     });
   } else {
