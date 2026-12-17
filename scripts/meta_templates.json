@@ -13,7 +13,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "View property", "url": "https://propertyserch.com/p/{{1}}", "example": ["dwarka-3bhk-20481"] }
+          { "type": "URL", "text": "View property", "url": "https://propertyserch.com/properties/{{1}}", "example": ["b421be94-c0a1-4158-82e4-6c155f8aafa9"] }
         ]
       }
     ]
@@ -334,7 +334,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Open in CRM", "url": "https://propertyserch.com/crm/lead/{{1}}", "example": ["LD-55120"] }
+          { "type": "URL", "text": "Open in CRM", "url": "https://property-dashboard-one-navy.vercel.app/app/leads/{{1}}", "example": ["04d7c7d3-957a-49b4-b8b4-de72ace18c20"] }
         ]
       }
     ]
@@ -353,7 +353,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Open Customer 360", "url": "https://propertyserch.com/crm/c360/{{1}}", "example": ["U-88123"] }
+          { "type": "URL", "text": "Open Customer 360", "url": "https://property-dashboard-one-navy.vercel.app/app/customers/{{1}}", "example": ["a2d67db3-45f8-4d61-8ac5-8534985f7e70"] }
         ]
       }
     ]
@@ -372,7 +372,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Open in CRM", "url": "https://propertyserch.com/crm/lead/{{1}}", "example": ["LD-55120"] }
+          { "type": "URL", "text": "Open in CRM", "url": "https://property-dashboard-one-navy.vercel.app/app/leads/{{1}}", "example": ["04d7c7d3-957a-49b4-b8b4-de72ace18c20"] }
         ]
       }
     ]
