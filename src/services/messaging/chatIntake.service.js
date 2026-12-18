@@ -383,6 +383,44 @@ async function handleMandateOfferReply(contact, buttonText) {
   return true;
 }
 
+// ------------------------------------------------- mandate price link (public)
+//
+// Destination for ar_mandate_complete_link's button (/m/:id on the website).
+// No login - the UUID itself, sent only to the seller over WhatsApp, is the
+// access token. Lets the seller who chose Exclusive Mandate enter the price
+// range chatIntake couldn't collect over chat; staff read it off the
+// submission when they review the listing and create the real OTP-verified
+// mandate (mandate.service.js stays account-based and untouched by this).
+async function getMandateLinkInfo(id) {
+  const s = await load(id);
+  if (s.mandate_type_requested !== 'exclusive') throw notFound('This link is not valid for a price range');
+  return {
+    reference: s.reference,
+    contactName: s.contact_name,
+    title: s.parsed?.title || null,
+    city: s.parsed?.city || null,
+    locality: s.parsed?.locality || null,
+    alreadySubmitted: !!s.mandate_range_submitted_at,
+    minPrice: s.mandate_price_min,
+    maxPrice: s.mandate_price_max,
+  };
+}
+
+async function submitMandateRange(id, { minPrice, maxPrice }) {
+  const s = await load(id);
+  if (s.mandate_type_requested !== 'exclusive') throw notFound('This link is not valid for a price range');
+  const min = Number(minPrice);
+  const max = Number(maxPrice);
+  if (!(min > 0) || !(max > 0)) throw badRequest('Enter the minimum and maximum price');
+  if (min > max) throw badRequest('Minimum price cannot be more than the maximum price');
+  await pool.query(
+    'UPDATE chat_listing_submissions SET mandate_price_min = $2, mandate_price_max = $3, mandate_range_submitted_at = now() WHERE id = $1',
+    [id, min, max]
+  );
+  await notifyStaffText(s, 'Seller submitted their Exclusive Mandate price range', `${s.reference}: price range entered - ₹${min.toLocaleString('en-IN')} to ₹${max.toLocaleString('en-IN')}. Complete the OTP consent and mandate when you review this listing.`);
+  return { reference: s.reference, minPrice: min, maxPrice: max };
+}
+
 async function latestOpenSubmission(contact) {
   const minutes = Number(await configService.getConfig('chat_intake.photo_window_minutes', 60)) || 60;
   const [cond, value] = whereContact(contact);
@@ -830,4 +868,6 @@ module.exports = {
   REQUIREMENT_INTENTS,
   handleFeeConsentReply,
   handleMandateOfferReply,
+  getMandateLinkInfo,
+  submitMandateRange,
 };
