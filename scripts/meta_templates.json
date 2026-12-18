@@ -334,7 +334,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Open in CRM", "url": "https://property-dashboard-one-navy.vercel.app/app/leads/{{1}}", "example": ["04d7c7d3-957a-49b4-b8b4-de72ace18c20"] }
+          { "type": "URL", "text": "Open in CRM", "url": "https://crm.propertyserch.com/app/leads/{{1}}", "example": ["04d7c7d3-957a-49b4-b8b4-de72ace18c20"] }
         ]
       }
     ]
@@ -353,7 +353,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Open Customer 360", "url": "https://property-dashboard-one-navy.vercel.app/app/customers/{{1}}", "example": ["a2d67db3-45f8-4d61-8ac5-8534985f7e70"] }
+          { "type": "URL", "text": "Open Customer 360", "url": "https://crm.propertyserch.com/app/customers/{{1}}", "example": ["a2d67db3-45f8-4d61-8ac5-8534985f7e70"] }
         ]
       }
     ]
@@ -372,7 +372,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Open in CRM", "url": "https://property-dashboard-one-navy.vercel.app/app/leads/{{1}}", "example": ["04d7c7d3-957a-49b4-b8b4-de72ace18c20"] }
+          { "type": "URL", "text": "Open in CRM", "url": "https://crm.propertyserch.com/app/leads/{{1}}", "example": ["04d7c7d3-957a-49b4-b8b4-de72ace18c20"] }
         ]
       }
     ]
