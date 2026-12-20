@@ -295,7 +295,10 @@ async function accept(user, taskId, meta = {}) {
       relatedEntityId: a.id,
       whatsappContent: {
         vars: [t.id, String(n(c, 'lock_hours', 48)), TYPES[t.task_type]?.label || t.task_type, t.locality || t.city || '', `₹${num(t.payment_amount)?.toLocaleString('en-IN') || t.payment_amount}`],
-        buttonUrl: t.id,
+        // buttonUrl must be the ASSIGNMENT id (a.id), not the task id (t.id) -
+        // the destination page calls GET /wfh/assignments/:id, which is keyed
+        // by assignment, not by task.
+        buttonUrl: a.id,
       },
     }).catch(() => {});
     return assignmentView(user, a.id);

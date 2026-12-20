@@ -534,4 +534,26 @@ router.put(
   dealController.closeDeal
 );
 
+/**
+ * @swagger
+ * /deals/visits/{id}/directions:
+ *   get:
+ *     summary: Destination for ar_site_visit_reminder's "Get directions" button (/v/{id}) - public, redirects to Google Maps using the property's coordinates
+ *     tags: [Deals]
+ *     parameters: [{ in: path, name: id, required: true, schema: { type: string, format: uuid }, description: site_visits id }]
+ *     responses: { 302: { description: Redirect to Google Maps (or the property page if no coordinates) } }
+ */
+router.get(
+  '/visits/:id/directions',
+  [param('id').isUUID()],
+  validate,
+  async (req, res, next) => {
+    try {
+      res.redirect(await require('../services/deal.service').visitDirections(req.params.id));
+    } catch (err) {
+      next(err);
+    }
+  }
+);
+
 module.exports = router;

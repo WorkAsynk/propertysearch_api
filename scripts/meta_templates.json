@@ -211,7 +211,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Get directions", "url": "https://propertyserch.com/v/{{1}}", "example": ["visit-88213"] }
+          { "type": "URL", "text": "Get directions", "url": "https://api.propertyserch.com/api/deals/visits/{{1}}/directions", "example": ["b2e717d2-b710-41bb-b166-fb5b603f4525"] }
         ]
       }
     ]
@@ -302,7 +302,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Open invoice", "url": "https://propertyserch.com/crm/invoice/{{1}}", "example": ["inv0142x"] }
+          { "type": "URL", "text": "Open invoice", "url": "https://crm.propertyserch.com/app/invoices?invoice={{1}}", "example": ["440841cf-f4e3-4169-aca8-2c143b27caf6"] }
         ]
       }
     ]
@@ -391,7 +391,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Acknowledge", "url": "https://propertyserch.com/crm/mandate/{{1}}", "example": ["MND-1042"] }
+          { "type": "URL", "text": "Acknowledge", "url": "https://crm.propertyserch.com/app/mandates?id={{1}}", "example": ["9dd5686d-925b-4bcd-814a-19146f65d925"] }
         ]
       }
     ]
@@ -410,7 +410,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Open digest", "url": "https://propertyserch.com/digest/{{1}}", "example": ["2026-10-15-vk"] }
+          { "type": "URL", "text": "Open digest", "url": "https://crm.propertyserch.com/app/market-digest?d={{1}}", "example": ["1a59713c-e7d0-45e7-b9d0-fb01a577f3d4"] }
         ]
       }
     ]
@@ -430,7 +430,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Know more", "url": "https://propertyserch.com/ad/{{1}}", "example": ["cmp-2210"] }
+          { "type": "URL", "text": "Know more", "url": "https://api.propertyserch.com/api/ads/go/{{1}}", "example": ["542bb81c-8652-44bd-8dc0-c8b2bd77a9bb"] }
         ]
       }
     ]
@@ -449,7 +449,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Open task", "url": "https://propertyserch.com/wfh/task/{{1}}", "example": ["WT-4410"] }
+          { "type": "URL", "text": "Open task", "url": "https://propertyserch.com/dashboard/work-from-home?task={{1}}", "example": ["82ee5d92-f6f2-4191-9b50-240bbbdb23c6"] }
         ]
       }
     ]
@@ -468,7 +468,7 @@
       {
         "type": "BUTTONS",
         "buttons": [
-          { "type": "URL", "text": "Review visit", "url": "https://propertyserch.com/crm/wfh/{{1}}", "example": ["WT-4410"] }
+          { "type": "URL", "text": "Review visit", "url": "https://crm.propertyserch.com/app/field-network?submission={{1}}", "example": ["01962211-b6ad-4505-a981-8ce0f726a81e"] }
         ]
       }
     ]

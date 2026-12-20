@@ -72,6 +72,26 @@ router.post(
   h(async (req, res) => ok(res, 'Click recorded', await ads.click({ campaignId: req.params.id, placement: req.body.placement, variant: req.body.variant, viewerKey: req.body.viewer, city: req.body.city, device: req.body.device }, req.user)))
 );
 
+/**
+ * @swagger
+ * /ads/go/{id}:
+ *   get:
+ *     summary: Destination for ar_digest_sponsored's "Know more" button (/ad/{id}) - public, logs the click then redirects to the advertiser's own URL
+ *     tags: [Advertising]
+ *     parameters: [{ in: path, name: id, required: true, schema: { type: string, format: uuid }, description: ad_campaigns id }]
+ *     responses: { 302: { description: Redirect to the campaign's destination URL } }
+ */
+router.get(
+  '/go/:id',
+  optionalAuthenticate,
+  idp,
+  validate,
+  h(async (req, res) => {
+    const { url } = await ads.click({ campaignId: req.params.id, placement: 'digest_sponsored' }, req.user);
+    res.redirect(url || 'https://propertyserch.com');
+  })
+);
+
 router.use(authenticate);
 
 router.get('/rate-card', authorize(...PORTAL), h(async (req, res) => ok(res, 'Rate card', await ads.rateCard({ includeInactive: ADMIN.includes(req.user.role) }))));

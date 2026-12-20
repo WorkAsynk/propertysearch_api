@@ -2,6 +2,7 @@ const pool = require('../config/db');
 const { isAdmin } = require('../utils/ownership');
 const leadService = require('./lead.service');
 const notificationService = require('./notification.service');
+const configService = require('./config.service');
 
 function notFound(message = 'Deal not found') {
   const err = new Error(message);
@@ -455,6 +456,25 @@ async function siteVisitReminderSweep(now = new Date()) {
   return { sent: due.length };
 }
 
+// Destination for ar_site_visit_reminder's "Get directions" button
+// (/v/:id, buttonUrl is the site_visits id) - public, no login, straight to
+// Google Maps using the property's coordinates. The visit id itself is the
+// access token, same reasoning as the mandate price link.
+async function visitDirections(id) {
+  const row = (await pool.query(
+    `SELECT p.id AS property_id, p.latitude, p.longitude
+     FROM site_visits sv JOIN deals d ON d.id = sv.deal_id LEFT JOIN properties p ON p.id = d.property_id
+     WHERE sv.id = $1`,
+    [id]
+  )).rows[0];
+  if (!row) throw notFound('Site visit not found');
+  if (row.latitude != null && row.longitude != null) {
+    return `https://www.google.com/maps/dir/?api=1&destination=${row.latitude},${row.longitude}`;
+  }
+  const siteUrl = String(await configService.getConfig('site.base_url', 'https://propertyserch.com')).replace(/\/$/, '');
+  return row.property_id ? `${siteUrl}/properties/${row.property_id}` : siteUrl;
+}
+
 let timer = null;
 function startScheduler() {
   if (timer) return;
@@ -503,5 +523,6 @@ module.exports = {
   closeDeal,
   STAGE_TRANSITIONS,
   siteVisitReminderSweep,
+  visitDirections,
   startScheduler,
 };
