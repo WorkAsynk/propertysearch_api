@@ -135,7 +135,18 @@ async function pdfPageImages(buffer, maxPages) {
 async function tesseract(images, langs) {
   const { createWorker } = require('tesseract.js');
   fs.mkdirSync(CACHE_DIR, { recursive: true });
-  const worker = await createWorker(langs, 1, { cachePath: CACHE_DIR, logger: () => {} });
+  // Without an errorHandler, tesseract.js's own onMessage handler does
+  // `throw Error(data)` synchronously inside the worker's raw message-event
+  // callback (see node_modules/tesseract.js/src/createWorker.js) - outside
+  // any promise chain, so no await/try-catch here can ever catch it and it
+  // crashes the whole process. Supplying this callback is what tesseract.js
+  // itself checks before deciding whether to throw; the job's promise still
+  // rejects normally either way, which recognise()'s try/catch handles.
+  const worker = await createWorker(langs, 1, {
+    cachePath: CACHE_DIR,
+    logger: () => {},
+    errorHandler: (err) => console.error('[ocr] tesseract worker error:', err),
+  });
   try {
     const parts = [];
     let conf = 0;
