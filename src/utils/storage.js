@@ -40,6 +40,27 @@ async function uploadBuffer(buffer, folder, originalName, mimetype) {
   return objectPath;
 }
 
+// Writes a buffer to an *exact* caller-chosen object path (unlike
+// uploadBuffer(), which always generates a random name under a folder) -
+// for callers that need a deterministic, cacheable path, e.g. a watermarked
+// copy keyed by viewer + document version. Same backend switch as everywhere
+// else, so callers never need to know which one is live.
+async function putBuffer(objectPath, buffer, mimetype) {
+  if (useS3()) {
+    const { client, bucketName } = require('../config/s3');
+    const { PutObjectCommand } = require('@aws-sdk/client-s3');
+    await client.send(new PutObjectCommand({ Bucket: bucketName(), Key: objectPath, Body: buffer, ContentType: mimetype }));
+    return objectPath;
+  }
+
+  await getBucket().file(objectPath).save(buffer, {
+    resumable: false,
+    contentType: mimetype,
+  });
+
+  return objectPath;
+}
+
 // Accepts whatever shape happens to be stored in the DB - a bare object path
 // (new uploads, either backend), a legacy GCS `https://storage.googleapis.com/
 // <bucket>/...` URL, a GCS virtual-hosted URL, a `gs://<bucket>/...` URI, or
@@ -202,4 +223,4 @@ async function downloadBuffer(stored) {
   }
 }
 
-module.exports = { uploadBuffer, deleteObject, generateSignedReadUrl, getReadUrl, signUrls, toObjectPath, downloadBuffer };
+module.exports = { uploadBuffer, putBuffer, deleteObject, generateSignedReadUrl, getReadUrl, signUrls, toObjectPath, downloadBuffer };

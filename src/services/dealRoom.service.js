@@ -4,8 +4,7 @@ const configService = require('./config.service');
 const notificationService = require('./notification.service');
 const auditService = require('./audit.service');
 const { getAccess } = require('./opportunity.service');
-const { uploadBuffer, generateSignedReadUrl, toObjectPath } = require('../utils/storage');
-const { getBucket } = require('../config/gcs');
+const { uploadBuffer, putBuffer, downloadBuffer, generateSignedReadUrl, toObjectPath } = require('../utils/storage');
 const { badRequest, forbidden, notFound } = require('../utils/httpError');
 
 // Module 39 - Advanced Deal Room. See migration 026 for the rules. Staff
@@ -220,11 +219,11 @@ async function getDocumentUrl(documentId, user, { purpose = 'view', fingerprint 
     const who = account.rows[0] || {};
     const label = `${who.full_name || 'Viewer'} | ${who.email || who.mobile || user.id} | ${new Date().toISOString().slice(0, 10)}`;
     const watermarkedPath = `deal-room/watermarked/${user.id}/${doc.version_id}.pdf`;
-    const [exists] = await getBucket().file(watermarkedPath).exists();
-    if (!exists) {
-      const [original] = await getBucket().file(objectPath).download();
+    const cached = await downloadBuffer(watermarkedPath);
+    if (!cached) {
+      const original = await downloadBuffer(objectPath);
       const stamped = await watermarkPdf(original, label);
-      await getBucket().file(watermarkedPath).save(stamped, { resumable: false, contentType: 'application/pdf' });
+      await putBuffer(watermarkedPath, stamped, 'application/pdf');
     }
     objectPath = watermarkedPath;
   }
