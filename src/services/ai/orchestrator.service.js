@@ -4,7 +4,6 @@ const configService = require('../config.service');
 const auditService = require('../audit.service');
 const notificationService = require('../notification.service');
 const providers = require('./providers');
-const { upiQrDataUrl } = require('../../utils/upiQr');
 const { badRequest, forbidden, notFound } = require('../../utils/httpError');
 
 // The engine behind Serchi (src/services/ai/serchi.js - the one AI service
@@ -357,27 +356,17 @@ async function newPurchase(client, user, pack, gateway, extra = {}) {
   )).rows[0];
 }
 
-// Buy a pack: a Razorpay order the app opens Checkout with.
+// Buy a pack: a Razorpay or Cashfree order the app opens Checkout with.
+// Bank transfer / UPI is not a third branch here - it never goes through a
+// gateway at all. That path stays exactly as it already worked: the customer
+// pays by hand and reports it (requestTopup, below), an admin approves it.
+// The QR code for that screen is rendered client-side (same pinned
+// qrcode-generator package) from the pack's own amount and the already-public
+// UPI id - nothing here needs to create a purchase record just to draw an image.
 async function startPurchase(user, packId, gateway = 'razorpay') {
   const pack = (await pool.query('SELECT * FROM ai_credit_packs WHERE id = $1 AND is_active', [packId])).rows[0];
   if (!pack) throw notFound('Credit pack not found');
-  if (!['razorpay', 'cashfree', 'bank_upi'].includes(gateway)) throw badRequest('gateway must be razorpay, cashfree or bank_upi');
-
-  if (gateway === 'bank_upi') {
-    const details = (await configService.getConfig('ai.payment_details', {})) || {};
-    const bank = details.bank || {};
-    const upi = details.upi || {};
-    if (!bank.accountNumber && !upi.id) throw badRequest('Bank / UPI details are not set up yet - ask your A R Buildwel contact');
-    const p = await newPurchase(pool, user, pack, 'bank_upi');
-    const qr = upi.id ? upiQrDataUrl({ upiId: upi.id, payeeName: upi.name, amountInr: p.total_inr, note: p.receipt_number }) : null;
-    return {
-      purchaseId: p.id, receiptNumber: p.receipt_number, gateway: 'bank_upi', amount: Number(p.total_inr), currency: 'INR', credits: p.credits,
-      bank: bank.accountNumber ? bank : null,
-      upi: upi.id ? { id: upi.id, name: upi.name } : null,
-      qrDataUrl: qr?.dataUrl || null,
-      instructions: 'Pay using the bank details, UPI ID or QR code above, with the receipt number as the payment reference, then report the payment from the wallet screen so it can be approved.',
-    };
-  }
+  if (!['razorpay', 'cashfree'].includes(gateway)) throw badRequest('gateway must be razorpay or cashfree');
 
   if (gateway === 'cashfree') {
     const cf = cashfree();

@@ -152,10 +152,10 @@ router.get(
     res.set({ 'Content-Type': 'application/pdf', 'Content-Disposition': `attachment; filename="${fileName}"` }).send(buffer);
   })
 );
-router.post('/purchases', [body('packId').isUUID(), body('gateway').optional().isIn(['razorpay', 'cashfree', 'bank_upi'])], validate, h(async (req, res) => ok(res, 'Payment started', await ai.startPurchase(req.user, req.body.packId, req.body.gateway), 201)));
+router.post('/purchases', [body('packId').isUUID(), body('gateway').optional().isIn(['razorpay', 'cashfree'])], validate, h(async (req, res) => ok(res, 'Payment started', await ai.startPurchase(req.user, req.body.packId, req.body.gateway), 201)));
 router.post(
   '/purchases/:id/verify',
-  [param('id').isUUID(), body('orderId').isString().isLength({ max: 60 }), body('paymentId').isString().isLength({ max: 60 }), body('signature').isString().isLength({ max: 200 })],
+  [param('id').isUUID(), body('orderId').isString().isLength({ max: 60 }), body('paymentId').optional().isString().isLength({ max: 60 }), body('signature').optional().isString().isLength({ max: 200 })],
   validate,
   h(async (req, res) => ok(res, 'Credits added', await ai.verifyPurchase(req.user, req.params.id, req.body, meta(req))))
 );
