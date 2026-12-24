@@ -465,8 +465,9 @@ async function refundPurchase(admin, purchaseId, { note } = {}, meta = {}) {
   if (days === null || days === undefined) throw badRequest('Refunds of AI credits are not offered under the current Terms & Conditions');
   if (Date.now() - new Date(p.paid_at).getTime() > Number(days) * 86400000) throw badRequest(`Refunds are possible within ${days} days of purchase`);
   if (!note || String(note).trim().length < 5) throw badRequest('Say why it is refunded');
-  const online = p.gateway === 'razorpay' && p.gateway_payment_id;
-  if (online && !engine.razorpay()) throw badRequest('Razorpay keys are not set, so this online payment cannot be refunded yet');
+  const online = (p.gateway === 'razorpay' || p.gateway === 'cashfree') && p.gateway_payment_id;
+  if (online && p.gateway === 'razorpay' && !engine.razorpay()) throw badRequest('Razorpay keys are not set, so this online payment cannot be refunded yet');
+  if (online && p.gateway === 'cashfree' && !engine.cashfree()) throw badRequest('Cashfree keys are not set, so this online payment cannot be refunded yet');
   const client = await pool.connect();
   try {
     await client.query('BEGIN');
@@ -479,7 +480,15 @@ async function refundPurchase(admin, purchaseId, { note } = {}, meta = {}) {
     const refund = Math.round((Number(p.total_inr) * unused) / p.credits * 100) / 100;
     // The gateway refund goes out before the commit: if Razorpay refuses, nothing changes.
     let payout = { status: 'manual_pending', gatewayId: null };
-    if (online) {
+    if (online && p.gateway === 'cashfree') {
+      const r = await engine.cashfreeRequest(`/orders/${encodeURIComponent(p.gateway_order_id)}/refunds`, {
+        refund_amount: refund,
+        refund_id: `${p.receipt_number}-refund`,
+        refund_note: String(note).slice(0, 300),
+      });
+      if (!r.ok || !r.body?.cf_refund_id) throw badRequest(`Cashfree did not accept the refund${r.body?.message ? `: ${r.body.message}` : ''}`);
+      payout = { status: r.body.refund_status === 'SUCCESS' ? 'processed' : 'processing', gatewayId: String(r.body.cf_refund_id) };
+    } else if (online) {
       const r = await engine.razorpayRequest(`/v1/payments/${encodeURIComponent(p.gateway_payment_id)}/refund`, {
         amount: Math.round(refund * 100),
         speed: 'normal',

@@ -152,7 +152,7 @@ router.get(
     res.set({ 'Content-Type': 'application/pdf', 'Content-Disposition': `attachment; filename="${fileName}"` }).send(buffer);
   })
 );
-router.post('/purchases', [body('packId').isUUID()], validate, h(async (req, res) => ok(res, 'Payment started', await ai.startPurchase(req.user, req.body.packId), 201)));
+router.post('/purchases', [body('packId').isUUID(), body('gateway').optional().isIn(['razorpay', 'cashfree'])], validate, h(async (req, res) => ok(res, 'Payment started', await ai.startPurchase(req.user, req.body.packId, req.body.gateway), 201)));
 router.post(
   '/purchases/:id/verify',
   [param('id').isUUID(), body('orderId').isString().isLength({ max: 60 }), body('paymentId').isString().isLength({ max: 60 }), body('signature').isString().isLength({ max: 200 })],

@@ -8,6 +8,7 @@ const swaggerUi = require('swagger-ui-express');
 const swaggerSpec = require('./config/swagger');
 const authRoutes = require('./routes/auth.routes');
 const razorpayWebhookRoutes = require('./routes/razorpayWebhook.routes');
+const cashfreeWebhookRoutes = require('./routes/cashfreeWebhook.routes');
 const statusRoutes = require('./routes/status.routes');
 const incentiveRoutes = require('./routes/incentive.routes');
 const audienceRoutes = require('./routes/audience.routes');
@@ -132,6 +133,8 @@ app.use('/api/deals', dealRoutes);
 app.use('/api/documents', documentRoutes);
 // Razorpay's server-to-server webhook - signed, no login.
 app.use('/api/webhooks/razorpay', razorpayWebhookRoutes);
+// Cashfree's server-to-server webhook - signed, no login.
+app.use('/api/webhooks/cashfree', cashfreeWebhookRoutes);
 app.use('/api/payments', paymentRoutes);
 app.use('/api/reports', reportRoutes);
 app.use('/api/whatsapp', whatsappRoutes);

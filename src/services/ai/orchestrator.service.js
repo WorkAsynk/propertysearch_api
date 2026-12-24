@@ -307,6 +307,21 @@ async function razorpayRequest(path, body) {
   return { ok: res.ok, status: res.status, body: await res.json().catch(() => null) };
 }
 
+// Second gateway, alongside Razorpay. CASHFREE_MODE picks sandbox (test,
+// default) vs production - stays on sandbox until the client says go live.
+const cashfree = () => (process.env.CASHFREE_APP_ID && process.env.CASHFREE_SECRET_KEY ? { appId: process.env.CASHFREE_APP_ID, secret: process.env.CASHFREE_SECRET_KEY } : null);
+async function cashfreeRequest(path, body, method = 'POST') {
+  const cf = cashfree();
+  if (!cf) return { ok: false, status: 0, body: null };
+  const base = process.env.CASHFREE_MODE === 'production' ? 'https://api.cashfree.com/pg' : 'https://sandbox.cashfree.com/pg';
+  const res = await fetch(`${base}${path}`, {
+    method,
+    headers: { 'Content-Type': 'application/json', 'x-client-id': cf.appId, 'x-client-secret': cf.secret, 'x-api-version': '2023-08-01' },
+    body: body ? JSON.stringify(body) : undefined,
+  });
+  return { ok: res.ok, status: res.status, body: await res.json().catch(() => null) };
+}
+
 // audience 'customer': the website's price list leaves out the staff (CRM) tools.
 async function wallet(user, { audience } = {}) {
   await ensureWallet(user.id);
@@ -321,7 +336,8 @@ async function wallet(user, { audience } = {}) {
     balance: w.rows[0].balance,
     lifetimePurchased: w.rows[0].lifetime_purchased,
     lifetimeSpent: w.rows[0].lifetime_spent,
-    paymentOnline: !!razorpay(),
+    paymentOnline: !!razorpay() || !!cashfree(),
+    gateways: { razorpay: !!razorpay(), cashfree: !!cashfree() },
     gstPercent: gst,
     packs: packs.rows.map((p) => packView(p, gst)),
     prices: priced.rows.map((r) => ({ key: r.activity_key, label: r.label, description: r.description, credits: r.credits, tier: r.tier, audience: r.audience })),
@@ -341,9 +357,33 @@ async function newPurchase(client, user, pack, gateway, extra = {}) {
 }
 
 // Buy a pack: a Razorpay order the app opens Checkout with.
-async function startPurchase(user, packId) {
+async function startPurchase(user, packId, gateway = 'razorpay') {
   const pack = (await pool.query('SELECT * FROM ai_credit_packs WHERE id = $1 AND is_active', [packId])).rows[0];
   if (!pack) throw notFound('Credit pack not found');
+  if (!['razorpay', 'cashfree'].includes(gateway)) throw badRequest('gateway must be razorpay or cashfree');
+
+  if (gateway === 'cashfree') {
+    const cf = cashfree();
+    if (!cf) throw badRequest('Online payment is not set up yet - ask your A R Buildwel contact to add credits after a bank transfer');
+    const p = await newPurchase(pool, user, pack, 'cashfree');
+    // Cashfree requires customer contact details on the order - the JWT only carries id/role.
+    const u = (await pool.query('SELECT email, mobile FROM users WHERE id = $1', [user.id])).rows[0] || {};
+    const res = await cashfreeRequest('/orders', {
+      order_id: p.receipt_number,
+      order_amount: Number(p.total_inr),
+      order_currency: 'INR',
+      customer_details: { customer_id: user.id, customer_email: u.email || 'no-reply@propertyserch.com', customer_phone: u.mobile || '9999999999' },
+      order_meta: { notes: { purchaseId: p.id, credits: String(p.credits) } },
+    });
+    const order = res.body;
+    if (!res.ok || !order?.payment_session_id) {
+      await pool.query(`UPDATE ai_credit_purchases SET status = 'failed' WHERE id = $1`, [p.id]);
+      throw badRequest(`Could not start the payment${order?.message ? `: ${order.message}` : ''}`);
+    }
+    await pool.query('UPDATE ai_credit_purchases SET gateway_order_id = $2 WHERE id = $1', [p.id, order.order_id]);
+    return { purchaseId: p.id, receiptNumber: p.receipt_number, gateway: 'cashfree', orderId: order.order_id, paymentSessionId: order.payment_session_id, amount: Number(p.total_inr), currency: 'INR', credits: p.credits };
+  }
+
   const rz = razorpay();
   if (!rz) throw badRequest('Online payment is not set up yet - ask your A R Buildwel contact to add credits after a bank transfer');
   const p = await newPurchase(pool, user, pack, 'razorpay');
@@ -354,7 +394,7 @@ async function startPurchase(user, packId) {
     throw badRequest(`Could not start the payment${order?.error?.description ? `: ${order.error.description}` : ''}`);
   }
   await pool.query('UPDATE ai_credit_purchases SET gateway_order_id = $2 WHERE id = $1', [p.id, order.id]);
-  return { purchaseId: p.id, receiptNumber: p.receipt_number, keyId: rz.keyId, orderId: order.id, amount: order.amount, currency: 'INR', credits: p.credits };
+  return { purchaseId: p.id, receiptNumber: p.receipt_number, gateway: 'razorpay', keyId: rz.keyId, orderId: order.id, amount: order.amount, currency: 'INR', credits: p.credits };
 }
 
 // Checkout success: verify the signature, then add the credits (once).
@@ -362,9 +402,24 @@ async function verifyPurchase(user, purchaseId, { orderId, paymentId, signature 
   const p = (await pool.query('SELECT * FROM ai_credit_purchases WHERE id = $1 AND user_id = $2', [purchaseId, user.id])).rows[0];
   if (!p) throw notFound('Purchase not found');
   if (p.status === 'paid') return wallet(user);
+  if (!orderId || orderId !== p.gateway_order_id) throw badRequest('This payment does not belong to this purchase');
+
+  if (p.gateway === 'cashfree') {
+    const cf = cashfree();
+    if (!cf) throw badRequest('Online payment is not set up');
+    // Cashfree's Checkout SDK doesn't hand back a signed triplet like
+    // Razorpay's does - the trustworthy check is asking Cashfree directly
+    // whether this order actually has a successful payment against it.
+    const res = await cashfreeRequest(`/orders/${encodeURIComponent(orderId)}/payments`, null, 'GET');
+    const success = Array.isArray(res.body) ? res.body.find((pmt) => pmt.payment_status === 'SUCCESS') : null;
+    if (!res.ok || !success) throw badRequest('Payment verification failed');
+    await markPaid(p, { paymentId: String(success.cf_payment_id), actor: user });
+    await auditService.log({ actor: user, action: 'ai.credits_purchased', entityType: 'ai_credit_purchase', entityId: p.id, after: { credits: p.credits, totalInr: Number(p.total_inr), paymentId: success.cf_payment_id, gateway: 'cashfree' }, ...meta });
+    return wallet(user);
+  }
+
   const rz = razorpay();
   if (!rz) throw badRequest('Online payment is not set up');
-  if (!orderId || orderId !== p.gateway_order_id) throw badRequest('This payment does not belong to this purchase');
   const expected = crypto.createHmac('sha256', rz.secret).update(`${orderId}|${paymentId}`).digest('hex');
   const ok = expected.length === String(signature || '').length && crypto.timingSafeEqual(Buffer.from(expected), Buffer.from(String(signature)));
   if (!ok) throw badRequest('Payment verification failed');
@@ -525,5 +580,5 @@ async function adminCredit(user, { userId, credits, packId, reference, note } = 
 module.exports = {
   run, available, activity, activities, invalidate, InsufficientCredits, wallet, startPurchase, verifyPurchase, adminOverview, updateActivity, savePack, adminCredit,
   // for wallet.service (top-ups, referrals, expiry, refunds)
-  credit, ensureWallet, newPurchase, markPaid, packView, ledger, consumeLots, razorpay, razorpayRequest,
+  credit, ensureWallet, newPurchase, markPaid, packView, ledger, consumeLots, razorpay, razorpayRequest, cashfree, cashfreeRequest,
 };
