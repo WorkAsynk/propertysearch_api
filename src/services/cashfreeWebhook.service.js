@@ -4,14 +4,16 @@ const { settleOrder, settleRefund } = require('./razorpayWebhook.service');
 
 // Cashfree webhook (Dashboard -> Developers -> Webhooks, events
 // PAYMENT_SUCCESS_WEBHOOK, PAYMENT_FAILED_WEBHOOK, REFUND_STATUS_WEBHOOK).
-// Signed with CASHFREE_WEBHOOK_SECRET: base64(HMAC-SHA256(timestamp + rawBody)).
-// Settlement itself (AI credit packs, ad invoices, franchise invoices) is
-// gateway-agnostic, so this reuses the exact same settleOrder/settleRefund
-// that the Razorpay webhook uses - only the signature check and payload
-// shape differ between the two gateways.
+// Unlike Razorpay, Cashfree does not hand out a separate per-webhook secret -
+// it signs with your Client SECRET KEY itself (the same one used to
+// authenticate API calls): base64(HMAC-SHA256(timestamp + rawBody,
+// CASHFREE_SECRET_KEY)). Settlement itself (AI credit packs, ad invoices,
+// franchise invoices) is gateway-agnostic, so this reuses the exact same
+// settleOrder/settleRefund that the Razorpay webhook uses - only the
+// signature check and payload shape differ between the two gateways.
 
 function signatureOk(rawBody, signature, timestamp) {
-  const secret = process.env.CASHFREE_WEBHOOK_SECRET;
+  const secret = process.env.CASHFREE_SECRET_KEY;
   if (!secret || !rawBody || !signature || !timestamp) return false;
   const expected = crypto.createHmac('sha256', secret).update(`${timestamp}${rawBody}`).digest('base64');
   const a = Buffer.from(expected);
@@ -22,7 +24,7 @@ function signatureOk(rawBody, signature, timestamp) {
 const paise = (inr) => Math.round(Number(inr) * 100);
 
 async function handle(rawBody, signature, timestamp, eventIdHeader) {
-  if (!process.env.CASHFREE_WEBHOOK_SECRET) return { status: 503, outcome: 'not_configured' };
+  if (!process.env.CASHFREE_SECRET_KEY) return { status: 503, outcome: 'not_configured' };
   if (!signatureOk(rawBody, signature, timestamp)) return { status: 400, outcome: 'bad_signature' };
   let body;
   try {
