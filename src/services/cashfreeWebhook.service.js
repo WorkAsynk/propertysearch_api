@@ -57,7 +57,10 @@ async function handle(rawBody, signature, timestamp, eventIdHeader) {
     } else if (type === 'REFUND_STATUS_WEBHOOK' && refund.cf_refund_id) {
       const processed = String(refund.refund_status || '').toUpperCase() === 'SUCCESS';
       [outcome, detail] = await settleRefund({ id: String(refund.cf_refund_id), status: refund.refund_status, error_description: refund.refund_status_description }, processed);
-    } else if (type === 'PAYMENT_FAILED_WEBHOOK' && orderId) {
+    } else if ((type === 'PAYMENT_FAILED_WEBHOOK' || type === 'PAYMENT_USER_DROPPED_WEBHOOK') && orderId) {
+      // Either way, no payment went through - a dropped checkout is closed
+      // out exactly like a declined one, not left sitting in 'created'
+      // forever with nothing to show for it.
       const r = await pool.query(`UPDATE ai_credit_purchases SET status = 'failed' WHERE gateway_order_id = $1 AND status = 'created' RETURNING receipt_number`, [orderId]);
       outcome = r.rows[0] ? 'marked_failed' : 'ignored';
       detail = payment.payment_message ? String(payment.payment_message).slice(0, 200) : null;
